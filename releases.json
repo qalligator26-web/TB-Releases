@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T09:37:58.491990+00:00",
+  "updatedAt": "2026-11-29T09:39:43.359793+00:00",
   "count": 198,
   "releases": [
     {
@@ -71,6 +71,7 @@
       "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod34q.jpg",
       "summary": "See the world through the eyes of a brave little mouse in this enchanting 3D co-op adventure. Explore breathtaking landscapes inspired by Northern Sweden, solve puzzles, and be a force for good in a land where heartwarming storytelling and the beauty of nature intertwine.",
       "genres": [
+        "Puzzle",
         "Adventure"
       ],
       "developers": [
@@ -292,7 +293,7 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13lgp.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13lgq.jpg"
       ],
-      "hypes": 63,
+      "hypes": 64,
       "isMajor": true
     },
     {
@@ -405,7 +406,7 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13qsi.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13qsj.jpg"
       ],
-      "hypes": 7,
+      "hypes": 8,
       "isMajor": false
     },
     {
@@ -2309,34 +2310,6 @@
       "isMajor": true
     },
     {
-      "id": 380410,
-      "title": "About Fishing",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coay9b.jpg",
-      "summary": "Cast your line into calm waters and feel the quiet pull beneath the surface. Each cast brings rewards, but some things you reel in were never meant to be found.",
-      "genres": [
-        "Adventure"
-      ],
-      "developers": [
-        "The Water Museum"
-      ],
-      "publishers": [
-        "Playstack"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10os7.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10osd.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10osf.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10os9.jpg"
-      ],
-      "hypes": 15,
-      "isMajor": true
-    },
-    {
       "id": 234662,
       "title": "Opus: Prism Peak",
       "releaseDate": "2026-12-31",
@@ -3321,8 +3294,8 @@
       "screenshots": [
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scty4m.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scty4n.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scty4o.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scty4p.jpg"
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scty4p.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scty4q.jpg"
       ],
       "hypes": 2,
       "isMajor": false
@@ -5019,7 +4992,7 @@
       "platforms": [
         "PS5"
       ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobtpq.jpg",
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/codiv9.jpg",
       "summary": "FIFA Heroes game will bring together FIFA's official mascots and recognizable fictional characters alongside football's biggest icons. This is arcade football reimagined with matches that are quick, explosive and full of surprises. Players will be able to master superpowers such as teleport dribble, flaming power shot, or magnetic tackle to turn matches upside down. Build your squad, master their skills, and dominate the competition in a brand-new way to play the world's favourite sport. Solace partnered with leading NYC game studio Enver to publish and develop FIFA Heroes. Founded in 2021 and based in New York City, Enver is a media-first gaming company creating culture-shaping worlds.",
       "genres": [
         "Sport",
@@ -5668,6 +5641,37 @@
         "Witenovastudio"
       ],
       "screenshots": [],
+      "hypes": 0,
+      "isMajor": false
+    },
+    {
+      "id": 411584,
+      "title": "Titanic Escape Simulator",
+      "releaseDate": "2026-12-31",
+      "releaseTimestamp": 1798675200,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocm0l.jpg",
+      "summary": "Investigate a dark mystery aboard the RMS Titanic before the final night becomes a fight for survival. Explore, solve puzzles, uncover secrets, and make impossible choices as history’s most famous ship sinks beneath the Atlantic.",
+      "genres": [
+        "Simulator",
+        "Adventure",
+        "Indie"
+      ],
+      "developers": [
+        "MagicProStudio",
+        "Vintage Digital Revival"
+      ],
+      "publishers": [
+        "MagicProStudio"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14o5i.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14o5j.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14o5k.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14o5l.jpg"
+      ],
       "hypes": 0,
       "isMajor": false
     }
