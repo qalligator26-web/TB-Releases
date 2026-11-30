@@ -1,65 +1,7 @@
 {
-  "updatedAt": "2026-11-29T09:39:43.359793+00:00",
-  "count": 198,
+  "updatedAt": "2026-11-30T10:49:46.473623+00:00",
+  "count": 197,
   "releases": [
-    {
-      "id": 339144,
-      "title": "GrimKeep",
-      "releaseDate": "2026-11-30",
-      "releaseTimestamp": 1795996800,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocycc.jpg",
-      "summary": "GrimKeep is a roguelite dice-builder in a nightmare fairytale. Find items, roll your dice, and optimize your build to fire off massive damage. Cut through the horrors in the cursed city to get to the Princess. Then end her.",
-      "genres": [
-        "Role-playing (RPG)",
-        "Adventure",
-        "Indie"
-      ],
-      "developers": [
-        "Resolution Games"
-      ],
-      "publishers": [
-        "Resolution Games"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15b66.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15b68.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15b6b.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15b6c.jpg"
-      ],
-      "hypes": 3,
-      "isMajor": false
-    },
-    {
-      "id": 430605,
-      "title": "Winx Club: Moonlight Quest",
-      "releaseDate": "2026-11-30",
-      "releaseTimestamp": 1795996800,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/codevy.jpg",
-      "summary": "Winx Club: The Magic is Back is an adventure game set in the Winx universe, in which players take on the role of Bloom and explore the Magic Dimension in an original story. Players can transform and fly freely through an open world featuring familiar locations such as Alfea, Cloud Tower, Red Fountain, and Magix City, while solving puzzles, battling enemies, and uncovering secrets. The story revolves around the Festival of the 100 Moons, which is disrupted by a mysterious threat. Beyond the main adventure, the game features 32 challenges across four game modes and offers up to 24 playable characters from the franchise.",
-      "genres": [
-        "Adventure"
-      ],
-      "developers": [
-        "Balio Studio"
-      ],
-      "publishers": [
-        "Balio Studio"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16r6p.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16r6l.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16r6o.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16r6n.jpg"
-      ],
-      "hypes": 1,
-      "isMajor": false
-    },
     {
       "id": 314449,
       "title": "Hela: Of Mice & Magic",
@@ -86,7 +28,7 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15mt2.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15mt3.jpg"
       ],
-      "hypes": 52,
+      "hypes": 53,
       "isMajor": true
     },
     {
@@ -352,7 +294,7 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13pjo.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13pjp.jpg"
       ],
-      "hypes": 16,
+      "hypes": 17,
       "isMajor": true
     },
     {
@@ -376,8 +318,8 @@
         "Ubisoft Entertainment"
       ],
       "screenshots": [],
-      "hypes": 9,
-      "isMajor": false
+      "hypes": 10,
+      "isMajor": true
     },
     {
       "id": 403174,
@@ -890,6 +832,37 @@
       "isMajor": false
     },
     {
+      "id": 425539,
+      "title": "Bleeding Nightmare",
+      "releaseDate": "2026-12-04",
+      "releaseTimestamp": 1796342400,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/codgfw.jpg",
+      "summary": "Descend into the fever dreams of a traumatized young man in a first-person psychological horror game about grief, trauma, and fractured memories. Confront the horrors of your past and find a way back home from Hell.",
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "developers": [
+        "Darkania Works",
+        "GrimTalin"
+      ],
+      "publishers": [
+        "Darkania Works",
+        "GrimTalin"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16m12.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16m14.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16m16.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16m18.jpg"
+      ],
+      "hypes": 1,
+      "isMajor": false
+    },
+    {
       "id": 407730,
       "title": "LarsGadiel",
       "releaseDate": "2026-12-04",
@@ -924,32 +897,34 @@
       "isMajor": false
     },
     {
-      "id": 425539,
-      "title": "Bleeding Nightmare",
+      "id": 371707,
+      "title": "Breath of Life",
       "releaseDate": "2026-12-04",
       "releaseTimestamp": 1796342400,
       "platforms": [
+        "PS4",
         "PS5"
       ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/codgfw.jpg",
-      "summary": "Descend into the fever dreams of a traumatized young man in a first-person psychological horror game about grief, trauma, and fractured memories. Confront the horrors of your past and find a way back home from Hell.",
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coanxk.jpg",
+      "summary": "Breath of Life - a dark third-person action RPG. You are an Incarnation, born from the Void to tread where the dead cannot rest. Each portal is a step toward the artifact \"Breath of Life\" and a step deeper into the abyss.",
       "genres": [
+        "Role-playing (RPG)",
+        "Hack and slash/Beat 'em up",
         "Adventure",
         "Indie"
       ],
       "developers": [
-        "Darkania Works",
-        "GrimTalin"
+        "Satur Entertainment"
       ],
       "publishers": [
-        "Darkania Works",
-        "GrimTalin"
+        "Sometimes You",
+        "Satur Entertainment"
       ],
       "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16m12.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16m14.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16m16.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16m18.jpg"
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sczjqg.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sczjqh.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sczjqo.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sczjqt.jpg"
       ],
       "hypes": 0,
       "isMajor": false
@@ -979,7 +954,7 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13nss.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13nsk.jpg"
       ],
-      "hypes": 16,
+      "hypes": 17,
       "isMajor": true
     },
     {
@@ -1557,6 +1532,40 @@
       "isMajor": false
     },
     {
+      "id": 168662,
+      "title": "Halver",
+      "releaseDate": "2026-12-10",
+      "releaseTimestamp": 1796860800,
+      "platforms": [
+        "PS5",
+        "PS4"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4gtt.jpg",
+      "summary": "Halve the blocks into two equal parts and solve the unique puzzles in a game with a blueprint visual style and meditative music",
+      "genres": [
+        "Platform",
+        "Puzzle",
+        "Adventure",
+        "Indie",
+        "Arcade"
+      ],
+      "developers": [
+        "Gologames"
+      ],
+      "publishers": [
+        "Sobaka Studio",
+        "Gologames"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scpcq9.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scpcqa.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scpcqb.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scpcqc.jpg"
+      ],
+      "hypes": 0,
+      "isMajor": false
+    },
+    {
       "id": 125642,
       "title": "Path of Exile 2",
       "releaseDate": "2026-12-11",
@@ -1608,7 +1617,7 @@
         "Team Cherry"
       ],
       "screenshots": [],
-      "hypes": 8,
+      "hypes": 9,
       "isMajor": false
     },
     {
@@ -1695,7 +1704,7 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scwrsz.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15izc.jpg"
       ],
-      "hypes": 140,
+      "hypes": 141,
       "isMajor": true
     },
     {
@@ -3195,8 +3204,7 @@
       "releaseDate": "2026-12-31",
       "releaseTimestamp": 1798675200,
       "platforms": [
-        "PS4",
-        "PS5"
+        "PS4"
       ],
       "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobwwb.jpg",
       "summary": "In Foxy Dumplings, you’ll run your own food truck and make friends along the way. Cook dumplings from all over the world, take good care of your clients, and discover how a meal can mend more than just hunger in this cozy cooking sim. Rise to the top of Foxtagram, one heartfelt dish at a time.",
@@ -5641,37 +5649,6 @@
         "Witenovastudio"
       ],
       "screenshots": [],
-      "hypes": 0,
-      "isMajor": false
-    },
-    {
-      "id": 411584,
-      "title": "Titanic Escape Simulator",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocm0l.jpg",
-      "summary": "Investigate a dark mystery aboard the RMS Titanic before the final night becomes a fight for survival. Explore, solve puzzles, uncover secrets, and make impossible choices as history’s most famous ship sinks beneath the Atlantic.",
-      "genres": [
-        "Simulator",
-        "Adventure",
-        "Indie"
-      ],
-      "developers": [
-        "MagicProStudio",
-        "Vintage Digital Revival"
-      ],
-      "publishers": [
-        "MagicProStudio"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14o5i.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14o5j.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14o5k.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14o5l.jpg"
-      ],
       "hypes": 0,
       "isMajor": false
     }
