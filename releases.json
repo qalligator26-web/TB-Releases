@@ -1,58 +1,7 @@
 {
-  "updatedAt": "2026-11-30T10:49:46.473623+00:00",
-  "count": 197,
+  "updatedAt": "2026-12-01T18:21:56.648260+00:00",
+  "count": 196,
   "releases": [
-    {
-      "id": 314449,
-      "title": "Hela: Of Mice & Magic",
-      "releaseDate": "2026-12-01",
-      "releaseTimestamp": 1796083200,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod34q.jpg",
-      "summary": "See the world through the eyes of a brave little mouse in this enchanting 3D co-op adventure. Explore breathtaking landscapes inspired by Northern Sweden, solve puzzles, and be a force for good in a land where heartwarming storytelling and the beauty of nature intertwine.",
-      "genres": [
-        "Puzzle",
-        "Adventure"
-      ],
-      "developers": [
-        "Windup Games"
-      ],
-      "publishers": [
-        "Knights Peak"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15mt4.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15mt0.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15mt2.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15mt3.jpg"
-      ],
-      "hypes": 53,
-      "isMajor": true
-    },
-    {
-      "id": 418330,
-      "title": "Dragon Quest Monsters: The Withered World - Digital Deluxe Edition",
-      "releaseDate": "2026-12-01",
-      "releaseTimestamp": 1796083200,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": null,
-      "summary": "",
-      "genres": [],
-      "developers": [],
-      "publishers": [],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc158hn.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc158ho.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc158hp.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc158hq.jpg"
-      ],
-      "hypes": 0,
-      "isMajor": false
-    },
     {
       "id": 293035,
       "title": "Luma Island",
@@ -386,13 +335,12 @@
       "releaseDate": "2026-12-03",
       "releaseTimestamp": 1796256000,
       "platforms": [
-        "PS4",
         "PS5"
       ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9i7h.jpg",
-      "summary": "Aeterna Lucis is the highly anticipated sequel to Aeterna Noctis. Following the gameplay steps of the first entry in the series, Aeterna Lucis is a Metroidvania that combines fast-paced combat, a large interconnected map, secret hunting, optional challenges, and a rich and deep story.",
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/codssi.jpg",
+      "summary": "Aeterna Lucis is a pure metroidvania and the sequel to Aeterna Noctis. Become the Queen of Light, explore a vast, hand-drawn interconnected world, awaken new powers and face epic bosses to stop the Supreme God Chaos.",
       "genres": [
-        "Role-playing (RPG)",
+        "Platform",
         "Adventure",
         "Indie"
       ],
@@ -1329,6 +1277,28 @@
       "isMajor": false
     },
     {
+      "id": 432185,
+      "title": "Warframe: Tau",
+      "releaseDate": "2026-12-09",
+      "releaseTimestamp": 1796774400,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "coverUrl": null,
+      "summary": "",
+      "genres": [],
+      "developers": [
+        "Digital Extremes"
+      ],
+      "publishers": [
+        "Digital Extremes"
+      ],
+      "screenshots": [],
+      "hypes": 0,
+      "isMajor": false
+    },
+    {
       "id": 236665,
       "title": "Professor Layton and the New World of Steam",
       "releaseDate": "2026-12-10",
@@ -1616,7 +1586,12 @@
       "publishers": [
         "Team Cherry"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16xc9.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16xca.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16xcb.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16xcc.jpg"
+      ],
       "hypes": 9,
       "isMajor": false
     },
@@ -1704,7 +1679,7 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scwrsz.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15izc.jpg"
       ],
-      "hypes": 141,
+      "hypes": 142,
       "isMajor": true
     },
     {
@@ -2143,35 +2118,6 @@
       "isMajor": true
     },
     {
-      "id": 339619,
-      "title": "Ikuma: The Frozen Compass",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9nlg.jpg",
-      "summary": "Embark on a haunting journey into the cold in this narrative adventure - either alone or with a friend. IKUMA tells the story of Sam, a teenage boy who finds himself stranded in the Arctic with his dog. He must face not only its harsh environment, but also something lurking deeper in the shadows.",
-      "genres": [
-        "Adventure",
-        "Indie"
-      ],
-      "developers": [
-        "Mooneye Studios"
-      ],
-      "publishers": [
-        "Mooneye Studios"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scw8fo.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scw8fp.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scw8fq.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scw8fr.jpg"
-      ],
-      "hypes": 30,
-      "isMajor": true
-    },
-    {
       "id": 224511,
       "title": "Thick as Thieves",
       "releaseDate": "2026-12-31",
@@ -2437,6 +2383,37 @@
       ],
       "hypes": 10,
       "isMajor": true
+    },
+    {
+      "id": 336868,
+      "title": "Norse: Oath of Blood",
+      "releaseDate": "2026-12-31",
+      "releaseTimestamp": 1798675200,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9y71.jpg",
+      "summary": "Norse is a turn-based tactics and combat game for PC and console. Set against the rich backdrop of the Viking Age, join Gunnar, a young warrior, on a relentless quest for revenge across the rugged landscapes of Norway.\n\nBuild a thriving settlement, govern your community, forge alliances, grow strong, and win the favour of the gods. For this is a time when legends are forged in the fires of conflict, and only the brave are remembered.\n\nWritten by prize-winning and Sunday Times bestselling author Giles Kristian, Norse is set in a fully realised historical world, driven by a compelling narrative and brimming with memorable characters.",
+      "genres": [
+        "Role-playing (RPG)",
+        "Strategy",
+        "Turn-based strategy (TBS)",
+        "Tactical"
+      ],
+      "developers": [
+        "Arctic Hazard"
+      ],
+      "publishers": [
+        "Tripwire Interactive"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scw1ci.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scw1cl.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scw1cj.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scw1cn.jpg"
+      ],
+      "hypes": 8,
+      "isMajor": false
     },
     {
       "id": 171529,
@@ -3204,7 +3181,8 @@
       "releaseDate": "2026-12-31",
       "releaseTimestamp": 1798675200,
       "platforms": [
-        "PS4"
+        "PS4",
+        "PS5"
       ],
       "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobwwb.jpg",
       "summary": "In Foxy Dumplings, you’ll run your own food truck and make friends along the way. Cook dumplings from all over the world, take good care of your clients, and discover how a meal can mend more than just hunger in this cozy cooking sim. Rise to the top of Foxtagram, one heartfelt dish at a time.",
@@ -3219,6 +3197,35 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11edh.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11edi.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11edf.jpg"
+      ],
+      "hypes": 3,
+      "isMajor": false
+    },
+    {
+      "id": 346482,
+      "title": "Hubert",
+      "releaseDate": "2026-12-31",
+      "releaseTimestamp": 1798675200,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocu2t.jpg",
+      "summary": "Step into the paws of a loyal shepherd dog in this atmospheric third-person adventure. Track scents, herd sheep, and navigate the rugged northern wilderness. Face rough weather, natural predators and not so obedient sheeps.",
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "developers": [
+        "Brocap Studio"
+      ],
+      "publishers": [
+        "Brocap Studio"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scx3g0.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scx3h8.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scx3gc.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scx3gk.jpg"
       ],
       "hypes": 3,
       "isMajor": false
@@ -3425,36 +3432,6 @@
       "isMajor": false
     },
     {
-      "id": 399999,
-      "title": "Calame",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc2a7.jpg",
-      "summary": "In this turn-based tactical RPG, renown can change the course of a war. Lead Kenmare and the Panthers against the King of Light, shape the Chronicle through your choices, and wield the Legend to turn battles around.",
-      "genres": [
-        "Role-playing (RPG)",
-        "Strategy",
-        "Tactical"
-      ],
-      "developers": [
-        "Nextale Games"
-      ],
-      "publishers": [
-        "Nextale Games"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13bhb.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13bhc.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13bhd.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13bhe.jpg"
-      ],
-      "hypes": 2,
-      "isMajor": false
-    },
-    {
       "id": 217815,
       "title": "Call of Duty: Warzone",
       "releaseDate": "2026-12-31",
@@ -3569,34 +3546,6 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1069l.jpg"
       ],
       "hypes": 2,
-      "isMajor": false
-    },
-    {
-      "id": 345461,
-      "title": "Bunny Rampage: History of Revenge",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS5",
-        "PS4"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa8mw.jpg",
-      "summary": "Embark on a captivating adventure with Max, a plush rabbit brought to life!\n\nUnfold the secrets hidden within captivating portals, venturing from the bustling streets of New York City to the enigmatic depths of an alien bunker. Face hordes of enemies in exhilarating battles, unravel mind-bending puzzles, and navigate challenging platforming sections.",
-      "genres": [
-        "Simulator",
-        "Adventure"
-      ],
-      "developers": [],
-      "publishers": [
-        "404 Games"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scyfb5.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scyfb6.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scyfb7.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scyfb8.jpg"
-      ],
-      "hypes": 1,
       "isMajor": false
     },
     {
@@ -4045,7 +3994,8 @@
       "releaseDate": "2026-12-31",
       "releaseTimestamp": 1798675200,
       "platforms": [
-        "PS5"
+        "PS5",
+        "PS4"
       ],
       "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co85h5.jpg",
       "summary": "Buckshot Roulette is an indie tabletop horror game that reimagines Russian roulette using a pump-action shotgun instead of a revolver. The player faces off against a computer-controlled opponent called \"The Dealer\" across three rounds, with consumable items introduced in later rounds that add strategic depth. The game features a single-player campaign and a multiplayer mode for up to four players.",
@@ -4094,6 +4044,36 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16cd9.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16cd8.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16cd6.jpg"
+      ],
+      "hypes": 1,
+      "isMajor": false
+    },
+    {
+      "id": 389223,
+      "title": "Reloadian",
+      "releaseDate": "2026-12-31",
+      "releaseTimestamp": 1798675200,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobhro.jpg",
+      "summary": "Reloadian is an action roguelike built around fast-paced combat. Combine legendary weapons and restore order to a chaotic universe—solo or with friends.",
+      "genres": [
+        "Platform",
+        "Hack and slash/Beat 'em up",
+        "Indie"
+      ],
+      "developers": [
+        "BucketPlay"
+      ],
+      "publishers": [
+        "BucketPlay"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11p88.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11p89.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11p8b.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11p8c.jpg"
       ],
       "hypes": 1,
       "isMajor": false
@@ -5208,27 +5188,6 @@
       "isMajor": false
     },
     {
-      "id": 405470,
-      "title": "Nobunaga's Ambition: Hishou",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc7ol.jpg",
-      "summary": "",
-      "genres": [],
-      "developers": [
-        "Koei Tecmo Games"
-      ],
-      "publishers": [
-        "Koei Tecmo Games"
-      ],
-      "screenshots": [],
-      "hypes": 0,
-      "isMajor": false
-    },
-    {
       "id": 406179,
       "title": "The Obsessive Shadow: Chapter 2",
       "releaseDate": "2026-12-31",
@@ -5309,33 +5268,6 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scy4pi.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scy4pj.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scy4pk.jpg"
-      ],
-      "hypes": 0,
-      "isMajor": false
-    },
-    {
-      "id": 401831,
-      "title": "Forza Horizon 6: VIP Membership",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc2ln.jpg",
-      "summary": "Forza Horizon 6 VIP Membership is your permanent ticket to even more rewards at the Horizon Festival. Enjoy a 2x Credit boost to race rewards, 3 VIP-Exclusive Forza Edition cars, a weekly bonus Super Wheelspin, and special Vanity Items including the Crown Flair, Emote and Car Horn. You’ll also be handed the keys to the lavish Tokyo City House, a classic Japanese home in the suburbs that includes a Customizable Garage with a space to show off your favorite cars. Forza Horizon 6 VIP Membership can be purchased separately and is included with Premium Edition and Premium Upgrade. This lifetime membership is a single purchase and will always be yours to enjoy in Forza Horizon 6. Join the Horizon VIP Club today!",
-      "genres": [
-        "Racing",
-        "Simulator",
-        "Sport"
-      ],
-      "developers": [
-        "Playground Games"
-      ],
-      "publishers": [
-        "Xbox Game Studios"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13d9o.jpg"
       ],
       "hypes": 0,
       "isMajor": false
@@ -5649,6 +5581,69 @@
         "Witenovastudio"
       ],
       "screenshots": [],
+      "hypes": 0,
+      "isMajor": false
+    },
+    {
+      "id": 411584,
+      "title": "Titanic Escape Simulator",
+      "releaseDate": "2026-12-31",
+      "releaseTimestamp": 1798675200,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocm0l.jpg",
+      "summary": "Investigate a dark mystery aboard the RMS Titanic before the final night becomes a fight for survival. Explore, solve puzzles, uncover secrets, and make impossible choices as history’s most famous ship sinks beneath the Atlantic.",
+      "genres": [
+        "Simulator",
+        "Adventure",
+        "Indie"
+      ],
+      "developers": [
+        "MagicProStudio",
+        "Vintage Digital Revival"
+      ],
+      "publishers": [
+        "MagicProStudio"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14o5i.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14o5j.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14o5k.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14o5l.jpg"
+      ],
+      "hypes": 0,
+      "isMajor": false
+    },
+    {
+      "id": 422257,
+      "title": "Kingdom Two Crowns: Pharaoh Lands",
+      "releaseDate": "2026-12-31",
+      "releaseTimestamp": 1798675200,
+      "platforms": [
+        "PS4"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod325.jpg",
+      "summary": "Pharaoh Lands is a DLC for the side-scrolling micro strategy game, Kingdom Two Crowns. Adventure within the Valley of Kings and discover the domain of powerful gods in an ancient Egypt-inspired setting as you uncover the source of the chaos throughout the land.",
+      "genres": [
+        "Simulator",
+        "Strategy",
+        "Adventure",
+        "Indie"
+      ],
+      "developers": [
+        "Coatsink Software",
+        "Noio"
+      ],
+      "publishers": [
+        "Raw Fury"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15mjd.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15mja.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15mjb.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15mj9.jpg"
+      ],
       "hypes": 0,
       "isMajor": false
     }
