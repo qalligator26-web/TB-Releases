@@ -1,162 +1,7 @@
 {
-  "updatedAt": "2026-12-01T18:21:56.648260+00:00",
+  "updatedAt": "2026-12-02T23:36:38.017462+00:00",
   "count": 196,
   "releases": [
-    {
-      "id": 293035,
-      "title": "Luma Island",
-      "releaseDate": "2026-12-02",
-      "releaseTimestamp": 1796169600,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8xa9.jpg",
-      "summary": "Luma Island is a casual life simulation and farming game where players explore a peaceful island, grow crops, care for animals, and interact with a small community of characters. The game focuses on day-to-day activities, resource gathering, and simple crafting mechanics in a relaxed, open-ended environment.",
-      "genres": [
-        "Role-playing (RPG)",
-        "Adventure",
-        "Indie"
-      ],
-      "developers": [
-        "Feel Free Games"
-      ],
-      "publishers": [
-        "Feel Free Games"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scre37.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scre3h.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scre3n.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scre40.jpg"
-      ],
-      "hypes": 8,
-      "isMajor": false
-    },
-    {
-      "id": 259708,
-      "title": "The Great Villainess: Strategy of Lily",
-      "releaseDate": "2026-12-02",
-      "releaseTimestamp": 1796169600,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co94v8.jpg",
-      "summary": "The Great Villainess: Strategy of Lily is a turn-based strategy game. The villainess Scarlet, deceived and falsely accused of killing of the King, becomes the first streamer. Through this, she uses manipulates and diversion to rebel against the vast military force of the Imperial Kingdom.",
-      "genres": [
-        "Strategy",
-        "Turn-based strategy (TBS)",
-        "Tactical",
-        "Indie"
-      ],
-      "developers": [
-        "Alliance Arts",
-        "OneorEight",
-        "WSS playground"
-      ],
-      "publishers": [
-        "Alliance Arts"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scuq19.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scuq1a.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scuq1b.jpg"
-      ],
-      "hypes": 3,
-      "isMajor": false
-    },
-    {
-      "id": 326858,
-      "title": "Mombo Combo Legacy",
-      "releaseDate": "2026-12-02",
-      "releaseTimestamp": 1796169600,
-      "platforms": [
-        "PS4",
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9qbo.jpg",
-      "summary": "Mombo Combo Legacy is a fast-paced platformer packed with action and adventure! Battle monstrous enemies, unlock powerful forms, and pull off incredible combos across hundreds of handcrafted levels. Customize your Mombo with stylish skins, collect and evolve Orumon pets, and take down epic bosses in your quest to save the universe. Easy to play, hard to master — and all powered by skill, courage… and a whole lot of tongue.",
-      "genres": [
-        "Platform",
-        "Adventure",
-        "Indie"
-      ],
-      "developers": [
-        "Orube Game Studio"
-      ],
-      "publishers": [
-        "Orube Game Studio",
-        "GoGo Games Interactive"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scwkb3.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scwkaz.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scwkb5.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scwkb2.jpg"
-      ],
-      "hypes": 0,
-      "isMajor": false
-    },
-    {
-      "id": 429123,
-      "title": "The Falconeer: Revolution Remaster",
-      "releaseDate": "2026-12-02",
-      "releaseTimestamp": 1796169600,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/codcl8.jpg",
-      "summary": "Explore haunting landscapes, engage in epic dogfights, and uncover ancient secrets in a visually enhanced, rebalanced edition of the BAFTA-nominated, award-winning original.\n\nThe Remaster includes:\n• Improved flight controls, animations and collisions.\n• Balances and changes to escort missions and those idle downtimes.\n• A filled up world.\n• Edge of the World expansion content now included in the base game.\n• Additional new content, voice overs and much more.",
-      "genres": [
-        "Shooter",
-        "Role-playing (RPG)",
-        "Simulator",
-        "Adventure",
-        "Indie"
-      ],
-      "developers": [
-        "Tomas Sala"
-      ],
-      "publishers": [
-        "Wired Productions"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16lnk.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16lnh.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16lni.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16lnj.jpg"
-      ],
-      "hypes": 0,
-      "isMajor": false
-    },
-    {
-      "id": 430734,
-      "title": "Zenless Zone Zero: Update 3.4 - The Finality of the Day",
-      "releaseDate": "2026-12-02",
-      "releaseTimestamp": 1796169600,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/codf31.jpg",
-      "summary": "The story of the Sky Island of Roscaelifer reaches its final climax, as Sunbringer, a new Void Hunter and the first Enchainer Agent, joins the fight. The new version also kicks off the Zenless Zone Zero × Honkai: Star Rail collaboration, introducing two crossover Agents, Robin and Kafka, along with themed events. It also brings new combat gameplay, updates to permanent game modes, and a variety of version rewards.",
-      "genres": [],
-      "developers": [
-        "HoYoverse",
-        "miHoYo",
-        "Cognosphere"
-      ],
-      "publishers": [
-        "HoYoverse",
-        "miHoYo"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16rou.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16rox.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16rov.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16row.jpg"
-      ],
-      "hypes": 0,
-      "isMajor": false
-    },
     {
       "id": 404044,
       "title": "Rayman Legends Retold",
@@ -184,7 +29,7 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13lgp.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13lgq.jpg"
       ],
-      "hypes": 64,
+      "hypes": 66,
       "isMajor": true
     },
     {
@@ -243,7 +88,7 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13pjo.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13pjp.jpg"
       ],
-      "hypes": 17,
+      "hypes": 18,
       "isMajor": true
     },
     {
@@ -959,7 +804,7 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc144nb.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc144nc.jpg"
       ],
-      "hypes": 20,
+      "hypes": 21,
       "isMajor": true
     },
     {
@@ -1005,6 +850,7 @@
       "summary": "Don't! Fret is stylized first-person psychological mascot-horror game set in a musically themed world. Play as a guitar named Fret to solve puzzles, escape from foes, and uncover the mystery behind Harmonic Heights.",
       "genres": [
         "Music",
+        "Puzzle",
         "Adventure",
         "Indie"
       ],
@@ -1679,7 +1525,7 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scwrsz.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15izc.jpg"
       ],
-      "hypes": 142,
+      "hypes": 144,
       "isMajor": true
     },
     {
@@ -2023,6 +1869,36 @@
         "Koei Tecmo"
       ],
       "screenshots": [],
+      "hypes": 0,
+      "isMajor": false
+    },
+    {
+      "id": 257821,
+      "title": "Dimensionals",
+      "releaseDate": "2026-12-18",
+      "releaseTimestamp": 1797552000,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7vyu.jpg",
+      "summary": "Dimensionals is an RPG that combines fast paced, action packed tactics with deep rogue-like replayability. Collect powerful heroes and fight epic bosses. Every run is unique, so equip your heroes carefully to pull off insane combos. Dimensionals is a total reimagining of the rogue-like genre!",
+      "genres": [
+        "Role-playing (RPG)",
+        "Strategy",
+        "Turn-based strategy (TBS)",
+        "Adventure",
+        "Indie"
+      ],
+      "developers": [],
+      "publishers": [
+        "Mino Games"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scr40c.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scr40d.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scr409.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scr408.jpg"
+      ],
       "hypes": 0,
       "isMajor": false
     },
@@ -5645,6 +5521,116 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15mj9.jpg"
       ],
       "hypes": 0,
+      "isMajor": false
+    },
+    {
+      "id": 333047,
+      "title": "RockBeasts",
+      "releaseDate": "2027-01-01",
+      "releaseTimestamp": 1798761600,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9g3z.jpg",
+      "summary": "Lead a band of misfits on a roller-coaster ride to stardom in the age of MTV, rock anthems, and bad haircuts. ROCKBEASTS is a story-driven, role-playing management game that puts you in the shoes of a manager of an up-and-coming rock band.\n\nRock ‘n’ Roll Band Manager: This band has real potential, but they need your help to live up to it. Their tunes can revolutionize the music industry and redefine genres - but what good is a great song if no one hears it? It’s your job to land your clients a record deal and negotiate the terms on their behalf. Will you help them fight for their creative freedom, or sell them out to the industry bigwigs?\n\nCoffee and Cigarettes for Breakfast: Sex, drugs, and rock ’n’ roll can only get you so far. Somebody has to make sure the band is in shape to play the next gig. This is where you come in. Make sure they eat a half-decent meal every now and again, fix their gear, get them to rehearse… Hope you like herding cats!\n\nDon’t Stop Me Now: It’s your job to book the venue, finalize the setlist and ensure the gig goes according to the plan. Each successful performance is a step toward fame and glory. Sure, that “club” was just a grimy basement, and the audience barely outnumbered the band - but even rock legends have to start somewhere, right?",
+      "genres": [
+        "Role-playing (RPG)",
+        "Indie"
+      ],
+      "developers": [
+        "Lichthund"
+      ],
+      "publishers": [
+        "Team17"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scvi5h.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scvi5i.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scvi5a.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scvi5b.jpg"
+      ],
+      "hypes": 7,
+      "isMajor": false
+    },
+    {
+      "id": 412534,
+      "title": "Karous -The Blur of Re:venant- New Order",
+      "releaseDate": "2027-01-01",
+      "releaseTimestamp": 1798761600,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "coverUrl": null,
+      "summary": "",
+      "genres": [
+        "Shooter",
+        "Adventure",
+        "Arcade"
+      ],
+      "developers": [
+        "RS34"
+      ],
+      "publishers": [
+        "RS34"
+      ],
+      "screenshots": [],
+      "hypes": 0,
+      "isMajor": false
+    },
+    {
+      "id": 378225,
+      "title": "Armatus",
+      "releaseDate": "2027-01-07",
+      "releaseTimestamp": 1799280000,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coave0.jpg",
+      "summary": "ARMATUS is a third-person roguelite shooter set in the demon-infested ruins of Paris. As the last supernatural warrior of an ancient order, armed with powerful firearms and incredible celestial powers, scour the city in search of a lost gateway to heaven - the Sunless Gate.",
+      "genres": [
+        "Role-playing (RPG)",
+        "Adventure"
+      ],
+      "developers": [
+        "Counterplay Games"
+      ],
+      "publishers": [
+        "Fictions"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10flm.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10flk.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10fln.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10fll.jpg"
+      ],
+      "hypes": 35,
+      "isMajor": true
+    },
+    {
+      "id": 377235,
+      "title": "BrokenLore: Ascend",
+      "releaseDate": "2027-01-07",
+      "releaseTimestamp": 1799280000,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coau0q.jpg",
+      "summary": "BrokenLore: Ascend is a first-person psychological horror with climbing and stealth mechanics. Follow Ren and Yui, two rooftop climbers facing a cursed tower and the terrifying Rokurokubi. The higher they climb, the closer they get to madness—and to the truth about themselves.",
+      "genres": [],
+      "developers": [
+        "Serafini Productions"
+      ],
+      "publishers": [
+        "Serafini Productions"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10bvr.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10bvs.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10bvt.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10bvu.jpg"
+      ],
+      "hypes": 9,
       "isMajor": false
     }
   ]
