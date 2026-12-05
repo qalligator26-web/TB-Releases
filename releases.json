@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-04T02:43:02.887729+00:00",
-  "count": 198,
+  "updatedAt": "2026-12-05T09:58:31.425434+00:00",
+  "count": 199,
   "releases": [
     {
       "id": 404715,
@@ -70,7 +70,8 @@
       "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocrqy.jpg",
       "summary": "The worlds first soulslike FPS pulls you into an apocalyptic Western by the legendary Viktor Antonov: a land of dust, blood, and horror. Study your enemies, count your bullets, forge your own style with gunpowder and prayers. Solo or in co-opgo West, gunslinger, go West and die with the country!",
       "genres": [
-        "Shooter"
+        "Shooter",
+        "Role-playing (RPG)"
       ],
       "developers": [
         "Eschatology Entertainment"
@@ -192,7 +193,7 @@
       ],
       "publishers": [
         "Cacareco Games",
-        "Finite Reflections Studios"
+        "Finite Reflection Studios"
       ],
       "screenshots": [
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12qsy.jpg",
@@ -213,13 +214,20 @@
         "PS5"
       ],
       "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/codglx.jpg",
-      "summary": "",
+      "summary": "Thomas & Friends: Wonders of Sodor welcomes Henry, North Western Railway’s Number 3 engine. Join Sodor’s strong and dependable green engine on three additional adventures, each narrated by the legendary Mark Moraghan, where things may not always go according to plan!",
       "genres": [],
       "developers": [
         "Dovetail Games"
       ],
-      "publishers": [],
-      "screenshots": [],
+      "publishers": [
+        "Dovetail Games"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc172iq.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc172iu.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc172iv.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc172io.jpg"
+      ],
       "hypes": 1,
       "isMajor": false
     },
@@ -337,6 +345,36 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12il1.jpg"
       ],
       "hypes": 0,
+      "isMajor": false
+    },
+    {
+      "id": 251927,
+      "title": "Parcel Simulator",
+      "releaseDate": "2026-12-09",
+      "releaseTimestamp": 1796774400,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9a4m.jpg",
+      "summary": "Inspect and dissect parcels and packages in this parcel inspection simulator! Examine labels for mistakes, contents for contraband and hone your parcel reviewing skills. Build, upgrade and expand your warehouse to take your parcel inspections to the next level!",
+      "genres": [
+        "Simulator",
+        "Indie"
+      ],
+      "developers": [
+        "Dansan Digital"
+      ],
+      "publishers": [
+        "Dansan Digital",
+        "Surprise Attack Games"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scmsyn.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scmsyo.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scmsyf.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scmsyh.jpg"
+      ],
+      "hypes": 3,
       "isMajor": false
     },
     {
@@ -948,6 +986,38 @@
       "isMajor": false
     },
     {
+      "id": 414849,
+      "title": "Sanitarium Enhanced",
+      "releaseDate": "2026-12-15",
+      "releaseTimestamp": 1797292800,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocr8u.jpg",
+      "summary": "The timeless psychological horror point-and-click adventure Sanitarium returns with new enhancements. Originally released in 1998 and named Adventure Game of the Year, Sanitarium Enhanced adds full controller support, quality of life improvements, and never-before-seen bonus materials.",
+      "genres": [
+        "Point-and-click",
+        "Puzzle",
+        "Adventure"
+      ],
+      "developers": [
+        "QUByte Games Studio. LLC",
+        "DreamForge Intertainment"
+      ],
+      "publishers": [
+        "Ziggurat Interactive"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14uxu.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14uxv.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14uxr.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14uxs.jpg"
+      ],
+      "hypes": 4,
+      "isMajor": false
+    },
+    {
       "id": 398212,
       "title": "You're Nuts!",
       "releaseDate": "2026-12-15",
@@ -1034,6 +1104,38 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scha9u.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scha9j.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scha9l.jpg"
+      ],
+      "hypes": 0,
+      "isMajor": false
+    },
+    {
+      "id": 433106,
+      "title": "Genshin Impact: The World She Loves",
+      "releaseDate": "2026-12-16",
+      "releaseTimestamp": 1797379200,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coduxr.jpg",
+      "summary": "Version 7.3 of Genshin Impact. This update includes:\n• New characters: Anastasya and Danica\n• New main story quests: \"To a Dawn Unstained\" and \"The World She Loves\"\n• New main event: \"The Wind's Refrain, the Flower's Name\"",
+      "genres": [
+        "Role-playing (RPG)",
+        "Adventure"
+      ],
+      "developers": [
+        "HoYoverse",
+        "miHoYo",
+        "Cognosphere"
+      ],
+      "publishers": [
+        "HoYoverse",
+        "miHoYo"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc172l5.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc172l8.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc172ny.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc172o1.jpg"
       ],
       "hypes": 0,
       "isMajor": false
@@ -2035,38 +2137,6 @@
       "isMajor": false
     },
     {
-      "id": 414849,
-      "title": "Sanitarium Enhanced",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS4",
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocr8u.jpg",
-      "summary": "The timeless psychological horror point-and-click adventure Sanitarium returns with new enhancements. Originally released in 1998 and named Adventure Game of the Year, Sanitarium Enhanced adds full controller support, quality of life improvements, and never-before-seen bonus materials.",
-      "genres": [
-        "Point-and-click",
-        "Puzzle",
-        "Adventure"
-      ],
-      "developers": [
-        "QUByte Games Studio. LLC",
-        "DreamForge Intertainment"
-      ],
-      "publishers": [
-        "Ziggurat Interactive"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14uxu.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14uxv.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14uxr.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14uxs.jpg"
-      ],
-      "hypes": 4,
-      "isMajor": false
-    },
-    {
       "id": 157093,
       "title": "Tic-Tac: Twelve O’Clock",
       "releaseDate": "2026-12-31",
@@ -2326,32 +2396,6 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14o3i.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14o3j.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14o3k.jpg"
-      ],
-      "hypes": 3,
-      "isMajor": false
-    },
-    {
-      "id": 386440,
-      "title": "Foxy Dumplings",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS4",
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobwwb.jpg",
-      "summary": "In Foxy Dumplings, you’ll run your own food truck and make friends along the way. Cook dumplings from all over the world, take good care of your clients, and discover how a meal can mend more than just hunger in this cozy cooking sim. Rise to the top of Foxtagram, one heartfelt dish at a time.",
-      "genres": [
-        "Adventure",
-        "Indie"
-      ],
-      "developers": [],
-      "publishers": [],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11edg.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11edh.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11edi.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11edf.jpg"
       ],
       "hypes": 3,
       "isMajor": false
