@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T09:58:31.425434+00:00",
+  "updatedAt": "2026-12-06T09:41:06.740588+00:00",
   "count": 199,
   "releases": [
     {
@@ -85,7 +85,7 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc144nb.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc144nc.jpg"
       ],
-      "hypes": 22,
+      "hypes": 23,
       "isMajor": true
     },
     {
@@ -215,7 +215,9 @@
       ],
       "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/codglx.jpg",
       "summary": "Thomas & Friends: Wonders of Sodor welcomes Henry, North Western Railway’s Number 3 engine. Join Sodor’s strong and dependable green engine on three additional adventures, each narrated by the legendary Mark Moraghan, where things may not always go according to plan!",
-      "genres": [],
+      "genres": [
+        "Simulator"
+      ],
       "developers": [
         "Dovetail Games"
       ],
@@ -1049,6 +1051,23 @@
       "isMajor": false
     },
     {
+      "id": 433236,
+      "title": "Fangtopia: Winter Celebrations",
+      "releaseDate": "2026-12-15",
+      "releaseTimestamp": 1797292800,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/codvb8.jpg",
+      "summary": "",
+      "genres": [],
+      "developers": [],
+      "publishers": [],
+      "screenshots": [],
+      "hypes": 0,
+      "isMajor": false
+    },
+    {
       "id": 428997,
       "title": "Haul Yeah!",
       "releaseDate": "2026-12-16",
@@ -1371,7 +1390,7 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxccl.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxccm.jpg"
       ],
-      "hypes": 61,
+      "hypes": 60,
       "isMajor": true
     },
     {
@@ -2538,35 +2557,6 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12whv.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12wht.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12whu.jpg"
-      ],
-      "hypes": 2,
-      "isMajor": false
-    },
-    {
-      "id": 391939,
-      "title": "Bash Moto",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobm4x.jpg",
-      "summary": "Tear up the streets in this 90s themed beat'em up motorcycle racing game. Kick and bash your way through a slew of roughneck bikers all trying to claim victory and the cash prize. Take your hard earned cash and buy yourself a new bike to keep up with the pack or leave them in your dust.",
-      "genres": [
-        "Racing",
-        "Hack and slash/Beat 'em up",
-        "Arcade"
-      ],
-      "developers": [
-        "Developer Dob"
-      ],
-      "publishers": [
-        "Developer Dob"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc129o8.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc129o9.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc129oa.jpg"
       ],
       "hypes": 2,
       "isMajor": false
@@ -4987,7 +4977,7 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16wp8.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16wpa.jpg"
       ],
-      "hypes": 27,
+      "hypes": 28,
       "isMajor": true
     },
     {
