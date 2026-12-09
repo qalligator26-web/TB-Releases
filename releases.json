@@ -1,122 +1,7 @@
 {
-  "updatedAt": "2026-12-08T12:37:31.107718+00:00",
+  "updatedAt": "2026-12-09T13:57:58.923930+00:00",
   "count": 202,
   "releases": [
-    {
-      "id": 251927,
-      "title": "Parcel Simulator",
-      "releaseDate": "2026-12-09",
-      "releaseTimestamp": 1796774400,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9a4m.jpg",
-      "summary": "Inspect and dissect parcels and packages in this parcel inspection simulator! Examine labels for mistakes, contents for contraband and hone your parcel reviewing skills. Build, upgrade and expand your warehouse to take your parcel inspections to the next level!",
-      "genres": [
-        "Simulator",
-        "Indie"
-      ],
-      "developers": [
-        "Dansan Digital"
-      ],
-      "publishers": [
-        "Dansan Digital",
-        "Surprise Attack Games"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scmsyn.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scmsyo.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scmsyf.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scmsyh.jpg"
-      ],
-      "hypes": 3,
-      "isMajor": false
-    },
-    {
-      "id": 258962,
-      "title": "Wish Upon a Llama",
-      "releaseDate": "2026-12-09",
-      "releaseTimestamp": 1796774400,
-      "platforms": [
-        "PS5",
-        "PS4"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co957c.jpg",
-      "summary": "Embark on a delightful journey of breeding and raising adorable animals like llamas, bunnies, and capybaras while building meaningful relationships with the residents of Llama Town. What unique animal breeds will you discover and whom among the townsfolk will you befriend? Adventure awaits!",
-      "genres": [
-        "Role-playing (RPG)",
-        "Simulator",
-        "Strategy",
-        "Indie"
-      ],
-      "developers": [],
-      "publishers": [],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scnmjk.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scnmjl.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scnmjo.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scnmjp.jpg"
-      ],
-      "hypes": 1,
-      "isMajor": false
-    },
-    {
-      "id": 391021,
-      "title": "Yamigatari: For3st",
-      "releaseDate": "2026-12-09",
-      "releaseTimestamp": 1796774400,
-      "platforms": [
-        "PS4",
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc19q.jpg",
-      "summary": "Alone in a forest that won’t let her go, Nora is being followed by an unseen entity that draws closer with every step. A 2D psychological horror with seven endings shaped by your choices.",
-      "genres": [
-        "Puzzle",
-        "Adventure",
-        "Indie",
-        "Visual Novel"
-      ],
-      "developers": [
-        "Red Ego Games",
-        "Red Ego Games",
-        "Omar Bik"
-      ],
-      "publishers": [
-        "Eastasiasoft",
-        "Red Ego Games"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc124ui.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc124uj.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc124uk.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc124ul.jpg"
-      ],
-      "hypes": 0,
-      "isMajor": false
-    },
-    {
-      "id": 432185,
-      "title": "Warframe: Tau",
-      "releaseDate": "2026-12-09",
-      "releaseTimestamp": 1796774400,
-      "platforms": [
-        "PS4",
-        "PS5"
-      ],
-      "coverUrl": null,
-      "summary": "",
-      "genres": [],
-      "developers": [
-        "Digital Extremes"
-      ],
-      "publishers": [
-        "Digital Extremes"
-      ],
-      "screenshots": [],
-      "hypes": 0,
-      "isMajor": false
-    },
     {
       "id": 236665,
       "title": "Professor Layton and the New World of Steam",
@@ -617,7 +502,7 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scwrsz.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15izc.jpg"
       ],
-      "hypes": 144,
+      "hypes": 146,
       "isMajor": true
     },
     {
@@ -1081,6 +966,28 @@
       "isMajor": false
     },
     {
+      "id": 433774,
+      "title": "Fatal Fury: City of the Wolves - Reina",
+      "releaseDate": "2026-12-17",
+      "releaseTimestamp": 1797465600,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "coverUrl": null,
+      "summary": "",
+      "genres": [],
+      "developers": [
+        "SNK"
+      ],
+      "publishers": [
+        "SNK"
+      ],
+      "screenshots": [],
+      "hypes": 0,
+      "isMajor": false
+    },
+    {
       "id": 257821,
       "title": "Dimensionals",
       "releaseDate": "2026-12-18",
@@ -1097,8 +1004,11 @@
         "Adventure",
         "Indie"
       ],
-      "developers": [],
+      "developers": [
+        "Mino Games"
+      ],
       "publishers": [
+        "HIDDEN TRAP",
         "Mino Games"
       ],
       "screenshots": [
@@ -1344,6 +1254,37 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sckvpm.jpg"
       ],
       "hypes": 14,
+      "isMajor": true
+    },
+    {
+      "id": 368311,
+      "title": "Arkheron",
+      "releaseDate": "2026-12-31",
+      "releaseTimestamp": 1798675200,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod9ru.jpg",
+      "summary": "Arkheron is a fast-paced, team-based PvP game where items grant powerful abilities to master. Combine them to outplay rival teams with skill and creativity as you fight your way up the Tower. Every run challenges you to adapt, survive, and master new combinations.",
+      "genres": [
+        "Fighting",
+        "Role-playing (RPG)",
+        "Tactical"
+      ],
+      "developers": [
+        "Bonfire Studios"
+      ],
+      "publishers": [
+        "Bonfire Studios",
+        "DRIMAGE"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc175x4.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc175x2.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc175x8.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc175x6.jpg"
+      ],
+      "hypes": 13,
       "isMajor": true
     },
     {
@@ -2455,35 +2396,6 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1069l.jpg"
       ],
       "hypes": 2,
-      "isMajor": false
-    },
-    {
-      "id": 149823,
-      "title": "Meteora",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3nuu.jpg",
-      "summary": "Be a meteor in a constant race for survival in a young and chaotic universe by dodging, chasing & taking down other meteors in Meteora. Power up, strategize and put your skills to the test in our spectacular arcade combat racer!",
-      "genres": [
-        "Racing",
-        "Indie"
-      ],
-      "developers": [
-        "Big Boot Games"
-      ],
-      "publishers": [
-        "Big Boot Games"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sca3ip.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sca3ii.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sca3ij.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sca3ik.jpg"
-      ],
-      "hypes": 1,
       "isMajor": false
     },
     {
@@ -4473,36 +4385,6 @@
       "isMajor": false
     },
     {
-      "id": 333047,
-      "title": "RockBeasts",
-      "releaseDate": "2027-01-01",
-      "releaseTimestamp": 1798761600,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9g3z.jpg",
-      "summary": "Lead a band of misfits on a roller-coaster ride to stardom in the age of MTV, rock anthems, and bad haircuts. ROCKBEASTS is a story-driven, role-playing management game that puts you in the shoes of a manager of an up-and-coming rock band.\n\nRock ‘n’ Roll Band Manager: This band has real potential, but they need your help to live up to it. Their tunes can revolutionize the music industry and redefine genres - but what good is a great song if no one hears it? It’s your job to land your clients a record deal and negotiate the terms on their behalf. Will you help them fight for their creative freedom, or sell them out to the industry bigwigs?\n\nCoffee and Cigarettes for Breakfast: Sex, drugs, and rock ’n’ roll can only get you so far. Somebody has to make sure the band is in shape to play the next gig. This is where you come in. Make sure they eat a half-decent meal every now and again, fix their gear, get them to rehearse… Hope you like herding cats!\n\nDon’t Stop Me Now: It’s your job to book the venue, finalize the setlist and ensure the gig goes according to the plan. Each successful performance is a step toward fame and glory. Sure, that “club” was just a grimy basement, and the audience barely outnumbered the band - but even rock legends have to start somewhere, right?",
-      "genres": [
-        "Role-playing (RPG)",
-        "Indie"
-      ],
-      "developers": [
-        "Lichthund"
-      ],
-      "publishers": [
-        "Team17",
-        "Critical Role"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scvi5h.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scvi5i.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scvi5a.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scvi5b.jpg"
-      ],
-      "hypes": 7,
-      "isMajor": false
-    },
-    {
       "id": 347825,
       "title": "Heidi's Legacy: Mountains Calling",
       "releaseDate": "2027-01-01",
@@ -4510,7 +4392,7 @@
       "platforms": [
         "PS5"
       ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9xv6.jpg",
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/codwji.jpg",
       "summary": "Heidi's Legacy is a cozy narrative sim where you care for goats, craft mountain goods, and help villagers rebuild their lives. Experience a peaceful pastoral life, inspired by the Heidi novels, celebrating nature, healing, community, and self-discovery.",
       "genres": [
         "Simulator",
@@ -4778,8 +4660,12 @@
         "Hack and slash/Beat 'em up",
         "Adventure"
       ],
-      "developers": [],
-      "publishers": [],
+      "developers": [
+        "Adeline Software International"
+      ],
+      "publishers": [
+        "[2.21]"
+      ],
       "screenshots": [
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc171ta.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc171t8.jpg",
@@ -4972,6 +4858,58 @@
       "isMajor": false
     },
     {
+      "id": 159299,
+      "title": "Storyteller",
+      "releaseDate": "2027-01-20",
+      "releaseTimestamp": 1800403200,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3hem.jpg",
+      "summary": "With Storyteller you are the one writing the stories! Start with a title, characters and settings and create your own twist on stories familiar and new.",
+      "genres": [
+        "Point-and-click",
+        "Puzzle",
+        "Simulator",
+        "Adventure",
+        "Indie",
+        "Visual Novel"
+      ],
+      "developers": [
+        "Daniel Benmergui"
+      ],
+      "publishers": [
+        "Annapurna Interactive"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scbu7i.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scbu7j.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scbu7k.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scbu7l.jpg"
+      ],
+      "hypes": 2,
+      "isMajor": false
+    },
+    {
+      "id": 415776,
+      "title": "Storyteller Special Edition",
+      "releaseDate": "2027-01-20",
+      "releaseTimestamp": 1800403200,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocsu6.jpg",
+      "summary": "Once upon a time — wait, what comes next again? Drag and drop classic characters onto the page to build surprising stories. This Special Edition includes new chapters and scenarios (like Frankenstein and Hansel & Gretel), post-game content as Jester Stamp Stories and quality-of-life improvements.",
+      "genres": [],
+      "developers": [],
+      "publishers": [
+        "Netflix"
+      ],
+      "screenshots": [],
+      "hypes": 0,
+      "isMajor": false
+    },
+    {
       "id": 348330,
       "title": "Forza Horizon 6",
       "releaseDate": "2027-01-21",
@@ -5117,6 +5055,38 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc101iy.jpg"
       ],
       "hypes": 8,
+      "isMajor": false
+    },
+    {
+      "id": 287707,
+      "title": "Whirlight: No Time To Trip",
+      "releaseDate": "2027-01-21",
+      "releaseTimestamp": 1800489600,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobh9c.jpg",
+      "summary": "In the heart of Verice Bay, a brilliant idea takes shape in the hands of an eccentric inventor and an eclectic artist. Follow Margaret and Hector in a point-and-click graphic adventure that will take you to the edge of space and time to help them avert imminent danger.",
+      "genres": [
+        "Point-and-click",
+        "Puzzle",
+        "Adventure",
+        "Indie"
+      ],
+      "developers": [
+        "imaginarylab"
+      ],
+      "publishers": [
+        "imaginarylab"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scqo8u.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scqo97.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scqo99.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scqo92.jpg"
+      ],
+      "hypes": 5,
       "isMajor": false
     },
     {
@@ -5318,6 +5288,37 @@
       "isMajor": false
     },
     {
+      "id": 366585,
+      "title": "Talaka",
+      "releaseDate": "2027-01-21",
+      "releaseTimestamp": 1800489600,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coafsb.jpg",
+      "summary": "Welcome to Talaka! A fast-paced, combat-driven roguelite that brings Afro-Brazilian mythology to life in a vivid, hand-painted world.",
+      "genres": [
+        "Hack and slash/Beat 'em up",
+        "Adventure",
+        "Indie"
+      ],
+      "developers": [
+        "Potato Kid"
+      ],
+      "publishers": [
+        "Acclaim"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scz4ur.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scz4uy.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scz4v2.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scz4v4.jpg"
+      ],
+      "hypes": 0,
+      "isMajor": false
+    },
+    {
       "id": 429398,
       "title": "Buy the Game, I Have a Gun 2: Online Open World",
       "releaseDate": "2027-01-22",
@@ -5340,6 +5341,26 @@
       "publishers": [
         "Kimulator's Films"
       ],
+      "screenshots": [],
+      "hypes": 0,
+      "isMajor": false
+    },
+    {
+      "id": 433821,
+      "title": "Silver Palace: Of Bygone Dreams and First Snow",
+      "releaseDate": "2027-01-25",
+      "releaseTimestamp": 1800835200,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/codwbk.jpg",
+      "summary": "Version 1.1 of Silver Palace, which brings the Argentide festival, a themed event called A Night in Full Bloom, and Bunsen, the first new 5★ character after launch.",
+      "genres": [
+        "Role-playing (RPG)",
+        "Adventure"
+      ],
+      "developers": [],
+      "publishers": [],
       "screenshots": [],
       "hypes": 0,
       "isMajor": false
@@ -5583,6 +5604,36 @@
       "isMajor": true
     },
     {
+      "id": 333047,
+      "title": "RockBeasts",
+      "releaseDate": "2027-01-27",
+      "releaseTimestamp": 1801008000,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9g3z.jpg",
+      "summary": "Lead a band of misfits on a roller-coaster ride to stardom in the age of MTV, rock anthems, and bad haircuts. ROCKBEASTS is a story-driven, role-playing management game that puts you in the shoes of a manager of an up-and-coming rock band.\n\nRock ‘n’ Roll Band Manager: This band has real potential, but they need your help to live up to it. Their tunes can revolutionize the music industry and redefine genres - but what good is a great song if no one hears it? It’s your job to land your clients a record deal and negotiate the terms on their behalf. Will you help them fight for their creative freedom, or sell them out to the industry bigwigs?\n\nCoffee and Cigarettes for Breakfast: Sex, drugs, and rock ’n’ roll can only get you so far. Somebody has to make sure the band is in shape to play the next gig. This is where you come in. Make sure they eat a half-decent meal every now and again, fix their gear, get them to rehearse… Hope you like herding cats!\n\nDon’t Stop Me Now: It’s your job to book the venue, finalize the setlist and ensure the gig goes according to the plan. Each successful performance is a step toward fame and glory. Sure, that “club” was just a grimy basement, and the audience barely outnumbered the band - but even rock legends have to start somewhere, right?",
+      "genres": [
+        "Role-playing (RPG)",
+        "Indie"
+      ],
+      "developers": [
+        "Lichthund"
+      ],
+      "publishers": [
+        "Team17",
+        "Critical Role"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scvi5h.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scvi5i.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scvi5a.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scvi5b.jpg"
+      ],
+      "hypes": 7,
+      "isMajor": false
+    },
+    {
       "id": 412682,
       "title": "Caladrius 2: Dark Element",
       "releaseDate": "2027-01-27",
@@ -5744,56 +5795,6 @@
       ],
       "screenshots": [
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc154v6.jpg"
-      ],
-      "hypes": 0,
-      "isMajor": false
-    },
-    {
-      "id": 416864,
-      "title": "Fate/Extra Record: Limited Edition",
-      "releaseDate": "2027-01-28",
-      "releaseTimestamp": 1801094400,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocurw.jpg",
-      "summary": "Includes an art book with over 100 pages and a 3-disc soundtrack within a SteelBook.",
-      "genres": [
-        "Role-playing (RPG)"
-      ],
-      "developers": [
-        "TYPE-MOON"
-      ],
-      "publishers": [
-        "Marvelous"
-      ],
-      "screenshots": [],
-      "hypes": 0,
-      "isMajor": false
-    },
-    {
-      "id": 417312,
-      "title": "Aria Blue I: Natsuoto",
-      "releaseDate": "2027-01-28",
-      "releaseTimestamp": 1801094400,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocvi1.jpg",
-      "summary": "Aria Blue I: Natsuoto is a coming-of-age fantasy visual novel that depicts the summer of nine boys and girls. The game will be released in multiple installments, with each installment focusing on one protagonist and two heroines, together weaving a single story that unfolds over the same period of time.",
-      "genres": [
-        "Adventure",
-        "Visual Novel"
-      ],
-      "developers": [],
-      "publishers": [
-        "Entergram"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16clz.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16cm2.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16cm3.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16cm0.jpg"
       ],
       "hypes": 0,
       "isMajor": false
