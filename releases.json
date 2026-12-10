@@ -1,331 +1,7 @@
 {
-  "updatedAt": "2026-12-09T13:57:58.923930+00:00",
-  "count": 202,
+  "updatedAt": "2026-12-10T16:10:36.013140+00:00",
+  "count": 204,
   "releases": [
-    {
-      "id": 236665,
-      "title": "Professor Layton and the New World of Steam",
-      "releaseDate": "2026-12-10",
-      "releaseTimestamp": 1796860800,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/codgg1.jpg",
-      "summary": "Set in America after the end of the Wild West era, this new adventure takes place in Steam Bison, a remarkable town of invention transformed by rapid advances in steam technology. But as something mysterious is taking place there, Professor Layton and Luke find themselves drawn into a new adventure.",
-      "genres": [
-        "Puzzle",
-        "Adventure"
-      ],
-      "developers": [
-        "LEVEL-5"
-      ],
-      "publishers": [
-        "LEVEL-5"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16suk.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16suj.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16suh.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16sun.jpg"
-      ],
-      "hypes": 37,
-      "isMajor": true
-    },
-    {
-      "id": 404715,
-      "title": "Attack on Titan 3",
-      "releaseDate": "2026-12-10",
-      "releaseTimestamp": 1796860800,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocn7y.jpg",
-      "summary": "Experience the story from beginning to end in the ultimate culmination of the Attack on Titan game series. The ODM action has been further refined, delivering the most exhilarating and stylish combat the series has ever seen.",
-      "genres": [
-        "Hack and slash/Beat 'em up"
-      ],
-      "developers": [
-        "Omega Force"
-      ],
-      "publishers": [
-        "Koei Tecmo Games"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13nsq.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13nsr.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13nss.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13nsk.jpg"
-      ],
-      "hypes": 17,
-      "isMajor": true
-    },
-    {
-      "id": 393269,
-      "title": "Stage Tour",
-      "releaseDate": "2026-12-10",
-      "releaseTimestamp": 1796860800,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocriy.jpg",
-      "summary": "Stage Tour is a rhythm-action game that blends familiar, accessible note-highway gameplay with exciting modern twists. It’s poised to rekindle the flame of plastic-instrument rhythm gaming with new features and modes, diverse bandmates and instruments, competitive depth, and seasonal events.",
-      "genres": [
-        "Music"
-      ],
-      "developers": [
-        "RedOctane Games"
-      ],
-      "publishers": [
-        "RedOctane Games"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12fw5.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12fw6.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12fpc.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12fpd.jpg"
-      ],
-      "hypes": 15,
-      "isMajor": true
-    },
-    {
-      "id": 414245,
-      "title": "Ninja Baseball League-Man: Bases Loaded",
-      "releaseDate": "2026-12-10",
-      "releaseTimestamp": 1796860800,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocqe8.jpg",
-      "summary": "Ninja Baseball League-Man: Bases Loaded is an arcade-style beat ’em up that combines baseball and martial arts, this action game has players battling through side-scrolling stages with pitches, swings, grabs, throws, combos, and special attacks. Up to four players can team up in shared-screen co-op to reclaim a stolen trophy.\n\nExpanding on the original arcade release, the game adds a playable character, new stages, an arranged mode with revised enemy layouts, minigames, and newly arranged music alongside the original soundtrack.",
-      "genres": [
-        "Hack and slash/Beat 'em up"
-      ],
-      "developers": [
-        "Irem Software Engineering Co.",
-        "City Connection"
-      ],
-      "publishers": [
-        "City Connection"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14s2s.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14s2t.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14s2u.jpg"
-      ],
-      "hypes": 1,
-      "isMajor": false
-    },
-    {
-      "id": 429328,
-      "title": "Attack on Titan 3: Digital Deluxe Edition",
-      "releaseDate": "2026-12-10",
-      "releaseTimestamp": 1796860800,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/codcxt.jpg",
-      "summary": "Experience the story from beginning to end in the ultimate culmination of the Attack on Titan game series. The ODM action has been further refined, delivering the most exhilarating and stylish combat the series has ever seen.",
-      "genres": [
-        "Hack and slash/Beat 'em up",
-        "Adventure"
-      ],
-      "developers": [
-        "Omega Force"
-      ],
-      "publishers": [
-        "Koei Tecmo"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16llx.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16llu.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16llv.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16lm0.jpg"
-      ],
-      "hypes": 1,
-      "isMajor": false
-    },
-    {
-      "id": 277563,
-      "title": "Aeruta",
-      "releaseDate": "2026-12-10",
-      "releaseTimestamp": 1796860800,
-      "platforms": [
-        "PS4",
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobsls.jpg",
-      "summary": "A bread revolution across the world now begins!\nAeruta is a side-scrolling action game with a shop management twist, fight monsters for materials and use them to make breads, then finally make the deserted town popular again!",
-      "genres": [
-        "Platform",
-        "Role-playing (RPG)",
-        "Simulator",
-        "Adventure",
-        "Indie"
-      ],
-      "developers": [
-        "FromDawn Games"
-      ],
-      "publishers": [
-        "Gravity Game Arise"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scplwl.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scplwn.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scplwo.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scplwq.jpg"
-      ],
-      "hypes": 0,
-      "isMajor": false
-    },
-    {
-      "id": 395144,
-      "title": "Shikhondo: Blue Pieta",
-      "releaseDate": "2026-12-10",
-      "releaseTimestamp": 1796860800,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/codddy.jpg",
-      "summary": "Once more, the hunt for Youkai begins! Across the ocean in a city far, far away, the side-scrolling shoot 'em up action of our two protagonists unfolds! Complete the Pietà of struggle that burns blue with its raging barrage!",
-      "genres": [
-        "Indie"
-      ],
-      "developers": [
-        "DeerFarm"
-      ],
-      "publishers": [
-        "CFK"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12opa.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12opb.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12opc.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12opd.jpg"
-      ],
-      "hypes": 0,
-      "isMajor": false
-    },
-    {
-      "id": 419356,
-      "title": "Agent Skunk: Stink Ops",
-      "releaseDate": "2026-12-10",
-      "releaseTimestamp": 1796860800,
-      "platforms": [
-        "PS5",
-        "PS4"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/codekx.jpg",
-      "summary": "Step into the paws of the world’s stealthiest operative! Play as a highly trained skunk agent on a mission to save the multiverse from an evil zebra commander. Sneak into enemy territory, sabotage operations, and neutralize threats. Cute on the outside, highly effective on the job.\n\nIn this stealth-action adventure, every mission is an opportunity to outsmart your enemies. Slip through bushes, disappear into clouds of smoke, and catch opponents off guard with stealthy takedowns. Need to handle a group of enemies? Unleash your skunk’s signature stink attack to neutralize everyone within its range. Stealth is your greatest weapon, but you can always stand your ground when things get messy!",
-      "genres": [
-        "Adventure"
-      ],
-      "developers": [
-        "Witenovastudio"
-      ],
-      "publishers": [
-        "Witenovastudio"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16quh.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16quj.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16quk.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16quo.jpg"
-      ],
-      "hypes": 0,
-      "isMajor": false
-    },
-    {
-      "id": 427869,
-      "title": "Winter Resort Simulator 3",
-      "releaseDate": "2026-12-10",
-      "releaseTimestamp": 1796860800,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/codeq9.jpg",
-      "summary": "Run your own ski resort in Winter Resort Simulator 3. Operate ropeways, groom slopes and manage snow. Explore the biggest world in the series alone or with friends. Whether you're operating lifts, grooming slopes, or preparing for the next busy season, WRS 3 puts you in charge of the mountain.",
-      "genres": [
-        "Simulator"
-      ],
-      "developers": [
-        "Simuverse"
-      ],
-      "publishers": [
-        "Aerosoft"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16jk9.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16jkb.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16jkc.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16jk3.jpg"
-      ],
-      "hypes": 0,
-      "isMajor": false
-    },
-    {
-      "id": 168662,
-      "title": "Halver",
-      "releaseDate": "2026-12-10",
-      "releaseTimestamp": 1796860800,
-      "platforms": [
-        "PS5",
-        "PS4"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4gtt.jpg",
-      "summary": "Halve the blocks into two equal parts and solve the unique puzzles in a game with a blueprint visual style and meditative music",
-      "genres": [
-        "Platform",
-        "Puzzle",
-        "Adventure",
-        "Indie",
-        "Arcade"
-      ],
-      "developers": [
-        "Gologames"
-      ],
-      "publishers": [
-        "Sobaka Studio",
-        "Gologames"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scpcq9.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scpcqa.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scpcqb.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scpcqc.jpg"
-      ],
-      "hypes": 0,
-      "isMajor": false
-    },
-    {
-      "id": 280931,
-      "title": "Arctic Eggs",
-      "releaseDate": "2026-12-10",
-      "releaseTimestamp": 1796860800,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9cfd.jpg",
-      "summary": "A Sci-Fi Cooking game where you take up the role of a Poultry Peddler stuck in Antarctica and longing for a way out. Sell your illegal eggs to those who look hungry.",
-      "genres": [
-        "Simulator",
-        "Adventure",
-        "Indie"
-      ],
-      "developers": [
-        "The Water Museum"
-      ],
-      "publishers": [
-        "Critical Reflex"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scpzwz.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scpzwv.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scpzwx.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scpzww.jpg"
-      ],
-      "hypes": 0,
-      "isMajor": false
-    },
     {
       "id": 125642,
       "title": "Path of Exile 2",
@@ -502,7 +178,7 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scwrsz.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15izc.jpg"
       ],
-      "hypes": 146,
+      "hypes": 145,
       "isMajor": true
     },
     {
@@ -643,6 +319,32 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14uxr.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14uxs.jpg"
       ],
+      "hypes": 4,
+      "isMajor": false
+    },
+    {
+      "id": 416114,
+      "title": "Ratchet & Clank",
+      "releaseDate": "2026-12-15",
+      "releaseTimestamp": 1797292800,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coctk4.jpg",
+      "summary": "A port of Ratchet & Clank, originally released on PS2, enhanced with up-rendering, rewind, quick save, and custom video filters.",
+      "genres": [
+        "Shooter",
+        "Platform",
+        "Adventure"
+      ],
+      "developers": [
+        "Insomniac Games"
+      ],
+      "publishers": [
+        "Sony Interactive Entertainment"
+      ],
+      "screenshots": [],
       "hypes": 4,
       "isMajor": false
     },
@@ -1017,6 +719,29 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scr409.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scr408.jpg"
       ],
+      "hypes": 0,
+      "isMajor": false
+    },
+    {
+      "id": 416126,
+      "title": "Echoes of Aincrad: Genesis Maidens",
+      "releaseDate": "2026-12-18",
+      "releaseTimestamp": 1797552000,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coctky.jpg",
+      "summary": "“Genesis Maidens” brings a new storyline and side quests that extend players’ journey across new areas of Floors 1 and 2 of Aincrad, while introducing a new ally: Misumi Tozawa, better known as Mito.",
+      "genres": [
+        "Role-playing (RPG)"
+      ],
+      "developers": [
+        "Game Studio Inc."
+      ],
+      "publishers": [
+        "Bandai Namco Entertainment"
+      ],
+      "screenshots": [],
       "hypes": 0,
       "isMajor": false
     },
@@ -3199,36 +2924,6 @@
       "isMajor": false
     },
     {
-      "id": 317854,
-      "title": "Depth Loop",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS4",
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coak0x.jpg",
-      "summary": "A werewolf game set in a deep-sea lab, where the survival of humanity is at stake—does justice lie with humankind or the werewolves?",
-      "genres": [
-        "Adventure",
-        "Visual Novel"
-      ],
-      "developers": [
-        "Kemco"
-      ],
-      "publishers": [
-        "Kemco"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sczcwv.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sczcwx.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sczcx1.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sczcww.jpg"
-      ],
-      "hypes": 0,
-      "isMajor": false
-    },
-    {
       "id": 346954,
       "title": "Never's End",
       "releaseDate": "2026-12-31",
@@ -4038,14 +3733,14 @@
     },
     {
       "id": 395672,
-      "title": "Reanimal: The Expanded World - Chapter 2",
+      "title": "Reanimal: Red Flags",
       "releaseDate": "2026-12-31",
       "releaseTimestamp": 1798675200,
       "platforms": [
         "PS5"
       ],
-      "coverUrl": null,
-      "summary": "",
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/codwvz.jpg",
+      "summary": "The ruins of war finally behind them, The Prisoner and The Soldier take refuge in the abandoned office building first seen at the end of The Prisoner. As they venture deeper into its labyrinthine halls, they awaken a long forgotten darkness. The Prisoner and the Soldier must escape before it engulfs them both.",
       "genres": [
         "Puzzle",
         "Adventure"
@@ -4224,23 +3919,6 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14z9o.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14z9p.jpg"
       ],
-      "hypes": 0,
-      "isMajor": false
-    },
-    {
-      "id": 416126,
-      "title": "Echoes of Aincrad: Genesis Maidens",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coctky.jpg",
-      "summary": "",
-      "genres": [],
-      "developers": [],
-      "publishers": [],
-      "screenshots": [],
       "hypes": 0,
       "isMajor": false
     },
@@ -4526,6 +4204,35 @@
       "isMajor": false
     },
     {
+      "id": 391149,
+      "title": "Meat Grinder",
+      "releaseDate": "2027-01-12",
+      "releaseTimestamp": 1799712000,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/codh7l.jpg",
+      "summary": "You’ve opened your own hot dog shop. Prepare, cook, and serve sausages to your customers. But if you run out of stock… you’ll have to get creative. Discover the town’s dark secrets and decide how far you are willing to go to keep your shop running.",
+      "genres": [
+        "Simulator",
+        "Adventure"
+      ],
+      "developers": [
+        "Panic Panda"
+      ],
+      "publishers": [
+        "Ultimate Games"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc125in.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc125io.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc125ij.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc125il.jpg"
+      ],
+      "hypes": 0,
+      "isMajor": false
+    },
+    {
       "id": 366895,
       "title": "Danganronpa 2x2",
       "releaseDate": "2027-01-14",
@@ -4733,7 +4440,7 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14vzi.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14vzj.jpg"
       ],
-      "hypes": 107,
+      "hypes": 109,
       "isMajor": true
     },
     {
@@ -5152,6 +4859,37 @@
       "isMajor": false
     },
     {
+      "id": 366585,
+      "title": "Talaka",
+      "releaseDate": "2027-01-21",
+      "releaseTimestamp": 1800489600,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coafsb.jpg",
+      "summary": "Welcome to Talaka! A fast-paced, combat-driven roguelite that brings Afro-Brazilian mythology to life in a vivid, hand-painted world.",
+      "genres": [
+        "Hack and slash/Beat 'em up",
+        "Adventure",
+        "Indie"
+      ],
+      "developers": [
+        "Potato Kid"
+      ],
+      "publishers": [
+        "Acclaim"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scz4ur.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scz4uy.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scz4v2.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scz4v4.jpg"
+      ],
+      "hypes": 1,
+      "isMajor": false
+    },
+    {
       "id": 377264,
       "title": "Wandering Sword",
       "releaseDate": "2027-01-21",
@@ -5283,37 +5021,6 @@
       ],
       "screenshots": [
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scecx9.jpg"
-      ],
-      "hypes": 0,
-      "isMajor": false
-    },
-    {
-      "id": 366585,
-      "title": "Talaka",
-      "releaseDate": "2027-01-21",
-      "releaseTimestamp": 1800489600,
-      "platforms": [
-        "PS4",
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coafsb.jpg",
-      "summary": "Welcome to Talaka! A fast-paced, combat-driven roguelite that brings Afro-Brazilian mythology to life in a vivid, hand-painted world.",
-      "genres": [
-        "Hack and slash/Beat 'em up",
-        "Adventure",
-        "Indie"
-      ],
-      "developers": [
-        "Potato Kid"
-      ],
-      "publishers": [
-        "Acclaim"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scz4ur.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scz4uy.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scz4v2.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scz4v4.jpg"
       ],
       "hypes": 0,
       "isMajor": false
@@ -5687,6 +5394,36 @@
       "isMajor": false
     },
     {
+      "id": 67195,
+      "title": "Witchbrook",
+      "releaseDate": "2027-01-28",
+      "releaseTimestamp": 1801094400,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocce4.jpg",
+      "summary": "Experience the thrills and pitfalls of school-life in Witchbrook! Discover a spellbinding isometric pixel art world full of charm and intrigue in this richly detailed magical school and town life simulator.",
+      "genres": [
+        "Role-playing (RPG)",
+        "Simulator",
+        "Indie"
+      ],
+      "developers": [
+        "Chucklefish Games"
+      ],
+      "publishers": [
+        "Chucklefish Games"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/izgkcqt4yazm0wziegfe.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/lxtibsujznw42wnuondo.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc82ye.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc82yg.jpg"
+      ],
+      "hypes": 74,
+      "isMajor": true
+    },
+    {
       "id": 404058,
       "title": "Until Dawn 2",
       "releaseDate": "2027-01-28",
@@ -5712,6 +5449,38 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc154uw.jpg"
       ],
       "hypes": 67,
+      "isMajor": true
+    },
+    {
+      "id": 344655,
+      "title": "Warhammer 40,000: Dark Heresy",
+      "releaseDate": "2027-01-28",
+      "releaseTimestamp": 1801094400,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa03o.jpg",
+      "summary": "Become an acolyte of the Inquisition in this grim dark, party-based, story-driven cRPG. Lead investigations, uncover grand conspiracies, master tactical combat, and wage a secret war against heresy. Make tough choices as a conduit of the God-Emperor’s will.",
+      "genres": [
+        "Role-playing (RPG)",
+        "Strategy",
+        "Turn-based strategy (TBS)",
+        "Tactical",
+        "Adventure"
+      ],
+      "developers": [
+        "Owlcat Games"
+      ],
+      "publishers": [
+        "Owlcat Games"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13cm8.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13cm9.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13cma.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13cmb.jpg"
+      ],
+      "hypes": 30,
       "isMajor": true
     },
     {
@@ -5775,6 +5544,37 @@
       "isMajor": true
     },
     {
+      "id": 249854,
+      "title": "Mirth Island",
+      "releaseDate": "2027-01-28",
+      "releaseTimestamp": 1801094400,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6lvq.jpg",
+      "summary": "You're about to embark on an epic adventure with a young duck who's tired of feeling sad all the time. He's packed his bags, set sail on a rickety boat, and is headed straight for Mirth Island - a place where happiness is said to grow wild like daisies!",
+      "genres": [
+        "Music",
+        "Adventure",
+        "Indie"
+      ],
+      "developers": [
+        "Clay Game Studio"
+      ],
+      "publishers": [
+        "SOEDESCO Publishing"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scmk9l.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scmk9n.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scmk9p.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scmk9x.jpg"
+      ],
+      "hypes": 1,
+      "isMajor": false
+    },
+    {
       "id": 416173,
       "title": "Until Dawn 2: Digital Deluxe Edition",
       "releaseDate": "2027-01-28",
@@ -5795,6 +5595,238 @@
       ],
       "screenshots": [
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc154v6.jpg"
+      ],
+      "hypes": 0,
+      "isMajor": false
+    },
+    {
+      "id": 416864,
+      "title": "Fate/Extra Record: Limited Edition",
+      "releaseDate": "2027-01-28",
+      "releaseTimestamp": 1801094400,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocurw.jpg",
+      "summary": "Includes an art book with over 100 pages and a 3-disc soundtrack within a SteelBook.",
+      "genres": [
+        "Role-playing (RPG)"
+      ],
+      "developers": [
+        "TYPE-MOON"
+      ],
+      "publishers": [
+        "Marvelous"
+      ],
+      "screenshots": [],
+      "hypes": 0,
+      "isMajor": false
+    },
+    {
+      "id": 417312,
+      "title": "Aria Blue I: Natsuoto",
+      "releaseDate": "2027-01-28",
+      "releaseTimestamp": 1801094400,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocvi1.jpg",
+      "summary": "Aria Blue I: Natsuoto is a coming-of-age fantasy visual novel that depicts the summer of nine boys and girls. The game will be released in multiple installments, with each installment focusing on one protagonist and two heroines, together weaving a single story that unfolds over the same period of time.",
+      "genres": [
+        "Adventure",
+        "Visual Novel"
+      ],
+      "developers": [],
+      "publishers": [
+        "Entergram"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16clz.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16cm2.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16cm3.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16cm0.jpg"
+      ],
+      "hypes": 0,
+      "isMajor": false
+    },
+    {
+      "id": 418824,
+      "title": "Fate/Extra Record: Animate Limited Set",
+      "releaseDate": "2027-01-28",
+      "releaseTimestamp": 1801094400,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocxvy.jpg",
+      "summary": "Contains an A4 acrylic panel, playmat, B2 tapestry, and 3 acrylic stands, all with newly drawn art by Wada Arco.",
+      "genres": [
+        "Role-playing (RPG)"
+      ],
+      "developers": [
+        "Meteorise",
+        "TYPE-MOON"
+      ],
+      "publishers": [
+        "Aniplex"
+      ],
+      "screenshots": [],
+      "hypes": 0,
+      "isMajor": false
+    },
+    {
+      "id": 419921,
+      "title": "Aria Blue I: Natsuoto - Famitsu DX Pack",
+      "releaseDate": "2027-01-28",
+      "releaseTimestamp": 1801094400,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coczhy.jpg",
+      "summary": "Contains a B2 tapestry, acrylic panel, tin badge set and a glass",
+      "genres": [
+        "Visual Novel"
+      ],
+      "developers": [],
+      "publishers": [
+        "Entergram"
+      ],
+      "screenshots": [],
+      "hypes": 0,
+      "isMajor": false
+    },
+    {
+      "id": 419922,
+      "title": "Aria Blue I: Natsuoto - WonderGOO Original Limited Set",
+      "releaseDate": "2027-01-28",
+      "releaseTimestamp": 1801094400,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coczhz.jpg",
+      "summary": "Contains two B2 posters and an extra-large tapestry.",
+      "genres": [
+        "Visual Novel"
+      ],
+      "developers": [],
+      "publishers": [
+        "Entergram"
+      ],
+      "screenshots": [],
+      "hypes": 0,
+      "isMajor": false
+    },
+    {
+      "id": 294386,
+      "title": "Harvest Cafe",
+      "releaseDate": "2027-01-28",
+      "releaseTimestamp": 1801094400,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobna4.jpg",
+      "summary": "Explore, grow, repair and cook delicious food! Harvest Cafe combines an open-world adventure with a restaurant business simulation, giving you the opportunity to enjoy farm life.",
+      "genres": [
+        "Simulator",
+        "Adventure",
+        "Indie"
+      ],
+      "developers": [
+        "World of Poly"
+      ],
+      "publishers": [
+        "World of Poly"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12dni.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12dn6.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12dng.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12dn5.jpg"
+      ],
+      "hypes": 0,
+      "isMajor": false
+    },
+    {
+      "id": 348349,
+      "title": "Memoria Wake",
+      "releaseDate": "2027-02-01",
+      "releaseTimestamp": 1801440000,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc5fc.jpg",
+      "summary": "Battle nightmares in the dream world as you unravel reflections of the past in Memoria Wake, an isometric souls-like action-adventure game.",
+      "genres": [
+        "Role-playing (RPG)",
+        "Adventure",
+        "Indie"
+      ],
+      "developers": [
+        "Team Crescendo"
+      ],
+      "publishers": [
+        "Team Crescendo"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxcyy.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxcz2.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxcyh.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxcyl.jpg"
+      ],
+      "hypes": 3,
+      "isMajor": false
+    },
+    {
+      "id": 399999,
+      "title": "Calame",
+      "releaseDate": "2027-02-01",
+      "releaseTimestamp": 1801440000,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc2a7.jpg",
+      "summary": "In this turn-based tactical RPG, renown can change the course of a war. Lead Kenmare and the Panthers against the King of Light, shape the Chronicle through your choices, and wield the Legend to turn battles around.",
+      "genres": [
+        "Role-playing (RPG)",
+        "Strategy",
+        "Tactical"
+      ],
+      "developers": [
+        "Nextale Games"
+      ],
+      "publishers": [
+        "Nextale Games"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13bhb.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13bhc.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13bhd.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13bhe.jpg"
+      ],
+      "hypes": 2,
+      "isMajor": false
+    },
+    {
+      "id": 432295,
+      "title": "The Long Wake: What Remains Observed",
+      "releaseDate": "2027-02-01",
+      "releaseTimestamp": 1801440000,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/codta4.jpg",
+      "summary": "Dessie returns to her hometown in a snowy corner of Europe, only to find its residents gone. Explore, gather clues, and find a way out before time runs out in this third-person retro survival horror with a distinctive low-poly aesthetic, where every attempt may reveal something new.",
+      "genres": [
+        "Adventure"
+      ],
+      "developers": [
+        "Spaceboy"
+      ],
+      "publishers": [],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16zuc.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16zu9.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16zub.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16zue.jpg"
       ],
       "hypes": 0,
       "isMajor": false
