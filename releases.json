@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-11T17:23:57.473696+00:00",
-  "count": 205,
+  "updatedAt": "2026-12-12T16:17:09.827222+00:00",
+  "count": 204,
   "releases": [
     {
       "id": 343335,
@@ -26,7 +26,7 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scwrsz.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15izc.jpg"
       ],
-      "hypes": 147,
+      "hypes": 150,
       "isMajor": true
     },
     {
@@ -590,6 +590,36 @@
         "Bandai Namco Entertainment"
       ],
       "screenshots": [],
+      "hypes": 0,
+      "isMajor": false
+    },
+    {
+      "id": 434654,
+      "title": "The Preservation District",
+      "releaseDate": "2026-12-18",
+      "releaseTimestamp": 1797552000,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxmd.jpg",
+      "summary": "Explore a haunting brutalist city in The Preservation District, an atmospheric first-person puzzle adventure told through holograms, fractured conversations, and the architecture itself. Beneath the concrete high-rises, a voice carries across a courtyard. Look up and someone is still waving from a balcony. Deeper in the district, a line of figures waits for preservation.\n\nBring generators back online, decipher keypad clues, and solve environmental puzzles to open a path through the district. Along the way, linger in a break room or listen at the church doors. Even an ordinary conversation can change how you see the people waiting in that line.\n\nThey called it preservation. Did anyone have a choice?",
+      "genres": [
+        "Puzzle",
+        "Adventure",
+        "Indie"
+      ],
+      "developers": [
+        "CraePlay"
+      ],
+      "publishers": [
+        "Orca Games"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1792d.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1792e.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1792f.jpg"
+      ],
       "hypes": 0,
       "isMajor": false
     },
@@ -1509,31 +1539,6 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scx3gk.jpg"
       ],
       "hypes": 3,
-      "isMajor": false
-    },
-    {
-      "id": 244602,
-      "title": "Cosmic Holidays",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co89o4.jpg",
-      "summary": "Help Cibo find his way in an unknown world. Through gorgeous flora and fauna, Cibo can glide in the wind, bounce, propel or block, absorb impacts or roll, using his power to inflate his head. Learn from hostile nature to make it your ally. Earn Cibo's trust until he reaches his vacation resort!",
-      "genres": [
-        "Adventure",
-        "Indie"
-      ],
-      "developers": [],
-      "publishers": [],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scsg2g.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scsg2i.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scsg2h.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scsg2j.jpg"
-      ],
-      "hypes": 2,
       "isMajor": false
     },
     {
@@ -3961,7 +3966,7 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13ujp.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13uju.jpg"
       ],
-      "hypes": 127,
+      "hypes": 128,
       "isMajor": true
     },
     {
@@ -4018,7 +4023,7 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10tai.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10taj.jpg"
       ],
-      "hypes": 33,
+      "hypes": 34,
       "isMajor": true
     },
     {
@@ -4468,34 +4473,6 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scz4v4.jpg"
       ],
       "hypes": 1,
-      "isMajor": false
-    },
-    {
-      "id": 377264,
-      "title": "Wandering Sword",
-      "releaseDate": "2027-01-21",
-      "releaseTimestamp": 1800489600,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coau0x.jpg",
-      "summary": "The hit pixel-art RPG set in the world of Chinese martial arts is finally coming to PlayStation!\nPlay as a young swordsman gravely injured after being caught in a violent conflict.\nHaving narrowly escaped death, you set out on a journey to master the martial arts and fulfill your destiny as a true hero in a vast wuxia world.\nIncludes Original DLC\nAll DLC released on other platforms is included:\n“Immortal Trails Across the Blue Sea”\n“Mount Pack: The Supreme Steed”",
-      "genres": [
-        "Role-playing (RPG)"
-      ],
-      "developers": [
-        "The Swordman Studio"
-      ],
-      "publishers": [
-        "Clouded Leopard Entertainment Inc."
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12ixz.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12ixv.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12ixx.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12ixy.jpg"
-      ],
-      "hypes": 0,
       "isMajor": false
     },
     {
@@ -5028,7 +5005,7 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc154uv.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc154uw.jpg"
       ],
-      "hypes": 69,
+      "hypes": 72,
       "isMajor": true
     },
     {
@@ -5527,7 +5504,7 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12ytw.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12ytx.jpg"
       ],
-      "hypes": 122,
+      "hypes": 126,
       "isMajor": true
     },
     {
@@ -5711,7 +5688,7 @@
       "platforms": [
         "PS5"
       ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coajoq.jpg",
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxk3.jpg",
       "summary": "In this action adventure, play as Demi and venture through the wondrous world of Somnus. Tasked by a mysterious voice, you must destroy the legendary Accursed Beasts to save the world. Use your attacks and abilities to slay enemies, solve puzzles, and uncover the truth behind an ancient history.",
       "genres": [
         "Adventure",
@@ -5817,7 +5794,7 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10tdi.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10tde.jpg"
       ],
-      "hypes": 171,
+      "hypes": 174,
       "isMajor": true
     },
     {
