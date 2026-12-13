@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T16:17:09.827222+00:00",
+  "updatedAt": "2026-12-13T15:16:19.698649+00:00",
   "count": 204,
   "releases": [
     {
@@ -26,7 +26,7 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scwrsz.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15izc.jpg"
       ],
-      "hypes": 150,
+      "hypes": 151,
       "isMajor": true
     },
     {
@@ -250,6 +250,35 @@
         "Secret Mode"
       ],
       "screenshots": [],
+      "hypes": 0,
+      "isMajor": false
+    },
+    {
+      "id": 429437,
+      "title": "Halo: Campaign Evolved - Firefight Update",
+      "releaseDate": "2026-12-15",
+      "releaseTimestamp": 1797292800,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/codd5e.jpg",
+      "summary": "The free Firefight Update adds the four-player cooperative PvE mode to Halo: Campaign Evolved.",
+      "genres": [
+        "Shooter",
+        "Adventure"
+      ],
+      "developers": [
+        "Halo Studios"
+      ],
+      "publishers": [
+        "Xbox Game Studios"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc179pc.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc179pe.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc179ph.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc179p9.jpg"
+      ],
       "hypes": 0,
       "isMajor": false
     },
@@ -4441,7 +4470,7 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1786k.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1786m.jpg"
       ],
-      "hypes": 1,
+      "hypes": 2,
       "isMajor": false
     },
     {
@@ -4951,6 +4980,34 @@
       "isMajor": false
     },
     {
+      "id": 404058,
+      "title": "Until Dawn 2",
+      "releaseDate": "2027-01-28",
+      "releaseTimestamp": 1801094400,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocvjf.jpg",
+      "summary": "Ready to die for likes? Join a team of ambitious ghost hunters as they chase their next viral hit on a remote island haunted by a woman’s chilling story of demons and ghostly phenomena.\n\nWhen the tale begins to manifest in terrifying ways, the group will have to fight their own fear—and anything else that gets in their way – to get off the island alive. Their lives are in your hands. Make every choice count.",
+      "genres": [
+        "Adventure"
+      ],
+      "developers": [
+        "Firesprite Ltd"
+      ],
+      "publishers": [
+        "Sony Interactive Entertainment"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc154uz.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc154uu.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc154uv.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc154uw.jpg"
+      ],
+      "hypes": 74,
+      "isMajor": true
+    },
+    {
       "id": 67195,
       "title": "Witchbrook",
       "releaseDate": "2027-01-28",
@@ -4978,34 +5035,6 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc82yg.jpg"
       ],
       "hypes": 74,
-      "isMajor": true
-    },
-    {
-      "id": 404058,
-      "title": "Until Dawn 2",
-      "releaseDate": "2027-01-28",
-      "releaseTimestamp": 1801094400,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocvjf.jpg",
-      "summary": "Ready to die for likes? Join a team of ambitious ghost hunters as they chase their next viral hit on a remote island haunted by a woman’s chilling story of demons and ghostly phenomena.\n\nWhen the tale begins to manifest in terrifying ways, the group will have to fight their own fear—and anything else that gets in their way – to get off the island alive. Their lives are in your hands. Make every choice count.",
-      "genres": [
-        "Adventure"
-      ],
-      "developers": [
-        "Firesprite Ltd"
-      ],
-      "publishers": [
-        "Sony Interactive Entertainment"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc154uz.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc154uu.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc154uv.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc154uw.jpg"
-      ],
-      "hypes": 72,
       "isMajor": true
     },
     {
@@ -5794,32 +5823,8 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10tdi.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10tde.jpg"
       ],
-      "hypes": 174,
+      "hypes": 175,
       "isMajor": true
-    },
-    {
-      "id": 427207,
-      "title": "1000xResist: Deluxe Edition",
-      "releaseDate": "2027-02-12",
-      "releaseTimestamp": 1802390400,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coda2l.jpg",
-      "summary": "The Deluxe Edition includes a holographic set of six pin-back buttons, a Watcher magnet, six original trading cards, a new cover and folded poster—each with original artwork by Kat Tsai—four art cards, and a mock Pacific Skies plane ticket.",
-      "genres": [
-        "Adventure",
-        "Indie"
-      ],
-      "developers": [
-        "sunset visitor 斜陽過客"
-      ],
-      "publishers": [
-        "Fangamer"
-      ],
-      "screenshots": [],
-      "hypes": 0,
-      "isMajor": false
     }
   ]
 }
