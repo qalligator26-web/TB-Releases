@@ -1,143 +1,7 @@
 {
-  "updatedAt": "2026-12-13T15:16:19.698649+00:00",
+  "updatedAt": "2026-12-14T16:37:45.432499+00:00",
   "count": 204,
   "releases": [
-    {
-      "id": 343335,
-      "title": "Silver Palace",
-      "releaseDate": "2026-12-14",
-      "releaseTimestamp": 1797206400,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxey.jpg",
-      "summary": "Silver Palace is an upcoming open‑world detective action‑adventure RPG developed by Silver Studio and published by Elementa worldwide. It is set in the sprawling Victorian‑style metropolis of Sylvanea, built upon the revolutionary element known as Silver Liquid that has fueled its industrial and social transformation. Players assume the role of a detective tasked with unraveling complex criminal conspiracies and uncovering hidden truths scattered throughout the city. The game seamlessly blends open‑world exploration with dynamic real‑time combat, featuring character switching, skill combos, and QTE‑style finishers. Traversal options include horseback riding, aerial wire‑grappling, and free‑running across richly detailed environments. Silver Palace is built on Unreal Engine 5, delivering high‑fidelity anime‑inspired visuals and cinematic battle sequences. It will be available on PC, major consoles, iOS, and Android devices with pre‑registration now open for global audiences. The title adopts a free‑to‑play model enhanced by gacha mechanics for character and gear progression. An 11‑minute gameplay showcase has been released, offering a deep dive into the game’s mechanics and world‑building. No firm release date has been announced, but further details and developer updates will be shared via the official website and social channels.",
-      "genres": [
-        "Role-playing (RPG)",
-        "Adventure"
-      ],
-      "developers": [],
-      "publishers": [
-        "Elementa"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scwrt1.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scwrt0.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scwrsz.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15izc.jpg"
-      ],
-      "hypes": 151,
-      "isMajor": true
-    },
-    {
-      "id": 200611,
-      "title": "Dome Keeper",
-      "releaseDate": "2026-12-14",
-      "releaseTimestamp": 1797206400,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4tbs.jpg",
-      "summary": "Defend against waves of alien monsters in this unique roguelike action mining game. Use the time between attacks to dig beneath the surface in search of valuable resources and relics – deliver them back to your dome to unlock powerful upgrades and useful new gadgets.\nBut it won’t be long until the relentless monsters return - do you risk delving deeper into the mine? Or return to base and prepare for imminent attack? The choice is yours, but make it quickly!",
-      "genres": [
-        "Tactical",
-        "Indie",
-        "Arcade"
-      ],
-      "developers": [
-        "Bippinbits"
-      ],
-      "publishers": [
-        "Raw Fury"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scz0e5.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scz0e6.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scz0eb.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scz0e8.jpg"
-      ],
-      "hypes": 2,
-      "isMajor": false
-    },
-    {
-      "id": 386172,
-      "title": "Stardust: Wish of Witch",
-      "releaseDate": "2026-12-14",
-      "releaseTimestamp": 1797206400,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod5nd.jpg",
-      "summary": "STARDUST: Wish of Witch is a single-player SRPG beautifully crafted in pixel art. Follow the secret of the wish-granting star and join the adventure of the girl “Star” and the mage “Yu”.",
-      "genres": [
-        "Role-playing (RPG)",
-        "Strategy",
-        "Turn-based strategy (TBS)",
-        "Tactical",
-        "Indie"
-      ],
-      "developers": [
-        "Kniv Studio"
-      ],
-      "publishers": [
-        "Kniv Studio",
-        "Silver Lining Interactive"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15vmf.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15vmg.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15vme.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15vmd.jpg"
-      ],
-      "hypes": 1,
-      "isMajor": false
-    },
-    {
-      "id": 390951,
-      "title": "WWE 2K26: Ringside Pass Premium Season 6",
-      "releaseDate": "2026-12-14",
-      "releaseTimestamp": 1797206400,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": null,
-      "summary": "",
-      "genres": [],
-      "developers": [],
-      "publishers": [],
-      "screenshots": [],
-      "hypes": 0,
-      "isMajor": false
-    },
-    {
-      "id": 427345,
-      "title": "Frostpunk 2: The Surge",
-      "releaseDate": "2026-12-14",
-      "releaseTimestamp": 1797206400,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coda9e.jpg",
-      "summary": "Experience a highly story-driven campaign set in a brand-new region far beyond previous borders.",
-      "genres": [
-        "Simulator",
-        "Strategy"
-      ],
-      "developers": [
-        "11 bit studios"
-      ],
-      "publishers": [
-        "11 bit studios"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16co2.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16co6.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16co5.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16co7.jpg"
-      ],
-      "hypes": 0,
-      "isMajor": false
-    },
     {
       "id": 414849,
       "title": "Sanitarium Enhanced",
@@ -4024,7 +3888,7 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14vzi.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14vzj.jpg"
       ],
-      "hypes": 111,
+      "hypes": 110,
       "isMajor": true
     },
     {
@@ -4381,6 +4245,37 @@
       "isMajor": false
     },
     {
+      "id": 422303,
+      "title": "Forza Horizon 6: Racers Paradise",
+      "releaseDate": "2027-01-21",
+      "releaseTimestamp": 1800489600,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxcx.jpg",
+      "summary": "Discover Okinawa, a tropical racer's paradise and Forza Horizon's largest expansion map yet, in an exhilarating celebration of light and speed! Win your place at the top of four diverse Racing Scenes to earn the right to challenge the Island Boss, played by Sung Kang. Make a name for yourself in an all-new campaign, as you embark on breathtaking drives across the sparkling Reef Coast, dense Tropical Forest, lush Farmlands, and the bright neon-lit city of Naha.",
+      "genres": [
+        "Racing",
+        "Simulator",
+        "Sport",
+        "Arcade"
+      ],
+      "developers": [
+        "Playground Games"
+      ],
+      "publishers": [
+        "Xbox Game Studios"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1786j.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1786l.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1786k.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1786m.jpg"
+      ],
+      "hypes": 4,
+      "isMajor": false
+    },
+    {
       "id": 113351,
       "title": "Panzer Dragoon Zwei: Remake",
       "releaseDate": "2027-01-21",
@@ -4438,37 +4333,6 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11fsg.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11fs9.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11fse.jpg"
-      ],
-      "hypes": 2,
-      "isMajor": false
-    },
-    {
-      "id": 422303,
-      "title": "Forza Horizon 6: Racers Paradise",
-      "releaseDate": "2027-01-21",
-      "releaseTimestamp": 1800489600,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxcx.jpg",
-      "summary": "Discover Okinawa, a tropical racer's paradise and Forza Horizon's largest expansion map yet, in an exhilarating celebration of light and speed! Win your place at the top of four diverse Racing Scenes to earn the right to challenge the Island Boss, played by Sung Kang. Make a name for yourself in an all-new campaign, as you embark on breathtaking drives across the sparkling Reef Coast, dense Tropical Forest, lush Farmlands, and the bright neon-lit city of Naha.",
-      "genres": [
-        "Racing",
-        "Simulator",
-        "Sport",
-        "Arcade"
-      ],
-      "developers": [
-        "Playground Games"
-      ],
-      "publishers": [
-        "Xbox Game Studios"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1786j.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1786l.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1786k.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1786m.jpg"
       ],
       "hypes": 2,
       "isMajor": false
@@ -4665,6 +4529,31 @@
       "isMajor": false
     },
     {
+      "id": 404720,
+      "title": "Street Fighter 6: Year 4 - Tifa",
+      "releaseDate": "2027-01-26",
+      "releaseTimestamp": 1800921600,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxdr.jpg",
+      "summary": "From the Final Fantasy VII Remake Series, Premium Heart, Tifa brings her fighting spirit into the world of Street Fighter!",
+      "genres": [],
+      "developers": [],
+      "publishers": [
+        "Capcom"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1788e.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1788f.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1788g.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1788h.jpg"
+      ],
+      "hypes": 4,
+      "isMajor": false
+    },
+    {
       "id": 339785,
       "title": "Voivod: The Nuclear Warrior",
       "releaseDate": "2027-01-26",
@@ -4691,31 +4580,6 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scw8yx.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scw8yy.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scw8yz.jpg"
-      ],
-      "hypes": 3,
-      "isMajor": false
-    },
-    {
-      "id": 404720,
-      "title": "Street Fighter 6: Year 4 - Tifa",
-      "releaseDate": "2027-01-26",
-      "releaseTimestamp": 1800921600,
-      "platforms": [
-        "PS4",
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxdr.jpg",
-      "summary": "From the Final Fantasy VII Remake Series, Premium Heart, Tifa brings her fighting spirit into the world of Street Fighter!",
-      "genres": [],
-      "developers": [],
-      "publishers": [
-        "Capcom"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1788e.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1788f.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1788g.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1788h.jpg"
       ],
       "hypes": 3,
       "isMajor": false
@@ -5533,7 +5397,7 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12ytw.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12ytx.jpg"
       ],
-      "hypes": 126,
+      "hypes": 128,
       "isMajor": true
     },
     {
@@ -5823,8 +5687,138 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10tdi.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10tde.jpg"
       ],
-      "hypes": 175,
+      "hypes": 176,
       "isMajor": true
+    },
+    {
+      "id": 427207,
+      "title": "1000xResist: Deluxe Edition",
+      "releaseDate": "2027-02-12",
+      "releaseTimestamp": 1802390400,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coda2l.jpg",
+      "summary": "The Deluxe Edition includes a holographic set of six pin-back buttons, a Watcher magnet, six original trading cards, a new cover and folded poster—each with original artwork by Kat Tsai—four art cards, and a mock Pacific Skies plane ticket.",
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "developers": [
+        "sunset visitor 斜陽過客"
+      ],
+      "publishers": [
+        "Fangamer"
+      ],
+      "screenshots": [],
+      "hypes": 0,
+      "isMajor": false
+    },
+    {
+      "id": 418348,
+      "title": "Romancing SaGa 3: Destinies United - Digital Deluxe Version",
+      "releaseDate": "2027-02-13",
+      "releaseTimestamp": 1802476800,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": null,
+      "summary": "",
+      "genres": [],
+      "developers": [],
+      "publishers": [],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc158kn.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc158kp.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc158kq.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc158kr.jpg"
+      ],
+      "hypes": 0,
+      "isMajor": false
+    },
+    {
+      "id": 92550,
+      "title": "Fable",
+      "releaseDate": "2027-02-18",
+      "releaseTimestamp": 1802908800,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobc6d.jpg",
+      "summary": "Become the Hero you want to be in an immersive open-world action-RPG where each choice shapes your journey, reputation is everything, and fairytale endings are never guaranteed.",
+      "genres": [
+        "Role-playing (RPG)",
+        "Adventure"
+      ],
+      "developers": [
+        "Playground Games"
+      ],
+      "publishers": [
+        "Xbox Game Studios"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scsoet.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scsoeu.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scsoew.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scsoev.jpg"
+      ],
+      "hypes": 455,
+      "isMajor": true
+    },
+    {
+      "id": 348210,
+      "title": "Persona 4 Revival",
+      "releaseDate": "2027-02-18",
+      "releaseTimestamp": 1802908800,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc7iu.jpg",
+      "summary": "Who’s on Air? Legend has it that a mysterious broadcast known as the \"Midnight Channel\" appears only on rainy nights. The day after it airs, a corpse is found in Inaba, a quiet and peaceful town in rural Japan suddenly thrown into turmoil. To uncover the truth behind these chilling mysteries, you and your friends form an investigation team to unravel the secrets of the Midnight Channel and the bizarre murders. As your adventure unfolds, you face off against \"Shadows,\" eerie manifestations of individuals' darker selves. Together, you awaken a hidden power called \"Persona\" and embark on a journey to prevent more tragedies while uncovering the truth behind the chaos.",
+      "genres": [
+        "Role-playing (RPG)",
+        "Adventure"
+      ],
+      "developers": [
+        "P Studio"
+      ],
+      "publishers": [
+        "Atlus",
+        "Sega"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13qdr.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13qds.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13qdt.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13qdu.jpg"
+      ],
+      "hypes": 76,
+      "isMajor": true
+    },
+    {
+      "id": 405121,
+      "title": "Persona 4 Revival: Limited Box",
+      "releaseDate": "2027-02-18",
+      "releaseTimestamp": 1802908800,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc76e.jpg",
+      "summary": "Contains a Mayonaka TV-style smartphone pouch, a limited edition original T-Shirt (size L), a 48-pages artbook and Persona 4 Revival: Ultramarine Costume Set",
+      "genres": [
+        "Role-playing (RPG)",
+        "Adventure"
+      ],
+      "developers": [
+        "P Studio"
+      ],
+      "publishers": [
+        "Atlus",
+        "Sega"
+      ],
+      "screenshots": [],
+      "hypes": 0,
+      "isMajor": false
     }
   ]
 }
