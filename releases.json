@@ -1,151 +1,7 @@
 {
-  "updatedAt": "2026-12-14T16:37:45.432499+00:00",
-  "count": 204,
+  "updatedAt": "2026-12-15T21:00:04.808701+00:00",
+  "count": 207,
   "releases": [
-    {
-      "id": 414849,
-      "title": "Sanitarium Enhanced",
-      "releaseDate": "2026-12-15",
-      "releaseTimestamp": 1797292800,
-      "platforms": [
-        "PS4",
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocr8u.jpg",
-      "summary": "The timeless psychological horror point-and-click adventure Sanitarium returns with new enhancements. Originally released in 1998 and named Adventure Game of the Year, Sanitarium Enhanced adds full controller support, quality of life improvements, and never-before-seen bonus materials.",
-      "genres": [
-        "Point-and-click",
-        "Puzzle",
-        "Adventure"
-      ],
-      "developers": [
-        "QUByte Games Studio. LLC",
-        "DreamForge Intertainment"
-      ],
-      "publishers": [
-        "Ziggurat Interactive"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14uxu.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14uxv.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14uxr.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14uxs.jpg"
-      ],
-      "hypes": 4,
-      "isMajor": false
-    },
-    {
-      "id": 416114,
-      "title": "Ratchet & Clank",
-      "releaseDate": "2026-12-15",
-      "releaseTimestamp": 1797292800,
-      "platforms": [
-        "PS4",
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coctk4.jpg",
-      "summary": "A port of Ratchet & Clank, originally released on PS2, enhanced with up-rendering, rewind, quick save, and custom video filters.",
-      "genres": [
-        "Shooter",
-        "Platform",
-        "Adventure"
-      ],
-      "developers": [
-        "Insomniac Games"
-      ],
-      "publishers": [
-        "Sony Interactive Entertainment"
-      ],
-      "screenshots": [],
-      "hypes": 4,
-      "isMajor": false
-    },
-    {
-      "id": 398212,
-      "title": "You're Nuts!",
-      "releaseDate": "2026-12-15",
-      "releaseTimestamp": 1797292800,
-      "platforms": [
-        "PS5",
-        "PS4"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobx3o.jpg",
-      "summary": "Escape from a decaying industrial maze where logic is the only way out. Scout for shortcuts, scavenge parts to craft upgrades and make sure to come back to your safety hub each day to protect your cover. A cozy co-op adventure for 1-4 sentient robots. Can you find the key and reach the exit in time?",
-      "genres": [
-        "Puzzle",
-        "Strategy",
-        "Adventure"
-      ],
-      "developers": [
-        "EP Games"
-      ],
-      "publishers": [
-        "EP Games"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12xey.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12xez.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12xf0.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12xex.jpg"
-      ],
-      "hypes": 0,
-      "isMajor": false
-    },
-    {
-      "id": 433236,
-      "title": "Fangtopia: Winter Celebrations",
-      "releaseDate": "2026-12-15",
-      "releaseTimestamp": 1797292800,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/codvb8.jpg",
-      "summary": "",
-      "genres": [
-        "Puzzle",
-        "Simulator",
-        "Strategy",
-        "Indie"
-      ],
-      "developers": [
-        "Absolutely Games"
-      ],
-      "publishers": [
-        "Secret Mode"
-      ],
-      "screenshots": [],
-      "hypes": 0,
-      "isMajor": false
-    },
-    {
-      "id": 429437,
-      "title": "Halo: Campaign Evolved - Firefight Update",
-      "releaseDate": "2026-12-15",
-      "releaseTimestamp": 1797292800,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/codd5e.jpg",
-      "summary": "The free Firefight Update adds the four-player cooperative PvE mode to Halo: Campaign Evolved.",
-      "genres": [
-        "Shooter",
-        "Adventure"
-      ],
-      "developers": [
-        "Halo Studios"
-      ],
-      "publishers": [
-        "Xbox Game Studios"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc179pc.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc179pe.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc179ph.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc179p9.jpg"
-      ],
-      "hypes": 0,
-      "isMajor": false
-    },
     {
       "id": 428997,
       "title": "Haul Yeah!",
@@ -517,6 +373,37 @@
       "isMajor": false
     },
     {
+      "id": 330638,
+      "title": "Cast n Chill",
+      "releaseDate": "2026-12-21",
+      "releaseTimestamp": 1797811200,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9ssc.jpg",
+      "summary": "Cast n Chill is a cozy idle (and active) fishing game where you explore serene lakes, rivers, and oceans. Catch rare fish, upgrade your gear and reel in legendary catches - all with your loyal companion by your side.",
+      "genres": [
+        "Role-playing (RPG)",
+        "Simulator",
+        "Sport",
+        "Indie"
+      ],
+      "developers": [
+        "Wombat Brawler"
+      ],
+      "publishers": [
+        "Wombat Brawler"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scv9p5.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scv9p6.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scv9p7.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxme1.jpg"
+      ],
+      "hypes": 5,
+      "isMajor": false
+    },
+    {
       "id": 375422,
       "title": "Heavy Duty",
       "releaseDate": "2026-12-26",
@@ -603,65 +490,6 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13bot.jpg"
       ],
       "hypes": 27,
-      "isMajor": true
-    },
-    {
-      "id": 338089,
-      "title": "Starseeker: Astroneer Expeditions",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc029.jpg",
-      "summary": "STARSEEKER is a new game set within the Astroneer universe with a focus on discovery, cooperative expeditions, and camaraderie. Exploring deep space on the ESS Starseeker, players will need to work together with the entire crew of the space station to complete planet- wide objectives across a multitude of star systems using cutting edge technology.",
-      "genres": [
-        "Adventure"
-      ],
-      "developers": [
-        "System Era Softworks"
-      ],
-      "publishers": [
-        "Devolver Digital"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scw2tv.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scw2tx.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scw2tw.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scw2ty.jpg"
-      ],
-      "hypes": 25,
-      "isMajor": true
-    },
-    {
-      "id": 309799,
-      "title": "Truckful",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS4",
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8qbv.jpg",
-      "summary": "Drive your pickup truck through seemingly peaceful countryside valleys, deliver much-needed goods to local townsfolk and unravel the small town mystery. Beware, the old forest is watching.",
-      "genres": [
-        "Adventure",
-        "Indie"
-      ],
-      "developers": [
-        "MythicOwl"
-      ],
-      "publishers": [
-        "PocketPair",
-        "MythicOwl"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sct6b5.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sct6b6.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sct6b0.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sct6b2.jpg"
-      ],
-      "hypes": 19,
       "isMajor": true
     },
     {
@@ -984,28 +812,6 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sckjc5.jpg"
       ],
       "hypes": 6,
-      "isMajor": false
-    },
-    {
-      "id": 288507,
-      "title": "V.E.D.A: The Awakening of Souls",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobzvf.jpg",
-      "summary": "V.E.D.A is a Soulslike training game with weighty combat and exploration. The protagonist, awakened with no memory, undergoes combat training in a training simulator and uncovers hidden secrets. You too can enter the Soulslike genre. Don't hesitate.",
-      "genres": [],
-      "developers": [],
-      "publishers": [],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scqry2.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scqry8.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scqryd.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scqryk.jpg"
-      ],
-      "hypes": 5,
       "isMajor": false
     },
     {
@@ -2493,37 +2299,6 @@
       "isMajor": false
     },
     {
-      "id": 226009,
-      "title": "Huni Kuin: Beya Xinã Bena",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS4",
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6jl0.jpg",
-      "summary": "A 2D platform game about the ancient stories of the Huni Kuin indigenous people, who live in the Brazilian Amazon. The entire game was produced in collaboration with the Huni Kuin communities of the Jordão river, in Acre.",
-      "genres": [
-        "Platform",
-        "Adventure",
-        "Indie"
-      ],
-      "developers": [
-        "The Philosophical School of Games"
-      ],
-      "publishers": [
-        "QUByte Interactive"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scjvr8.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scjvr0.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scjvqy.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scjvrb.jpg"
-      ],
-      "hypes": 0,
-      "isMajor": false
-    },
-    {
       "id": 307430,
       "title": "Residiuum: Tales of Coral",
       "releaseDate": "2026-12-31",
@@ -3431,37 +3206,6 @@
       "isMajor": false
     },
     {
-      "id": 411584,
-      "title": "Titanic Escape Simulator",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocm0l.jpg",
-      "summary": "Investigate a dark mystery aboard the RMS Titanic before the final night becomes a fight for survival. Explore, solve puzzles, uncover secrets, and make impossible choices as history’s most famous ship sinks beneath the Atlantic.",
-      "genres": [
-        "Simulator",
-        "Adventure",
-        "Indie"
-      ],
-      "developers": [
-        "MagicProStudio",
-        "Vintage Digital Revival"
-      ],
-      "publishers": [
-        "MagicProStudio"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14o5i.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14o5j.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14o5k.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14o5l.jpg"
-      ],
-      "hypes": 0,
-      "isMajor": false
-    },
-    {
       "id": 422257,
       "title": "Kingdom Two Crowns: Pharaoh Lands",
       "releaseDate": "2026-12-31",
@@ -3798,7 +3542,7 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15o77.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15o78.jpg"
       ],
-      "hypes": 0,
+      "hypes": 1,
       "isMajor": false
     },
     {
@@ -3859,7 +3603,7 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13ujp.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13uju.jpg"
       ],
-      "hypes": 128,
+      "hypes": 129,
       "isMajor": true
     },
     {
@@ -3888,7 +3632,7 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14vzi.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14vzj.jpg"
       ],
-      "hypes": 110,
+      "hypes": 111,
       "isMajor": true
     },
     {
@@ -4492,7 +4236,9 @@
         "Adventure"
       ],
       "developers": [],
-      "publishers": [],
+      "publishers": [
+        "Elementa"
+      ],
       "screenshots": [],
       "hypes": 0,
       "isMajor": false
@@ -4868,7 +4614,7 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc154uv.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc154uw.jpg"
       ],
-      "hypes": 74,
+      "hypes": 75,
       "isMajor": true
     },
     {
@@ -5397,7 +5143,7 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12ytw.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12ytx.jpg"
       ],
-      "hypes": 128,
+      "hypes": 129,
       "isMajor": true
     },
     {
@@ -5462,6 +5208,35 @@
       ],
       "hypes": 11,
       "isMajor": true
+    },
+    {
+      "id": 152446,
+      "title": "They Are Here: Alien Abduction Horror",
+      "releaseDate": "2027-02-04",
+      "releaseTimestamp": 1801699200,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co46de.jpg",
+      "summary": "They Are Here is a first-person horror story about a journalist who witnessed an alien abduction at the Grayswood farm. Explore the area armed with a flashlight. Take photos of evidence of aliens presence and get to the bottom of the horrifying truth.",
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "developers": [
+        "DEKLAZON"
+      ],
+      "publishers": [
+        "PQube"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scai7g.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scai7k.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scai82.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scai7n.jpg"
+      ],
+      "hypes": 9,
+      "isMajor": false
     },
     {
       "id": 415836,
@@ -5687,7 +5462,7 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10tdi.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10tde.jpg"
       ],
-      "hypes": 176,
+      "hypes": 179,
       "isMajor": true
     },
     {
@@ -5735,6 +5510,37 @@
       ],
       "hypes": 0,
       "isMajor": false
+    },
+    {
+      "id": 387496,
+      "title": "WheelMates",
+      "releaseDate": "2027-02-17",
+      "releaseTimestamp": 1802822400,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coctq3.jpg",
+      "summary": "Dive into a 2-player co-op driving adventure with RC cars. With Friend’s Pass, your friend joins for free. Explore the professor’s home laboratory, solve puzzles, find hidden paths, and uncover what happened inside.",
+      "genres": [
+        "Puzzle",
+        "Racing",
+        "Adventure",
+        "Indie"
+      ],
+      "developers": [
+        "Firevolt"
+      ],
+      "publishers": [
+        "Firevolt"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11ii5.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13rir.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13riu.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13riv.jpg"
+      ],
+      "hypes": 16,
+      "isMajor": true
     },
     {
       "id": 92550,
@@ -5796,6 +5602,94 @@
       "isMajor": true
     },
     {
+      "id": 349047,
+      "title": "Mr Magpie's Harmless Card Game",
+      "releaseDate": "2027-02-18",
+      "releaseTimestamp": 1802908800,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9yqq.jpg",
+      "summary": "A push-your-luck roguelike deckbuilder. Set in a corporate backrooms. Played against a creepy puppet.",
+      "genres": [
+        "Strategy",
+        "Turn-based strategy (TBS)",
+        "Indie"
+      ],
+      "developers": [
+        "Giant Light Studios"
+      ],
+      "publishers": [
+        "Behaviour Interactive",
+        "Gambit Digital"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxg2v.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxg2u.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxg2t.jpg"
+      ],
+      "hypes": 6,
+      "isMajor": false
+    },
+    {
+      "id": 385020,
+      "title": "Whisk",
+      "releaseDate": "2027-02-18",
+      "releaseTimestamp": 1802908800,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob9sn.jpg",
+      "summary": "Whisk is a two-player platformer about shared movement and communication. Coordinate jumps, climbs and throws with a partner to get every Dreamcat home.",
+      "genres": [
+        "Platform",
+        "Indie"
+      ],
+      "developers": [
+        "Double Dusk",
+        "Double Dusk"
+      ],
+      "publishers": [
+        "Atari",
+        "Double Dusk",
+        "Shochiku"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc118q2.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc118q3.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc118q0.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc118q1.jpg"
+      ],
+      "hypes": 3,
+      "isMajor": false
+    },
+    {
+      "id": 405184,
+      "title": "Persona 4 Revival: Digital Deluxe Edition",
+      "releaseDate": "2027-02-18",
+      "releaseTimestamp": 1802908800,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc79q.jpg",
+      "summary": "",
+      "genres": [
+        "Role-playing (RPG)",
+        "Adventure"
+      ],
+      "developers": [
+        "P Studio"
+      ],
+      "publishers": [
+        "Sega",
+        "Atlus"
+      ],
+      "screenshots": [],
+      "hypes": 1,
+      "isMajor": false
+    },
+    {
       "id": 405121,
       "title": "Persona 4 Revival: Limited Box",
       "releaseDate": "2027-02-18",
@@ -5818,6 +5712,204 @@
       ],
       "screenshots": [],
       "hypes": 0,
+      "isMajor": false
+    },
+    {
+      "id": 407692,
+      "title": "Fable: Premium Edition",
+      "releaseDate": "2027-02-18",
+      "releaseTimestamp": 1802908800,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod3qx.jpg",
+      "summary": "Fable Premium Edition includes the full game with Early Access, letting you play up to 5 days before launch, and Premium Edition Content Pack (featuring Splendid Armour, Bastard Armour, and in-game gifts), Fable Digital Artbook & Soundtrack, and the Fable: Order of the Hero expansion coming post-launch.",
+      "genres": [
+        "Role-playing (RPG)",
+        "Adventure"
+      ],
+      "developers": [
+        "Playground Games"
+      ],
+      "publishers": [
+        "Xbox Game Studios"
+      ],
+      "screenshots": [],
+      "hypes": 0,
+      "isMajor": false
+    },
+    {
+      "id": 407470,
+      "title": "Persona 4 Revival: Digital Premium Edition",
+      "releaseDate": "2027-02-18",
+      "releaseTimestamp": 1802908800,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocaoh.jpg",
+      "summary": "Persona 4 Revival: P3R & P5R Extra BGM Set\n\nPersona 3 Reload BGMs include:\n1. Dungeon BGM: Basement (P3R ver.)\n2. Boss Battle BGM: Heartful Cry\n3. Result BGM: After the Battle (P3R ver.)\n\nPersona 5 Royal BGMs include:\n1. Dungeon BGM: The Whims of Fate\n2. Normal Battle BGM: Will Power\n3. Result BGM: Triumph",
+      "genres": [
+        "Role-playing (RPG)",
+        "Adventure"
+      ],
+      "developers": [
+        "P Studio"
+      ],
+      "publishers": [
+        "Sega"
+      ],
+      "screenshots": [],
+      "hypes": 0,
+      "isMajor": false
+    },
+    {
+      "id": 417308,
+      "title": "Rain World Anthology",
+      "releaseDate": "2027-02-18",
+      "releaseTimestamp": 1802908800,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod1fv.jpg",
+      "summary": "You are a slugcat. The world around you is full of danger, and you must face it – alone. Separated from your family in a devastating flood, you will need to find food and shelter between terrifying torrential downpours which threaten to drown all life. Climb through the ruins of an ancient civilization, evade the jaws of vicious predators, and discover new lands teeming with strange creatures and buried mysteries. Find your family before something makes a meal of you!\n\nRain World Anthology includes the base game and both expansions, Downpour and The Watcher, on PlayStation 5 disc or Nintendo Switch 2 Edition cartridge!",
+      "genres": [
+        "Platform",
+        "Adventure",
+        "Indie"
+      ],
+      "developers": [
+        "Videocult"
+      ],
+      "publishers": [
+        "Akupara Games",
+        "Serenity Forge"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc154rm.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc154rq.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc154rr.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc154rp.jpg"
+      ],
+      "hypes": 0,
+      "isMajor": false
+    },
+    {
+      "id": 149730,
+      "title": "Death Park 2",
+      "releaseDate": "2027-02-18",
+      "releaseTimestamp": 1802908800,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3o9w.jpg",
+      "summary": "Fight monsters, solve puzzles and uncover Farland's secret and the clown's origin in this sci-fi horror game!",
+      "genres": [
+        "Shooter",
+        "Adventure",
+        "Indie"
+      ],
+      "developers": [
+        "Euphoria Games"
+      ],
+      "publishers": [
+        "Euphoria Games"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sca2w7.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sca2wk.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sca2wh.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sca2w9.jpg"
+      ],
+      "hypes": 0,
+      "isMajor": false
+    },
+    {
+      "id": 434304,
+      "title": "Monster Jam Mania",
+      "releaseDate": "2027-02-18",
+      "releaseTimestamp": 1802908800,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/codx64.jpg",
+      "summary": "Unlock over 60 Monster Jam Trucks, discover their four families, and unleash their Ultimate abilities to turn the race around. Go all out on wild tracks, pull off insane stunts in the stadiums, and roam freely across an island packed with exciting challenges.",
+      "genres": [
+        "Racing",
+        "Sport",
+        "Arcade"
+      ],
+      "developers": [
+        "Milestone"
+      ],
+      "publishers": [
+        "Milestone"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc177p3.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc177p5.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc177p2.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc177p4.jpg"
+      ],
+      "hypes": 0,
+      "isMajor": false
+    },
+    {
+      "id": 361053,
+      "title": "The Road of Dust and Sorrow",
+      "releaseDate": "2027-02-19",
+      "releaseTimestamp": 1802995200,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob3pt.jpg",
+      "summary": "A story-driven, atmospheric thriller with pixel-art graphics and survival-horror elements. Short, intense, and unforgettable.",
+      "genres": [
+        "Puzzle",
+        "Adventure",
+        "Indie"
+      ],
+      "developers": [
+        "Painted Black Games"
+      ],
+      "publishers": [
+        "Painted Black Games"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scyjx7.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scyjx8.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scyjx9.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scyjxa.jpg"
+      ],
+      "hypes": 13,
+      "isMajor": true
+    },
+    {
+      "id": 399337,
+      "title": "Final Fantasy XIV: Evercold",
+      "releaseDate": "2027-02-19",
+      "releaseTimestamp": 1802995200,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cockjo.jpg",
+      "summary": "Prepare for Evercold, the sixth expansion pack in the ever‑expanding world of Final Fantasy XIV Online.",
+      "genres": [
+        "Role-playing (RPG)"
+      ],
+      "developers": [
+        "Square Enix Creative Studio 3"
+      ],
+      "publishers": [
+        "Square Enix"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc132d1.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc132d0.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc132by.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc132bz.jpg"
+      ],
+      "hypes": 4,
       "isMajor": false
     }
   ]
