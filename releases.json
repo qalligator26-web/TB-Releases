@@ -1,99 +1,7 @@
 {
-  "updatedAt": "2026-12-15T21:00:04.808701+00:00",
-  "count": 207,
+  "updatedAt": "2026-12-16T13:00:03.320378+00:00",
+  "count": 204,
   "releases": [
-    {
-      "id": 428997,
-      "title": "Haul Yeah!",
-      "releaseDate": "2026-12-16",
-      "releaseTimestamp": 1797379200,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/codce4.jpg",
-      "summary": "Load it, strap it, drive it. A colourful delivery-driving sandbox for one or two players. Stack real physics cargo, tighten the straps and haul it across a mountain county in split-screen co-op or solo. Build your business with better trucks, custom parts and bigger jobs.",
-      "genres": [
-        "Racing",
-        "Simulator",
-        "Indie"
-      ],
-      "developers": [
-        "Moonjump"
-      ],
-      "publishers": [
-        "Moonjump"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16k18.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16k19.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16k15.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16k16.jpg"
-      ],
-      "hypes": 0,
-      "isMajor": false
-    },
-    {
-      "id": 203961,
-      "title": "Dancin' Divas",
-      "releaseDate": "2026-12-16",
-      "releaseTimestamp": 1797379200,
-      "platforms": [
-        "PS4"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5cxs.jpg",
-      "summary": "A robbery has taken place! Four Diva's from around the world are showcasing their treasures at the local lounge but things have gone south. It's time to fight back!",
-      "genres": [
-        "Fighting",
-        "Arcade"
-      ],
-      "developers": [
-        "Shady Corner Games"
-      ],
-      "publishers": [
-        "Shady Corner Games",
-        "Eastasiasoft"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scha9s.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scha9u.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scha9j.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scha9l.jpg"
-      ],
-      "hypes": 0,
-      "isMajor": false
-    },
-    {
-      "id": 433106,
-      "title": "Genshin Impact: The World She Loves",
-      "releaseDate": "2026-12-16",
-      "releaseTimestamp": 1797379200,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coduxr.jpg",
-      "summary": "Version 7.3 of Genshin Impact. This update includes:\n• New characters: Anastasya and Danica\n• New main story quests: \"To a Dawn Unstained\" and \"The World She Loves\"\n• New main event: \"The Wind's Refrain, the Flower's Name\"",
-      "genres": [
-        "Role-playing (RPG)",
-        "Adventure"
-      ],
-      "developers": [
-        "HoYoverse",
-        "miHoYo",
-        "Cognosphere"
-      ],
-      "publishers": [
-        "HoYoverse",
-        "miHoYo"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc172l5.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc172l8.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc172ny.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc172o1.jpg"
-      ],
-      "hypes": 0,
-      "isMajor": false
-    },
     {
       "id": 416842,
       "title": "PBA Pro Bowling 2027",
@@ -373,6 +281,34 @@
       "isMajor": false
     },
     {
+      "id": 273641,
+      "title": "Iron Saga VS",
+      "releaseDate": "2026-12-18",
+      "releaseTimestamp": 1797552000,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9hws.jpg",
+      "summary": "Take control of an assortment of superb mechs and engage in thrilling combat with other enthusiasts on the same battlefield! In addition to original mecha, well-known IPs such as \"Mazinger Z\" and “Dancouga – Super Beast Machine God” also ready for the mecha war!",
+      "genres": [
+        "Fighting"
+      ],
+      "developers": [
+        "Gameduchy"
+      ],
+      "publishers": [
+        "Gameduchy"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scp6w5.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scp6w6.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scp6w7.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scp6w8.jpg"
+      ],
+      "hypes": 0,
+      "isMajor": false
+    },
+    {
       "id": 330638,
       "title": "Cast n Chill",
       "releaseDate": "2026-12-21",
@@ -607,37 +543,6 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scqgqi.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scqgqc.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scqgqd.jpg"
-      ],
-      "hypes": 11,
-      "isMajor": true
-    },
-    {
-      "id": 252349,
-      "title": "Toxic Crusaders",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS4",
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6lgy.jpg",
-      "summary": "The Toxic Crusaders return for an all-new, all-action beat 'em up for one to four players! Grab your mop, tutu and attitude, and get ready to clean up the mean streets of Tromaville, one radioactive goon at a time!",
-      "genres": [
-        "Hack and slash/Beat 'em up",
-        "Adventure",
-        "Indie"
-      ],
-      "developers": [
-        "Retroware"
-      ],
-      "publishers": [
-        "Retroware"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scmv28.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scmv2a.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scmv2c.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scmv2d.jpg"
       ],
       "hypes": 11,
       "isMajor": true
@@ -1093,36 +998,6 @@
       "isMajor": false
     },
     {
-      "id": 362075,
-      "title": "BPM: Bitcrushed",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coab81.jpg",
-      "summary": "BPM Bitcrushed: A retro roguelite where every shot, dodge, and jump must sync to the beat. Battle through dungeons where enemies attack in time with the music. Find epic loot and even import your own songs to create a custom, rhythm-fuelled soundtrack for your destruction!",
-      "genres": [
-        "Shooter",
-        "Role-playing (RPG)",
-        "Adventure"
-      ],
-      "developers": [
-        "Awe Interactive"
-      ],
-      "publishers": [
-        "Kwalee"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scyn43.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scyn44.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scyn40.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scyn41.jpg"
-      ],
-      "hypes": 3,
-      "isMajor": false
-    },
-    {
       "id": 366620,
       "title": "Cutout Village",
       "releaseDate": "2026-12-31",
@@ -1147,36 +1022,6 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scz2mn.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scz2mp.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scz2mq.jpg"
-      ],
-      "hypes": 3,
-      "isMajor": false
-    },
-    {
-      "id": 327111,
-      "title": "Nightmare Circus",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS4"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coat6g.jpg",
-      "summary": "Nightmare Circus is an action-adventure game where the player takes on the role of a Puppeteer trapped in the Nightmare Realm. Set out on a journey to find his friends and escape the nightmare!",
-      "genres": [
-        "Puzzle",
-        "Adventure",
-        "Indie"
-      ],
-      "developers": [
-        "FairPlay Studios"
-      ],
-      "publishers": [
-        "Red Dunes Games"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scuy5c.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scuy5d.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scuy5e.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scuy5f.jpg"
       ],
       "hypes": 3,
       "isMajor": false
@@ -1238,35 +1083,6 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scx3gk.jpg"
       ],
       "hypes": 3,
-      "isMajor": false
-    },
-    {
-      "id": 266985,
-      "title": "Kosmocean: The Endless Sea",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9ven.jpg",
-      "summary": "Adventure and submarine exploration game. Control your Bathyscaphe with the help of a logbook. Through the game puzzles, bullet-hell sequences, and skill-based challenges, you will be plunged miles and miles into the depths where the ocean seems to have no end.",
-      "genres": [
-        "Adventure",
-        "Indie"
-      ],
-      "developers": [
-        "Warp Zone Corporation"
-      ],
-      "publishers": [
-        "Warp Zone Corporation"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scokdd.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scokdh.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scokdi.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scokdf.jpg"
-      ],
-      "hypes": 2,
       "isMajor": false
     },
     {
@@ -2608,34 +2424,6 @@
       "isMajor": false
     },
     {
-      "id": 273641,
-      "title": "Iron Saga VS",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9hws.jpg",
-      "summary": "Take control of an assortment of superb mechs and engage in thrilling combat with other enthusiasts on the same battlefield! In addition to original mecha, well-known IPs such as \"Mazinger Z\" and “Dancouga – Super Beast Machine God” also ready for the mecha war!",
-      "genres": [
-        "Fighting"
-      ],
-      "developers": [
-        "Gameduchy"
-      ],
-      "publishers": [
-        "Gameduchy"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scp6w5.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scp6w6.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scp6w7.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scp6w8.jpg"
-      ],
-      "hypes": 0,
-      "isMajor": false
-    },
-    {
       "id": 191808,
       "title": "Castle of Alchemists",
       "releaseDate": "2026-12-31",
@@ -2933,35 +2721,6 @@
       ],
       "screenshots": [
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13d9n.jpg"
-      ],
-      "hypes": 0,
-      "isMajor": false
-    },
-    {
-      "id": 395672,
-      "title": "Reanimal: Red Flags",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/codwvz.jpg",
-      "summary": "The ruins of war finally behind them, The Prisoner and The Soldier take refuge in the abandoned office building first seen at the end of The Prisoner. As they venture deeper into its labyrinthine halls, they awaken a long forgotten darkness. The Prisoner and the Soldier must escape before it engulfs them both.",
-      "genres": [
-        "Puzzle",
-        "Adventure"
-      ],
-      "developers": [
-        "Tarsier Studios"
-      ],
-      "publishers": [
-        "THQ Nordic"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16wni.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16wne.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16wnh.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16wnj.jpg"
       ],
       "hypes": 0,
       "isMajor": false
@@ -3632,7 +3391,7 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14vzi.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14vzj.jpg"
       ],
-      "hypes": 111,
+      "hypes": 112,
       "isMajor": true
     },
     {
@@ -4503,7 +4262,7 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scot51.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scot52.jpg"
       ],
-      "hypes": 15,
+      "hypes": 16,
       "isMajor": true
     },
     {
@@ -5143,7 +4902,7 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12ytw.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12ytx.jpg"
       ],
-      "hypes": 129,
+      "hypes": 130,
       "isMajor": true
     },
     {
@@ -5462,7 +5221,7 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10tdi.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10tde.jpg"
       ],
-      "hypes": 179,
+      "hypes": 178,
       "isMajor": true
     },
     {
@@ -5568,7 +5327,7 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scsoew.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scsoev.jpg"
       ],
-      "hypes": 455,
+      "hypes": 456,
       "isMajor": true
     },
     {
@@ -5686,6 +5445,36 @@
         "Atlus"
       ],
       "screenshots": [],
+      "hypes": 1,
+      "isMajor": false
+    },
+    {
+      "id": 434304,
+      "title": "Monster Jam Mania",
+      "releaseDate": "2027-02-18",
+      "releaseTimestamp": 1802908800,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/codx64.jpg",
+      "summary": "Unlock over 60 Monster Jam Trucks, discover their four families, and unleash their Ultimate abilities to turn the race around. Go all out on wild tracks, pull off insane stunts in the stadiums, and roam freely across an island packed with exciting challenges.",
+      "genres": [
+        "Racing",
+        "Sport",
+        "Arcade"
+      ],
+      "developers": [
+        "Milestone"
+      ],
+      "publishers": [
+        "Milestone"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc177p3.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc177p5.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc177p2.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc177p4.jpg"
+      ],
       "hypes": 1,
       "isMajor": false
     },
@@ -5824,36 +5613,6 @@
       "isMajor": false
     },
     {
-      "id": 434304,
-      "title": "Monster Jam Mania",
-      "releaseDate": "2027-02-18",
-      "releaseTimestamp": 1802908800,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/codx64.jpg",
-      "summary": "Unlock over 60 Monster Jam Trucks, discover their four families, and unleash their Ultimate abilities to turn the race around. Go all out on wild tracks, pull off insane stunts in the stadiums, and roam freely across an island packed with exciting challenges.",
-      "genres": [
-        "Racing",
-        "Sport",
-        "Arcade"
-      ],
-      "developers": [
-        "Milestone"
-      ],
-      "publishers": [
-        "Milestone"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc177p3.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc177p5.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc177p2.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc177p4.jpg"
-      ],
-      "hypes": 0,
-      "isMajor": false
-    },
-    {
       "id": 361053,
       "title": "The Road of Dust and Sorrow",
       "releaseDate": "2027-02-19",
@@ -5910,6 +5669,123 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc132bz.jpg"
       ],
       "hypes": 4,
+      "isMajor": false
+    },
+    {
+      "id": 411355,
+      "title": "Final Fantasy XIV: Evercold - Collector's Edition",
+      "releaseDate": "2027-02-23",
+      "releaseTimestamp": 1803340800,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cockka.jpg",
+      "summary": "",
+      "genres": [
+        "Role-playing (RPG)"
+      ],
+      "developers": [
+        "Square Enix Creative Studio 3"
+      ],
+      "publishers": [
+        "Square Enix"
+      ],
+      "screenshots": [],
+      "hypes": 0,
+      "isMajor": false
+    },
+    {
+      "id": 405457,
+      "title": "Atelier Karia: The Night Kingdom & the Guide of Memories",
+      "releaseDate": "2027-02-25",
+      "releaseTimestamp": 1803513600,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod1q5.jpg",
+      "summary": "Atelier Karia tells the story of Karia, who has no memories, as she faces her past. New features add to the strategy of battles and depth of alchemy. Synthesized items take on new roles during exploration, and ingredients can be eaten to gain effects.",
+      "genres": [
+        "Role-playing (RPG)",
+        "Adventure"
+      ],
+      "developers": [
+        "Gust"
+      ],
+      "publishers": [
+        "Koei Tecmo"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13qrl.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13qrm.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13qrk.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13qrn.jpg"
+      ],
+      "hypes": 7,
+      "isMajor": false
+    },
+    {
+      "id": 416947,
+      "title": "Atelier Karia: The Night Kingdom & the Guide of Memories - GS Saikyou Galaxy Combo Set",
+      "releaseDate": "2027-02-25",
+      "releaseTimestamp": 1803513600,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocuw4.jpg",
+      "summary": "Contains everything on the Special Premium edition + a framed artwork, an acrylic stand, a cauldron mug, more OST CD and a mini-novel.",
+      "genres": [
+        "Role-playing (RPG)"
+      ],
+      "developers": [
+        "Gust"
+      ],
+      "publishers": [
+        "Koei Tecmo"
+      ],
+      "screenshots": [],
+      "hypes": 0,
+      "isMajor": false
+    },
+    {
+      "id": 416948,
+      "title": "Atelier Karia: The Night Kingdom & the Guide of Memories - Animate Limited Set",
+      "releaseDate": "2027-02-25",
+      "releaseTimestamp": 1803513600,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocuw7.jpg",
+      "summary": "Contains an original illustration microfiber bath towel, original A4 acrylic panel and original illustration large acrylic stand.",
+      "genres": [],
+      "developers": [],
+      "publishers": [],
+      "screenshots": [],
+      "hypes": 0,
+      "isMajor": false
+    },
+    {
+      "id": 416950,
+      "title": "Atelier Karia: The Night Kingdom & the Guide of Memories - Famitsu DX Pack",
+      "releaseDate": "2027-02-25",
+      "releaseTimestamp": 1803513600,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocuw9.jpg",
+      "summary": "Contains an original B2 tapestry, a round plate, acrylic stands (2 types), clear card set (8 cards) and a 3D crystal",
+      "genres": [
+        "Role-playing (RPG)",
+        "Adventure"
+      ],
+      "developers": [
+        "Gust"
+      ],
+      "publishers": [
+        "Koei Tecmo"
+      ],
+      "screenshots": [],
+      "hypes": 0,
       "isMajor": false
     }
   ]
