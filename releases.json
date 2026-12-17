@@ -1,197 +1,35 @@
 {
-  "updatedAt": "2026-12-16T13:00:03.320378+00:00",
-  "count": 204,
+  "updatedAt": "2026-12-17T07:55:46.520754+00:00",
+  "count": 203,
   "releases": [
     {
-      "id": 416842,
-      "title": "PBA Pro Bowling 2027",
-      "releaseDate": "2026-12-17",
-      "releaseTimestamp": 1797465600,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocuzx.jpg",
-      "summary": "Dominate the lanes in PBA Pro Bowling 2027! Customize your bowler’s unique style and arsenal with in-depth ball mechanics and Perks. Forge your legacy in PBA Tour Mode and Online Leagues, and defend your title in Online Tournaments and Ranked Play. This is where champions are made.",
-      "genres": [
-        "Simulator",
-        "Sport",
-        "Indie"
-      ],
-      "developers": [
-        "FarSight Studios"
-      ],
-      "publishers": [
-        "FarSight Studios"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc153lr.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc153ls.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc153lt.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc153lu.jpg"
-      ],
-      "hypes": 0,
-      "isMajor": false
-    },
-    {
-      "id": 421447,
-      "title": "Sunsoft is Back! Retro Game Selection 2",
-      "releaseDate": "2026-12-17",
-      "releaseTimestamp": 1797465600,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod22s.jpg",
-      "summary": "The \"bad game\" classic is back! Mysteries to unravel! The second installment in the “Retro Game Selection” series is here. Includes four classic titles ranging from major Sunsoft hits to hidden gems. New save and rewind features! Find rare never-before-seen game materials in Gallery Mode!",
-      "genres": [
-        "Platform",
-        "Role-playing (RPG)",
-        "Adventure",
-        "Arcade"
-      ],
-      "developers": [
-        "Cosmo Machia Inc.",
-        "Gotch Technology"
-      ],
-      "publishers": [
-        "SUNSOFT"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15jfs.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15jft.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15jfu.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15jfv.jpg"
-      ],
-      "hypes": 0,
-      "isMajor": false
-    },
-    {
-      "id": 341884,
-      "title": "Aooni: The Horror of Blueberry Onsen",
-      "releaseDate": "2026-12-17",
-      "releaseTimestamp": 1797465600,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9qkk.jpg",
-      "summary": "Challenge yourself while being chased by fear! A horror puzzle action adventure! A completely new version of the legendary horror game \"Ao Oni\"!",
-      "genres": [
-        "Puzzle",
-        "Role-playing (RPG)",
-        "Adventure",
-        "Indie"
-      ],
-      "developers": [
-        "Game Studio Inc."
-      ],
-      "publishers": [
-        "Game Studio Inc."
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scwmk9.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scwmka.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scwmkb.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scwmkc.jpg"
-      ],
-      "hypes": 0,
-      "isMajor": false
-    },
-    {
-      "id": 410832,
-      "title": "Aooni2",
-      "releaseDate": "2026-12-17",
-      "releaseTimestamp": 1797465600,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocne5.jpg",
-      "summary": "The latest installment in the legendary horror franchise, Aooni!\n\nUncover the mystery while fleeing for your life! A pulse-pounding puzzle-horror action-adventure!\n\nThis time, the stage is set in a school, featuring two massive, star-studded scenarios!",
-      "genres": [
-        "Role-playing (RPG)",
-        "Adventure",
-        "Indie"
-      ],
-      "developers": [
-        "Game Studio Inc."
-      ],
-      "publishers": [],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14dqb.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14dpq.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14dpx.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14dq7.jpg"
-      ],
-      "hypes": 0,
-      "isMajor": false
-    },
-    {
-      "id": 411562,
-      "title": "Nioh 3: Bloody Insurrection",
-      "releaseDate": "2026-12-17",
-      "releaseTimestamp": 1797465600,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/codfuq.jpg",
-      "summary": "The second Nioh 3 DLC",
-      "genres": [
-        "Role-playing (RPG)"
-      ],
-      "developers": [
-        "Team NINJA"
-      ],
-      "publishers": [
-        "Koei Tecmo"
-      ],
-      "screenshots": [],
-      "hypes": 0,
-      "isMajor": false
-    },
-    {
-      "id": 433731,
-      "title": "Catch the Culprit: Detective Charlie & Revenger Sam",
-      "releaseDate": "2026-12-17",
-      "releaseTimestamp": 1797465600,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/codw66.jpg",
-      "summary": "Investigate crime scenes, expose liars, and deduce the killer across two gripping mystery modes.\n\nPut your deductive skills to the test in Catch the Culprit: Detective Charlie & Revenger Sam, a logic-driven murder mystery game with two distinct ways to uncover the truth. Every solved case feels genuinely earned as you gather clues, compare statements, and piece together what really happened.",
-      "genres": [
-        "Puzzle",
-        "Adventure",
-        "Indie"
-      ],
-      "developers": [],
-      "publishers": [],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc175kg.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc175ki.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc175kh.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc175kf.jpg"
-      ],
-      "hypes": 0,
-      "isMajor": false
-    },
-    {
-      "id": 433774,
-      "title": "Fatal Fury: City of the Wolves - Reina",
-      "releaseDate": "2026-12-17",
-      "releaseTimestamp": 1797465600,
+      "id": 434654,
+      "title": "The Preservation District",
+      "releaseDate": "2026-12-18",
+      "releaseTimestamp": 1797552000,
       "platforms": [
         "PS4",
         "PS5"
       ],
-      "coverUrl": null,
-      "summary": "",
-      "genres": [],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxmd.jpg",
+      "summary": "Explore a haunting brutalist city in The Preservation District, an atmospheric first-person puzzle adventure told through holograms, fractured conversations, and the architecture itself. Beneath the concrete high-rises, a voice carries across a courtyard. Look up and someone is still waving from a balcony. Deeper in the district, a line of figures waits for preservation.\n\nBring generators back online, decipher keypad clues, and solve environmental puzzles to open a path through the district. Along the way, linger in a break room or listen at the church doors. Even an ordinary conversation can change how you see the people waiting in that line.\n\nThey called it preservation. Did anyone have a choice?",
+      "genres": [
+        "Puzzle",
+        "Adventure",
+        "Indie"
+      ],
       "developers": [
-        "SNK"
+        "CraePlay"
       ],
       "publishers": [
-        "SNK"
+        "Orca Games"
       ],
-      "screenshots": [],
-      "hypes": 0,
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1792d.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1792e.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1792f.jpg"
+      ],
+      "hypes": 1,
       "isMajor": false
     },
     {
@@ -251,36 +89,6 @@
       "isMajor": false
     },
     {
-      "id": 434654,
-      "title": "The Preservation District",
-      "releaseDate": "2026-12-18",
-      "releaseTimestamp": 1797552000,
-      "platforms": [
-        "PS4",
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxmd.jpg",
-      "summary": "Explore a haunting brutalist city in The Preservation District, an atmospheric first-person puzzle adventure told through holograms, fractured conversations, and the architecture itself. Beneath the concrete high-rises, a voice carries across a courtyard. Look up and someone is still waving from a balcony. Deeper in the district, a line of figures waits for preservation.\n\nBring generators back online, decipher keypad clues, and solve environmental puzzles to open a path through the district. Along the way, linger in a break room or listen at the church doors. Even an ordinary conversation can change how you see the people waiting in that line.\n\nThey called it preservation. Did anyone have a choice?",
-      "genres": [
-        "Puzzle",
-        "Adventure",
-        "Indie"
-      ],
-      "developers": [
-        "CraePlay"
-      ],
-      "publishers": [
-        "Orca Games"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1792d.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1792e.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1792f.jpg"
-      ],
-      "hypes": 0,
-      "isMajor": false
-    },
-    {
       "id": 273641,
       "title": "Iron Saga VS",
       "releaseDate": "2026-12-18",
@@ -304,6 +112,42 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scp6w6.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scp6w7.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scp6w8.jpg"
+      ],
+      "hypes": 0,
+      "isMajor": false
+    },
+    {
+      "id": 143122,
+      "title": "Race Condition",
+      "releaseDate": "2026-12-18",
+      "releaseTimestamp": 1797552000,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/codz27.jpg",
+      "summary": "Race Condition is an arcade style racing game with focus on speed and precise handling.",
+      "genres": [
+        "Racing",
+        "Simulator",
+        "Sport",
+        "Indie",
+        "Arcade"
+      ],
+      "developers": [
+        "Ravine AB",
+        "Ravine AB"
+      ],
+      "publishers": [
+        "Ravine AB",
+        "Q&A",
+        "Upscale Studio"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scb6pj.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scb6pt.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scb6ps.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scb6px.jpg"
       ],
       "hypes": 0,
       "isMajor": false
@@ -3454,6 +3298,35 @@
       "isMajor": false
     },
     {
+      "id": 400795,
+      "title": "Curse of the Crimson Stag",
+      "releaseDate": "2027-01-18",
+      "releaseTimestamp": 1800230400,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc15u.jpg",
+      "summary": "Curse of the Crimson Stag is a story-driven mystery thriller in which you explore a blurred line between supernatural occurrences and past tragedy. Uncover what led to the abandoning of the once luxurious Whiteroot Hotel. Local myth tells of a wrathful spirit known as the Crimson Stag…",
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "developers": [
+        "ONE-O-ONE GAMES"
+      ],
+      "publishers": [
+        "Daedalic Entertainment"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1385z.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13860.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13862.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13864.jpg"
+      ],
+      "hypes": 5,
+      "isMajor": false
+    },
+    {
       "id": 261146,
       "title": "Titan Quest II",
       "releaseDate": "2027-01-19",
@@ -3564,6 +3437,38 @@
         "Netflix"
       ],
       "screenshots": [],
+      "hypes": 0,
+      "isMajor": false
+    },
+    {
+      "id": 409112,
+      "title": "Penguin Lifter",
+      "releaseDate": "2027-01-20",
+      "releaseTimestamp": 1800403200,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coccvc.jpg",
+      "summary": "Penguin Lifter is a game where you work as a penguin lifter. You'll work outdoors, far from civilization, surrounded by cute creatures - penguins. It's just you, the snow, and the penguins...",
+      "genres": [
+        "Simulator"
+      ],
+      "developers": [
+        "DonCorsaire",
+        "Peace Studio",
+        "Peace Studio"
+      ],
+      "publishers": [
+        "Axyos Games",
+        "Peace Studio"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc146cq.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc146ct.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc146cu.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc146cv.jpg"
+      ],
       "hypes": 0,
       "isMajor": false
     },
@@ -4003,6 +3908,31 @@
       "isMajor": false
     },
     {
+      "id": 404720,
+      "title": "Street Fighter 6: Year 4 - Tifa",
+      "releaseDate": "2027-01-26",
+      "releaseTimestamp": 1800921600,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxdr.jpg",
+      "summary": "From the Final Fantasy VII Remake Series, Premium Heart, Tifa brings her fighting spirit into the world of Street Fighter!",
+      "genres": [],
+      "developers": [],
+      "publishers": [
+        "Capcom"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1788e.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1788f.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1788g.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1788h.jpg"
+      ],
+      "hypes": 5,
+      "isMajor": false
+    },
+    {
       "id": 363945,
       "title": "Everything Is Crab",
       "releaseDate": "2027-01-26",
@@ -4029,31 +3959,6 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scysgj.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scysgo.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scysgp.jpg"
-      ],
-      "hypes": 4,
-      "isMajor": false
-    },
-    {
-      "id": 404720,
-      "title": "Street Fighter 6: Year 4 - Tifa",
-      "releaseDate": "2027-01-26",
-      "releaseTimestamp": 1800921600,
-      "platforms": [
-        "PS4",
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxdr.jpg",
-      "summary": "From the Final Fantasy VII Remake Series, Premium Heart, Tifa brings her fighting spirit into the world of Street Fighter!",
-      "genres": [],
-      "developers": [],
-      "publishers": [
-        "Capcom"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1788e.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1788f.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1788g.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1788h.jpg"
       ],
       "hypes": 4,
       "isMajor": false
@@ -4530,6 +4435,36 @@
       "isMajor": false
     },
     {
+      "id": 414459,
+      "title": "Ever After Again: A Stories Adventure",
+      "releaseDate": "2027-01-28",
+      "releaseTimestamp": 1801094400,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocqim.jpg",
+      "summary": "Return to the world of Stories, or enter it for the first time, in an action RPG where your choices shape the adventure, a sarcastic narrator follows your every triumph and disaster, and you'll combine swords, sorcery, and flexible card-based powers to find the hero's path that will save the world!",
+      "genres": [
+        "Role-playing (RPG)",
+        "Adventure",
+        "Indie"
+      ],
+      "developers": [
+        "Spearhead Games"
+      ],
+      "publishers": [
+        "Spearhead Games"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14t21.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14t22.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14t23.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14t24.jpg"
+      ],
+      "hypes": 1,
+      "isMajor": false
+    },
+    {
       "id": 416173,
       "title": "Until Dawn 2: Digital Deluxe Edition",
       "releaseDate": "2027-01-28",
@@ -4578,33 +4513,6 @@
       "isMajor": false
     },
     {
-      "id": 417312,
-      "title": "Aria Blue I: Natsuoto",
-      "releaseDate": "2027-01-28",
-      "releaseTimestamp": 1801094400,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocvi1.jpg",
-      "summary": "Aria Blue I: Natsuoto is a coming-of-age fantasy visual novel that depicts the summer of nine boys and girls. The game will be released in multiple installments, with each installment focusing on one protagonist and two heroines, together weaving a single story that unfolds over the same period of time.",
-      "genres": [
-        "Adventure",
-        "Visual Novel"
-      ],
-      "developers": [],
-      "publishers": [
-        "Entergram"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16clz.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16cm2.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16cm3.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16cm0.jpg"
-      ],
-      "hypes": 0,
-      "isMajor": false
-    },
-    {
       "id": 418824,
       "title": "Fate/Extra Record: Animate Limited Set",
       "releaseDate": "2027-01-28",
@@ -4623,48 +4531,6 @@
       ],
       "publishers": [
         "Aniplex"
-      ],
-      "screenshots": [],
-      "hypes": 0,
-      "isMajor": false
-    },
-    {
-      "id": 419921,
-      "title": "Aria Blue I: Natsuoto - Famitsu DX Pack",
-      "releaseDate": "2027-01-28",
-      "releaseTimestamp": 1801094400,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coczhy.jpg",
-      "summary": "Contains a B2 tapestry, acrylic panel, tin badge set and a glass",
-      "genres": [
-        "Visual Novel"
-      ],
-      "developers": [],
-      "publishers": [
-        "Entergram"
-      ],
-      "screenshots": [],
-      "hypes": 0,
-      "isMajor": false
-    },
-    {
-      "id": 419922,
-      "title": "Aria Blue I: Natsuoto - WonderGOO Original Limited Set",
-      "releaseDate": "2027-01-28",
-      "releaseTimestamp": 1801094400,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coczhz.jpg",
-      "summary": "Contains two B2 posters and an extra-large tapestry.",
-      "genres": [
-        "Visual Novel"
-      ],
-      "developers": [],
-      "publishers": [
-        "Entergram"
       ],
       "screenshots": [],
       "hypes": 0,
@@ -5050,6 +4916,36 @@
       "isMajor": false
     },
     {
+      "id": 411819,
+      "title": "Rideshare \"Stimulator\"",
+      "releaseDate": "2027-02-09",
+      "releaseTimestamp": 1802131200,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coclgq.jpg",
+      "summary": "Build your rideshare business while navigating real-world traffic, managing your vehicle, and transporting a wide range of unique passengers. Master the streets, keep your car in shape, and deliver every ride, no matter how strange it gets.",
+      "genres": [
+        "Racing",
+        "Simulator",
+        "Adventure"
+      ],
+      "developers": [
+        "Unigine Holding"
+      ],
+      "publishers": [
+        "Saber Interactive"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14hq3.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14hq0.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14hq1.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14hq2.jpg"
+      ],
+      "hypes": 3,
+      "isMajor": false
+    },
+    {
       "id": 401468,
       "title": "Mouse: P.I. For Hire - The Invincible Trio",
       "releaseDate": "2027-02-10",
@@ -5327,7 +5223,7 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scsoew.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scsoev.jpg"
       ],
-      "hypes": 456,
+      "hypes": 458,
       "isMajor": true
     },
     {
@@ -5777,6 +5673,95 @@
       "genres": [
         "Role-playing (RPG)",
         "Adventure"
+      ],
+      "developers": [
+        "Gust"
+      ],
+      "publishers": [
+        "Koei Tecmo"
+      ],
+      "screenshots": [],
+      "hypes": 0,
+      "isMajor": false
+    },
+    {
+      "id": 416951,
+      "title": "Atelier Karia: The Night Kingdom & the Guide of Memories - Gamers Super Limited Edition",
+      "releaseDate": "2027-02-25",
+      "releaseTimestamp": 1803513600,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocuwa.jpg",
+      "summary": "Contains an original A4 character fine art print, placemat, plate, acrylic figure and B2 Tapestry",
+      "genres": [
+        "Role-playing (RPG)",
+        "Adventure"
+      ],
+      "developers": [
+        "Gust"
+      ],
+      "publishers": [
+        "Koei Tecmo"
+      ],
+      "screenshots": [],
+      "hypes": 0,
+      "isMajor": false
+    },
+    {
+      "id": 416952,
+      "title": "Atelier Karia: The Night Kingdom & the Guide of Memories - Rakuten Books Exclusive Set",
+      "releaseDate": "2027-02-25",
+      "releaseTimestamp": 1803513600,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocuwb.jpg",
+      "summary": "Contains an original illustration smartphone stand, release commemorative character folio, original B2 tapestry, original mug with newly drawn illustration and an acrylic diorama with Karia & Yumia",
+      "genres": [],
+      "developers": [
+        "Gust"
+      ],
+      "publishers": [
+        "Koei Tecmo"
+      ],
+      "screenshots": [],
+      "hypes": 0,
+      "isMajor": false
+    },
+    {
+      "id": 416957,
+      "title": "Atelier Karia: The Night Kingdom & the Guide of Memories - WonderGOO Original Limited Set",
+      "releaseDate": "2027-02-25",
+      "releaseTimestamp": 1803513600,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocuwg.jpg",
+      "summary": "Contains an original B2 Tapestry, original illustration acrylic figure and an acrylic figure of Yumia, and a mug",
+      "genres": [],
+      "developers": [
+        "Gust"
+      ],
+      "publishers": [
+        "Koei Tecmo"
+      ],
+      "screenshots": [],
+      "hypes": 0,
+      "isMajor": false
+    },
+    {
+      "id": 416942,
+      "title": "Atelier Karia: The Night Kingdom & the Guide of Memories - Premium Box",
+      "releaseDate": "2027-02-25",
+      "releaseTimestamp": 1803513600,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocxvv.jpg",
+      "summary": "Includes an artbook, an extra music tracks CD, a set of nine A4-size water-repellent posters\nand code for \"Pioneering Team's Head Chef\" costume for Karia",
+      "genres": [
+        "Role-playing (RPG)"
       ],
       "developers": [
         "Gust"
