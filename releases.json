@@ -1,157 +1,7 @@
 {
-  "updatedAt": "2026-12-17T07:55:46.520754+00:00",
+  "updatedAt": "2026-12-18T07:32:59.840267+00:00",
   "count": 203,
   "releases": [
-    {
-      "id": 434654,
-      "title": "The Preservation District",
-      "releaseDate": "2026-12-18",
-      "releaseTimestamp": 1797552000,
-      "platforms": [
-        "PS4",
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxmd.jpg",
-      "summary": "Explore a haunting brutalist city in The Preservation District, an atmospheric first-person puzzle adventure told through holograms, fractured conversations, and the architecture itself. Beneath the concrete high-rises, a voice carries across a courtyard. Look up and someone is still waving from a balcony. Deeper in the district, a line of figures waits for preservation.\n\nBring generators back online, decipher keypad clues, and solve environmental puzzles to open a path through the district. Along the way, linger in a break room or listen at the church doors. Even an ordinary conversation can change how you see the people waiting in that line.\n\nThey called it preservation. Did anyone have a choice?",
-      "genres": [
-        "Puzzle",
-        "Adventure",
-        "Indie"
-      ],
-      "developers": [
-        "CraePlay"
-      ],
-      "publishers": [
-        "Orca Games"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1792d.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1792e.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1792f.jpg"
-      ],
-      "hypes": 1,
-      "isMajor": false
-    },
-    {
-      "id": 257821,
-      "title": "Dimensionals",
-      "releaseDate": "2026-12-18",
-      "releaseTimestamp": 1797552000,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7vyu.jpg",
-      "summary": "Dimensionals is an RPG that combines fast paced, action packed tactics with deep rogue-like replayability. Collect powerful heroes and fight epic bosses. Every run is unique, so equip your heroes carefully to pull off insane combos. Dimensionals is a total reimagining of the rogue-like genre!",
-      "genres": [
-        "Role-playing (RPG)",
-        "Strategy",
-        "Turn-based strategy (TBS)",
-        "Adventure",
-        "Indie"
-      ],
-      "developers": [
-        "Mino Games"
-      ],
-      "publishers": [
-        "HIDDEN TRAP",
-        "Mino Games"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scr40c.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scr40d.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scr409.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scr408.jpg"
-      ],
-      "hypes": 0,
-      "isMajor": false
-    },
-    {
-      "id": 416126,
-      "title": "Echoes of Aincrad: Genesis Maidens",
-      "releaseDate": "2026-12-18",
-      "releaseTimestamp": 1797552000,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coctky.jpg",
-      "summary": "“Genesis Maidens” brings a new storyline and side quests that extend players’ journey across new areas of Floors 1 and 2 of Aincrad, while introducing a new ally: Misumi Tozawa, better known as Mito.",
-      "genres": [
-        "Role-playing (RPG)"
-      ],
-      "developers": [
-        "Game Studio Inc."
-      ],
-      "publishers": [
-        "Bandai Namco Entertainment"
-      ],
-      "screenshots": [],
-      "hypes": 0,
-      "isMajor": false
-    },
-    {
-      "id": 273641,
-      "title": "Iron Saga VS",
-      "releaseDate": "2026-12-18",
-      "releaseTimestamp": 1797552000,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9hws.jpg",
-      "summary": "Take control of an assortment of superb mechs and engage in thrilling combat with other enthusiasts on the same battlefield! In addition to original mecha, well-known IPs such as \"Mazinger Z\" and “Dancouga – Super Beast Machine God” also ready for the mecha war!",
-      "genres": [
-        "Fighting"
-      ],
-      "developers": [
-        "Gameduchy"
-      ],
-      "publishers": [
-        "Gameduchy"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scp6w5.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scp6w6.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scp6w7.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scp6w8.jpg"
-      ],
-      "hypes": 0,
-      "isMajor": false
-    },
-    {
-      "id": 143122,
-      "title": "Race Condition",
-      "releaseDate": "2026-12-18",
-      "releaseTimestamp": 1797552000,
-      "platforms": [
-        "PS4",
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/codz27.jpg",
-      "summary": "Race Condition is an arcade style racing game with focus on speed and precise handling.",
-      "genres": [
-        "Racing",
-        "Simulator",
-        "Sport",
-        "Indie",
-        "Arcade"
-      ],
-      "developers": [
-        "Ravine AB",
-        "Ravine AB"
-      ],
-      "publishers": [
-        "Ravine AB",
-        "Q&A",
-        "Upscale Studio"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scb6pj.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scb6pt.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scb6ps.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scb6px.jpg"
-      ],
-      "hypes": 0,
-      "isMajor": false
-    },
     {
       "id": 330638,
       "title": "Cast n Chill",
@@ -804,10 +654,10 @@
         "Dark Point Games"
       ],
       "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10fiw.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10fix.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10fiy.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10fiz.jpg"
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10fj4.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10fj1.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10fj2.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10fj5.jpg"
       ],
       "hypes": 3,
       "isMajor": false
@@ -1039,10 +889,10 @@
         "Headcannon"
       ],
       "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scdi68.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scdi66.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scdi6b.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scdi67.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scdi69.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scdi6a.jpg"
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scdi6c.jpg"
       ],
       "hypes": 2,
       "isMajor": false
@@ -2952,6 +2802,35 @@
       "isMajor": false
     },
     {
+      "id": 248238,
+      "title": "Everholm",
+      "releaseDate": "2027-01-07",
+      "releaseTimestamp": 1799280000,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6g2l.jpg",
+      "summary": "Lilly was spirited away to a mysterious island. As her memories fade, everyone seems to know about her quest for her missing sister. It's time to establish a homestead, meet the islanders, learn their secrets and solve the mystery of Everholm in this open-ended minimalist RPG!",
+      "genres": [
+        "Role-playing (RPG)",
+        "Indie"
+      ],
+      "developers": [
+        "Chonky Loaf"
+      ],
+      "publishers": [
+        "indie.io"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scmdf3.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scmdf4.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scmdf6.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scmdf5.jpg"
+      ],
+      "hypes": 5,
+      "isMajor": false
+    },
+    {
       "id": 434486,
       "title": "Marvel Rivals: Season 12 - The Emperor Returns",
       "releaseDate": "2027-01-08",
@@ -3206,7 +3085,7 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13ujp.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13uju.jpg"
       ],
-      "hypes": 129,
+      "hypes": 130,
       "isMajor": true
     },
     {
@@ -3235,7 +3114,7 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14vzi.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14vzj.jpg"
       ],
-      "hypes": 112,
+      "hypes": 113,
       "isMajor": true
     },
     {
@@ -3588,7 +3467,7 @@
       "screenshots": [
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sczm70.jpg"
       ],
-      "hypes": 11,
+      "hypes": 12,
       "isMajor": true
     },
     {
@@ -4768,7 +4647,7 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12ytw.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12ytx.jpg"
       ],
-      "hypes": 130,
+      "hypes": 132,
       "isMajor": true
     },
     {
@@ -4913,6 +4792,24 @@
       "publishers": [],
       "screenshots": [],
       "hypes": 1,
+      "isMajor": false
+    },
+    {
+      "id": 436189,
+      "title": "Curse Warrior: Echoes in Abyss",
+      "releaseDate": "2027-02-04",
+      "releaseTimestamp": 1801699200,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/codzb5.jpg",
+      "summary": "",
+      "genres": [],
+      "developers": [],
+      "publishers": [],
+      "screenshots": [],
+      "hypes": 0,
       "isMajor": false
     },
     {
@@ -5117,7 +5014,7 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10tdi.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10tde.jpg"
       ],
-      "hypes": 178,
+      "hypes": 179,
       "isMajor": true
     },
     {
@@ -5768,6 +5665,77 @@
       ],
       "publishers": [
         "Koei Tecmo"
+      ],
+      "screenshots": [],
+      "hypes": 0,
+      "isMajor": false
+    },
+    {
+      "id": 416946,
+      "title": "Atelier Karia: The Night Kingdom & the Guide of Memories - Special Premium Box",
+      "releaseDate": "2027-02-25",
+      "releaseTimestamp": 1803513600,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocuw2.jpg",
+      "summary": "Contains an art book, extra tracks, a water-repellent A4 poster 9-type set, a Karia-exclusive early distribution costume \"Head Chef of the Pioneer Corps\" download serial, a newly drawn illustration A1 tapestry, a special cutlery set, and a sea urchin mascot keyholder.",
+      "genres": [
+        "Role-playing (RPG)"
+      ],
+      "developers": [
+        "Gust"
+      ],
+      "publishers": [
+        "Koei Tecmo"
+      ],
+      "screenshots": [],
+      "hypes": 0,
+      "isMajor": false
+    },
+    {
+      "id": 283543,
+      "title": "D.C.5: Da Capo 5 Future Link",
+      "releaseDate": "2027-02-25",
+      "releaseTimestamp": 1803513600,
+      "platforms": [
+        "PS4"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod9be.jpg",
+      "summary": "",
+      "genres": [
+        "Visual Novel"
+      ],
+      "developers": [
+        "Circus",
+        "Circus"
+      ],
+      "publishers": [
+        "Circus",
+        "Entergram"
+      ],
+      "screenshots": [],
+      "hypes": 0,
+      "isMajor": false
+    },
+    {
+      "id": 413757,
+      "title": "Seeker Eye",
+      "releaseDate": "2027-02-25",
+      "releaseTimestamp": 1803513600,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod9o8.jpg",
+      "summary": "A visual novel based on The Red Roof House occult horror story from MAGES. YouTube channel, made and written by the Science;Adventure series staff.",
+      "genres": [
+        "Visual Novel"
+      ],
+      "developers": [
+        "MAGES."
+      ],
+      "publishers": [
+        "MAGES."
       ],
       "screenshots": [],
       "hypes": 0,
