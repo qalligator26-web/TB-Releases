@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T07:32:59.840267+00:00",
+  "updatedAt": "2026-12-19T07:14:57.128382+00:00",
   "count": 203,
   "releases": [
     {
@@ -3085,7 +3085,7 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13ujp.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13uju.jpg"
       ],
-      "hypes": 130,
+      "hypes": 132,
       "isMajor": true
     },
     {
@@ -4563,6 +4563,32 @@
       "isMajor": false
     },
     {
+      "id": 436426,
+      "title": "007 First Light: Crown of Aleph",
+      "releaseDate": "2027-02-01",
+      "releaseTimestamp": 1801440000,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/codzmu.jpg",
+      "summary": "Since Bond's last visit to Aleph, MI6 and Bawma have kept up a fragile alliance. With THEIA gone, MI6 is scrambling to rebuild its intelligence network on the ground, and Bawma has connections everywhere. So when the Pirate King asks for Bond personally to help with a sensitive matter, MI6 sees a unique opportunity. In return, Bawma offers something MI6 badly wants: a lead on Isola Vale, who has been missing since the finale of 007 First Light.\n\nOn paper, Bond's task is simple: find out who is threatening the Pirate King before they strike. In practice, it takes 007 deep into the desert heart of Aleph, where every lead uncovers another secret and the trail of betrayal ends somewhere no one expected. Between high-speed motorcycle chases and relentless assassins, Bond's first mission as a 00 agent will put all of his skills to the test.",
+      "genres": [
+        "Adventure"
+      ],
+      "developers": [
+        "IO Interactive"
+      ],
+      "publishers": [
+        "IO Interactive"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc17gma.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc17gmb.jpg"
+      ],
+      "hypes": 0,
+      "isMajor": false
+    },
+    {
       "id": 414942,
       "title": "Elta: Defy All Gods",
       "releaseDate": "2027-02-02",
@@ -4647,7 +4673,7 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12ytw.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12ytx.jpg"
       ],
-      "hypes": 132,
+      "hypes": 133,
       "isMajor": true
     },
     {
@@ -4803,11 +4829,17 @@
         "PS4",
         "PS5"
       ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/codzb5.jpg",
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/codzq8.jpg",
       "summary": "",
-      "genres": [],
-      "developers": [],
-      "publishers": [],
+      "genres": [
+        "Role-playing (RPG)"
+      ],
+      "developers": [
+        "GuruGuru"
+      ],
+      "publishers": [
+        "Nippon Ichi Software"
+      ],
       "screenshots": [],
       "hypes": 0,
       "isMajor": false
@@ -5014,7 +5046,7 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10tdi.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10tde.jpg"
       ],
-      "hypes": 179,
+      "hypes": 180,
       "isMajor": true
     },
     {
@@ -5120,7 +5152,7 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scsoew.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scsoev.jpg"
       ],
-      "hypes": 458,
+      "hypes": 459,
       "isMajor": true
     },
     {
@@ -5150,7 +5182,7 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13qdt.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13qdu.jpg"
       ],
-      "hypes": 76,
+      "hypes": 77,
       "isMajor": true
     },
     {
@@ -5713,29 +5745,6 @@
       "publishers": [
         "Circus",
         "Entergram"
-      ],
-      "screenshots": [],
-      "hypes": 0,
-      "isMajor": false
-    },
-    {
-      "id": 413757,
-      "title": "Seeker Eye",
-      "releaseDate": "2027-02-25",
-      "releaseTimestamp": 1803513600,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod9o8.jpg",
-      "summary": "A visual novel based on The Red Roof House occult horror story from MAGES. YouTube channel, made and written by the Science;Adventure series staff.",
-      "genres": [
-        "Visual Novel"
-      ],
-      "developers": [
-        "MAGES."
-      ],
-      "publishers": [
-        "MAGES."
       ],
       "screenshots": [],
       "hypes": 0,
