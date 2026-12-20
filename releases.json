@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T07:14:57.128382+00:00",
+  "updatedAt": "2026-12-20T07:24:11.623916+00:00",
   "count": 203,
   "releases": [
     {
@@ -437,30 +437,6 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scv89w.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scv89t.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scv89v.jpg"
-      ],
-      "hypes": 5,
-      "isMajor": false
-    },
-    {
-      "id": 405077,
-      "title": "Age of Empires IV: Raiders of the North",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc75d.jpg",
-      "summary": "A New Age Rises in Age of Empires IV. Raiders of the North introduces two full civilizations, deeper Crucible systems, and more.",
-      "genres": [
-        "Strategy"
-      ],
-      "developers": [],
-      "publishers": [],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13pc5.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13pc6.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13pc7.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13pc8.jpg"
       ],
       "hypes": 5,
       "isMajor": false
@@ -3085,7 +3061,7 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13ujp.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13uju.jpg"
       ],
-      "hypes": 132,
+      "hypes": 134,
       "isMajor": true
     },
     {
@@ -4091,7 +4067,8 @@
       "summary": "A dark gothic world ruled by beauty and darkness... Over a decade after its debut, the infamous Shame Break system returns. Discover striking characters brought to life by acclaimed illustrators, and master enhanced Element Shot and Shame Break systems in this exhilarating 2D bullet-hell shooter.",
       "genres": [
         "Shooter",
-        "Arcade"
+        "Arcade",
+        "Visual Novel"
       ],
       "developers": [
         "Kaminari Games"
@@ -4157,7 +4134,7 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc154uv.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc154uw.jpg"
       ],
-      "hypes": 75,
+      "hypes": 76,
       "isMajor": true
     },
     {
@@ -4673,7 +4650,7 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12ytw.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12ytx.jpg"
       ],
-      "hypes": 133,
+      "hypes": 135,
       "isMajor": true
     },
     {
@@ -4703,7 +4680,7 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scym7l.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scym7n.jpg"
       ],
-      "hypes": 16,
+      "hypes": 17,
       "isMajor": true
     },
     {
@@ -5046,7 +5023,7 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10tdi.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10tde.jpg"
       ],
-      "hypes": 180,
+      "hypes": 181,
       "isMajor": true
     },
     {
@@ -5152,7 +5129,7 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scsoew.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scsoev.jpg"
       ],
-      "hypes": 459,
+      "hypes": 461,
       "isMajor": true
     },
     {
@@ -5745,6 +5722,29 @@
       "publishers": [
         "Circus",
         "Entergram"
+      ],
+      "screenshots": [],
+      "hypes": 0,
+      "isMajor": false
+    },
+    {
+      "id": 413757,
+      "title": "Seeker Eye",
+      "releaseDate": "2027-02-25",
+      "releaseTimestamp": 1803513600,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod9o8.jpg",
+      "summary": "A visual novel based on The Red Roof House occult horror story from MAGES. YouTube channel, made and written by the Science;Adventure series staff.",
+      "genres": [
+        "Visual Novel"
+      ],
+      "developers": [
+        "MAGES."
+      ],
+      "publishers": [
+        "MAGES."
       ],
       "screenshots": [],
       "hypes": 0,
