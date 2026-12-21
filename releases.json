@@ -1,38 +1,7 @@
 {
-  "updatedAt": "2026-12-20T07:24:11.623916+00:00",
+  "updatedAt": "2026-12-21T08:08:20.626227+00:00",
   "count": 203,
   "releases": [
-    {
-      "id": 330638,
-      "title": "Cast n Chill",
-      "releaseDate": "2026-12-21",
-      "releaseTimestamp": 1797811200,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9ssc.jpg",
-      "summary": "Cast n Chill is a cozy idle (and active) fishing game where you explore serene lakes, rivers, and oceans. Catch rare fish, upgrade your gear and reel in legendary catches - all with your loyal companion by your side.",
-      "genres": [
-        "Role-playing (RPG)",
-        "Simulator",
-        "Sport",
-        "Indie"
-      ],
-      "developers": [
-        "Wombat Brawler"
-      ],
-      "publishers": [
-        "Wombat Brawler"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scv9p5.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scv9p6.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scv9p7.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxme1.jpg"
-      ],
-      "hypes": 5,
-      "isMajor": false
-    },
     {
       "id": 375422,
       "title": "Heavy Duty",
@@ -4134,7 +4103,7 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc154uv.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc154uw.jpg"
       ],
-      "hypes": 76,
+      "hypes": 77,
       "isMajor": true
     },
     {
@@ -4164,7 +4133,7 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc82ye.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc82yg.jpg"
       ],
-      "hypes": 74,
+      "hypes": 75,
       "isMajor": true
     },
     {
@@ -4196,7 +4165,7 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13cma.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13cmb.jpg"
       ],
-      "hypes": 30,
+      "hypes": 31,
       "isMajor": true
     },
     {
@@ -4650,7 +4619,7 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12ytw.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12ytx.jpg"
       ],
-      "hypes": 135,
+      "hypes": 136,
       "isMajor": true
     },
     {
@@ -5023,7 +4992,7 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10tdi.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10tde.jpg"
       ],
-      "hypes": 181,
+      "hypes": 182,
       "isMajor": true
     },
     {
@@ -5129,7 +5098,7 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scsoew.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scsoev.jpg"
       ],
-      "hypes": 461,
+      "hypes": 462,
       "isMajor": true
     },
     {
@@ -5747,6 +5716,34 @@
         "MAGES."
       ],
       "screenshots": [],
+      "hypes": 0,
+      "isMajor": false
+    },
+    {
+      "id": 394158,
+      "title": "Demon Kill Demon: Yomi 1984",
+      "releaseDate": "2027-02-25",
+      "releaseTimestamp": 1803513600,
+      "platforms": [
+        "PS4"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cody0z.jpg",
+      "summary": "Form your team with character creation. Gather and upgrade equipment, and challenge the otherworldly realm of Yomi. Explore, fight, collect, and train over and over in this dystopian dungeon RPG.",
+      "genres": [
+        "Role-playing (RPG)"
+      ],
+      "developers": [
+        "Experience"
+      ],
+      "publishers": [
+        "Experience"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12iwp.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12iwm.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12iwn.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12iwo.jpg"
+      ],
       "hypes": 0,
       "isMajor": false
     }
