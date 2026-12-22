@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-21T08:08:20.626227+00:00",
-  "count": 203,
+  "updatedAt": "2026-12-22T08:14:38.052072+00:00",
+  "count": 202,
   "releases": [
     {
       "id": 375422,
@@ -1914,36 +1914,6 @@
       "isMajor": false
     },
     {
-      "id": 365827,
-      "title": "Cinema Manager Simulator",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaewk.jpg",
-      "summary": "Manage and expand your own cinema. Upgrade equipment, customize interiors, schedule movies, set ticket prices, hire staff, and handle repairs to create the ultimate movie-watching experience!",
-      "genres": [
-        "Simulator",
-        "Strategy",
-        "Indie"
-      ],
-      "developers": [
-        "Revolt Games"
-      ],
-      "publishers": [
-        "PlayWay S.A."
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scyze9.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scyzeb.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scyze0.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scyze3.jpg"
-      ],
-      "hypes": 0,
-      "isMajor": false
-    },
-    {
       "id": 123890,
       "title": "Lost Viking: Kingdom of Women",
       "releaseDate": "2026-12-31",
@@ -2853,6 +2823,40 @@
       "isMajor": false
     },
     {
+      "id": 429635,
+      "title": "Lucky Luke: The Lonesome Cowboy Collection",
+      "releaseDate": "2027-01-13",
+      "releaseTimestamp": 1799798400,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coddfh.jpg",
+      "summary": "Step into the boots of Lucky Luke, the gunslinging cowboy who shoots faster than his own shadow. Along with his trusty steed, Jolly Jumper, play through a collection of games from the late ‘90s and early 2000s inspired by the well-known European comic series. The satirical story is a send-up of the American West, often incorporating historical figures, real moments in history, and well-known clichés of the Western genre.\n\nThis collection’s loaded up with six sharp-shootin’ Lucky Luke titles from consoles and handhelds. Lucky Luke (Game Boy Color, 1996), Lucky Luke (SNES, 1997), Lucky Luke: On the Daltons Trail (Playstation, 1998), Lucky Luke: Desperado Train (Game Boy Color, 2000), Lucky Luke: Western Fever (Playstation, 2001) and Lucky Luke: Wanted! (Game Boy Advance, 2001).",
+      "genres": [
+        "Shooter",
+        "Platform",
+        "Adventure",
+        "Indie"
+      ],
+      "developers": [
+        "Graphite Lab",
+        "Implicit Conversions"
+      ],
+      "publishers": [
+        "Atari",
+        "Infogrames"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16n09.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16n0a.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16n0b.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16n0c.jpg"
+      ],
+      "hypes": 1,
+      "isMajor": false
+    },
+    {
       "id": 366895,
       "title": "Danganronpa 2x2",
       "releaseDate": "2027-01-14",
@@ -3445,6 +3449,37 @@
       "isMajor": false
     },
     {
+      "id": 422303,
+      "title": "Forza Horizon 6: Racers Paradise",
+      "releaseDate": "2027-01-21",
+      "releaseTimestamp": 1800489600,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxcx.jpg",
+      "summary": "Discover Okinawa, a tropical racer's paradise and Forza Horizon's largest expansion map yet, in an exhilarating celebration of light and speed! Win your place at the top of four diverse Racing Scenes to earn the right to challenge the Island Boss, played by Sung Kang. Make a name for yourself in an all-new campaign, as you embark on breathtaking drives across the sparkling Reef Coast, dense Tropical Forest, lush Farmlands, and the bright neon-lit city of Naha.",
+      "genres": [
+        "Racing",
+        "Simulator",
+        "Sport",
+        "Arcade"
+      ],
+      "developers": [
+        "Playground Games"
+      ],
+      "publishers": [
+        "Xbox Game Studios"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1786j.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1786l.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1786k.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1786m.jpg"
+      ],
+      "hypes": 5,
+      "isMajor": false
+    },
+    {
       "id": 287707,
       "title": "Whirlight: No Time To Trip",
       "releaseDate": "2027-01-21",
@@ -3474,37 +3509,6 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scqo92.jpg"
       ],
       "hypes": 5,
-      "isMajor": false
-    },
-    {
-      "id": 422303,
-      "title": "Forza Horizon 6: Racers Paradise",
-      "releaseDate": "2027-01-21",
-      "releaseTimestamp": 1800489600,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxcx.jpg",
-      "summary": "Discover Okinawa, a tropical racer's paradise and Forza Horizon's largest expansion map yet, in an exhilarating celebration of light and speed! Win your place at the top of four diverse Racing Scenes to earn the right to challenge the Island Boss, played by Sung Kang. Make a name for yourself in an all-new campaign, as you embark on breathtaking drives across the sparkling Reef Coast, dense Tropical Forest, lush Farmlands, and the bright neon-lit city of Naha.",
-      "genres": [
-        "Racing",
-        "Simulator",
-        "Sport",
-        "Arcade"
-      ],
-      "developers": [
-        "Playground Games"
-      ],
-      "publishers": [
-        "Xbox Game Studios"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1786j.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1786l.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1786k.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1786m.jpg"
-      ],
-      "hypes": 4,
       "isMajor": false
     },
     {
@@ -4133,7 +4137,7 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc82ye.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc82yg.jpg"
       ],
-      "hypes": 75,
+      "hypes": 76,
       "isMajor": true
     },
     {
@@ -4220,10 +4224,10 @@
         "Aniplex"
       ],
       "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc904w.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc904t.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc904v.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc904s.jpg"
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc17khz.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc17khr.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc17khp.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc17khw.jpg"
       ],
       "hypes": 11,
       "isMajor": true
@@ -5098,7 +5102,7 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scsoew.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scsoev.jpg"
       ],
-      "hypes": 462,
+      "hypes": 463,
       "isMajor": true
     },
     {
@@ -5439,7 +5443,7 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc132by.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc132bz.jpg"
       ],
-      "hypes": 4,
+      "hypes": 5,
       "isMajor": false
     },
     {
@@ -5716,34 +5720,6 @@
         "MAGES."
       ],
       "screenshots": [],
-      "hypes": 0,
-      "isMajor": false
-    },
-    {
-      "id": 394158,
-      "title": "Demon Kill Demon: Yomi 1984",
-      "releaseDate": "2027-02-25",
-      "releaseTimestamp": 1803513600,
-      "platforms": [
-        "PS4"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cody0z.jpg",
-      "summary": "Form your team with character creation. Gather and upgrade equipment, and challenge the otherworldly realm of Yomi. Explore, fight, collect, and train over and over in this dystopian dungeon RPG.",
-      "genres": [
-        "Role-playing (RPG)"
-      ],
-      "developers": [
-        "Experience"
-      ],
-      "publishers": [
-        "Experience"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12iwp.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12iwm.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12iwn.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12iwo.jpg"
-      ],
       "hypes": 0,
       "isMajor": false
     }
