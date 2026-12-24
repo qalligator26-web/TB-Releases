@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-23T08:03:42.702495+00:00",
-  "count": 202,
+  "updatedAt": "2026-12-24T08:03:35.474451+00:00",
+  "count": 201,
   "releases": [
     {
       "id": 375422,
@@ -301,30 +301,6 @@
       "isMajor": false
     },
     {
-      "id": 317592,
-      "title": "Inazuma Eleven Re",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8upm.jpg",
-      "summary": "The story that started Inazuma Eleven will be revived in a remake!",
-      "genres": [
-        "Role-playing (RPG)",
-        "Sport"
-      ],
-      "developers": [
-        "LEVEL-5"
-      ],
-      "publishers": [
-        "LEVEL-5"
-      ],
-      "screenshots": [],
-      "hypes": 6,
-      "isMajor": false
-    },
-    {
       "id": 250163,
       "title": "Lost Skies",
       "releaseDate": "2026-12-31",
@@ -608,35 +584,6 @@
       "isMajor": false
     },
     {
-      "id": 251065,
-      "title": "Haruka: Beyond the Stars",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6jsr.jpg",
-      "summary": "Haruka: Beyond the Stars is a juvenile sci-fi RPG about the intergalactic adventures of the protagonist, Yuuki, and a mysterious girl named Miiya. Set out on a spaceship and explore unique planets. Enjoy a thrilling adventure in the latest 3D anime art style.",
-      "genres": [
-        "Role-playing (RPG)",
-        "Indie"
-      ],
-      "developers": [
-        "Atelier Mimina"
-      ],
-      "publishers": [
-        "PLAYISM"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scmpoa.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scmpob.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scmpoc.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scmpod.jpg"
-      ],
-      "hypes": 3,
-      "isMajor": false
-    },
-    {
       "id": 366620,
       "title": "Cutout Village",
       "releaseDate": "2026-12-31",
@@ -779,35 +726,6 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12whv.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12wht.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12whu.jpg"
-      ],
-      "hypes": 2,
-      "isMajor": false
-    },
-    {
-      "id": 394282,
-      "title": "Hoa 2",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobqpz.jpg",
-      "summary": "Hoa 2 opens a long, long time after Hoa closed with its emotionally charged ending, leaving fans wondering what happened to the namesake little fairy. The cycle of life brings her back to a homeland reshaped by time, and her old friends have long since passed. Alone in a world both familiar and changed, Hoa must find new purpose in this gentle and heartfelt tale of change, of letting go and moving forward.",
-      "genres": [
-        "Puzzle",
-        "Adventure"
-      ],
-      "developers": [
-        "Skrollcat Studio"
-      ],
-      "publishers": [
-        "PM Studios"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12j71.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12j6u.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12j70.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12j6v.jpg"
       ],
       "hypes": 2,
       "isMajor": false
@@ -3034,7 +2952,7 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13ujp.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13uju.jpg"
       ],
-      "hypes": 134,
+      "hypes": 135,
       "isMajor": true
     },
     {
@@ -3063,7 +2981,7 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14vzi.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14vzj.jpg"
       ],
-      "hypes": 113,
+      "hypes": 115,
       "isMajor": true
     },
     {
@@ -4796,6 +4714,39 @@
       "isMajor": false
     },
     {
+      "id": 438119,
+      "title": "Isekai Rondo Otogi",
+      "releaseDate": "2027-02-05",
+      "releaseTimestamp": 1801785600,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe1h9.jpg",
+      "summary": "Master countless passive skills and become an overpowered Great Onmyoji in this turn-based isekai JRPG inspired by Japanese folklore! Explore multi-layered dungeons, forge powerful equipment, boost your stats through farming, and crush enemies with devastating abilities.",
+      "genres": [
+        "Role-playing (RPG)",
+        "Simulator",
+        "Turn-based strategy (TBS)",
+        "Adventure",
+        "Indie"
+      ],
+      "developers": [
+        "ExeCreate Inc."
+      ],
+      "publishers": [
+        "Kemco"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc17nsi.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc17nsh.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc17nsj.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc17nsk.jpg"
+      ],
+      "hypes": 0,
+      "isMajor": false
+    },
+    {
       "id": 411819,
       "title": "Rideshare \"Stimulator\"",
       "releaseDate": "2027-02-09",
@@ -5721,6 +5672,34 @@
         "MAGES."
       ],
       "screenshots": [],
+      "hypes": 0,
+      "isMajor": false
+    },
+    {
+      "id": 394158,
+      "title": "Demon Kill Demon: Yomi 1984",
+      "releaseDate": "2027-02-25",
+      "releaseTimestamp": 1803513600,
+      "platforms": [
+        "PS4"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cody0z.jpg",
+      "summary": "Form your team with character creation. Gather and upgrade equipment, and challenge the otherworldly realm of Yomi. Explore, fight, collect, and train over and over in this dystopian dungeon RPG.",
+      "genres": [
+        "Role-playing (RPG)"
+      ],
+      "developers": [
+        "Experience"
+      ],
+      "publishers": [
+        "Experience"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12iwp.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12iwm.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12iwn.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12iwo.jpg"
+      ],
       "hypes": 0,
       "isMajor": false
     }
