@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T08:03:35.474451+00:00",
+  "updatedAt": "2026-12-25T08:22:11.480994+00:00",
   "count": 201,
   "releases": [
     {
@@ -2741,6 +2741,31 @@
       "isMajor": false
     },
     {
+      "id": 438298,
+      "title": "Queue Crew: A Co-op Theme Park Game",
+      "releaseDate": "2027-01-12",
+      "releaseTimestamp": 1799712000,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe1pn.jpg",
+      "summary": "Local co-op theme park management for 1 to 4 players, fully playable solo. Sell tickets at the window, jump into the ride booths to make them run faster, collect the coins that pile up next to each ride and spend the takings on new rides, stalls and workers. The park starts as a dark empty lot with a second-hand carousel and grows zone by zone, with a megacoaster waiting at the far end.",
+      "genres": [
+        "Simulator",
+        "Strategy",
+        "Indie"
+      ],
+      "developers": [
+        "Pigeon-G"
+      ],
+      "publishers": [
+        "Pigeon-G"
+      ],
+      "screenshots": [],
+      "hypes": 0,
+      "isMajor": false
+    },
+    {
       "id": 429635,
       "title": "Lucky Luke: The Lonesome Cowboy Collection",
       "releaseDate": "2027-01-13",
@@ -3665,7 +3690,9 @@
       ],
       "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxdr.jpg",
       "summary": "From the Final Fantasy VII Remake Series, Premium Heart, Tifa brings her fighting spirit into the world of Street Fighter!",
-      "genres": [],
+      "genres": [
+        "Fighting"
+      ],
       "developers": [],
       "publishers": [
         "Capcom"
@@ -5054,7 +5081,7 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scsoew.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scsoev.jpg"
       ],
-      "hypes": 463,
+      "hypes": 464,
       "isMajor": true
     },
     {
@@ -5672,34 +5699,6 @@
         "MAGES."
       ],
       "screenshots": [],
-      "hypes": 0,
-      "isMajor": false
-    },
-    {
-      "id": 394158,
-      "title": "Demon Kill Demon: Yomi 1984",
-      "releaseDate": "2027-02-25",
-      "releaseTimestamp": 1803513600,
-      "platforms": [
-        "PS4"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cody0z.jpg",
-      "summary": "Form your team with character creation. Gather and upgrade equipment, and challenge the otherworldly realm of Yomi. Explore, fight, collect, and train over and over in this dystopian dungeon RPG.",
-      "genres": [
-        "Role-playing (RPG)"
-      ],
-      "developers": [
-        "Experience"
-      ],
-      "publishers": [
-        "Experience"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12iwp.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12iwm.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12iwn.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12iwo.jpg"
-      ],
       "hypes": 0,
       "isMajor": false
     }
