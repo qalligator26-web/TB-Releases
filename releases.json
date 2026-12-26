@@ -1,38 +1,7 @@
 {
-  "updatedAt": "2026-12-25T08:22:11.480994+00:00",
+  "updatedAt": "2026-12-26T07:58:23.323709+00:00",
   "count": 201,
   "releases": [
-    {
-      "id": 375422,
-      "title": "Heavy Duty",
-      "releaseDate": "2026-12-26",
-      "releaseTimestamp": 1798243200,
-      "platforms": [
-        "PS5",
-        "PS4"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coayvx.jpg",
-      "summary": "Heavy Duty isn’t just about driving. It’s about controlling the toughest machines on Earth and leading a crew through high-stakes missions. Pick your cargo carefully, balance every load, and be ready to drop, crack, break, and try again until the job gets done.",
-      "genres": [
-        "Puzzle",
-        "Racing",
-        "Simulator",
-        "Sport",
-        "Arcade"
-      ],
-      "developers": [],
-      "publishers": [
-        "Appwill"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10gw9.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10gwb.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10gwc.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10gwd.jpg"
-      ],
-      "hypes": 0,
-      "isMajor": false
-    },
     {
       "id": 348199,
       "title": "Mudang: Two Hearts",
@@ -2977,7 +2946,7 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13ujp.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13uju.jpg"
       ],
-      "hypes": 135,
+      "hypes": 137,
       "isMajor": true
     },
     {
@@ -4053,7 +4022,7 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc154uv.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc154uw.jpg"
       ],
-      "hypes": 77,
+      "hypes": 78,
       "isMajor": true
     },
     {
@@ -5081,7 +5050,7 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scsoew.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scsoev.jpg"
       ],
-      "hypes": 464,
+      "hypes": 466,
       "isMajor": true
     },
     {
@@ -5699,6 +5668,35 @@
         "MAGES."
       ],
       "screenshots": [],
+      "hypes": 0,
+      "isMajor": false
+    },
+    {
+      "id": 394158,
+      "title": "Demon Kill Demon: Yomi 1984",
+      "releaseDate": "2027-02-25",
+      "releaseTimestamp": 1803513600,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cody0z.jpg",
+      "summary": "Form your team with character creation. Gather and upgrade equipment, and challenge the otherworldly realm of Yomi. Explore, fight, collect, and train over and over in this dystopian dungeon RPG.",
+      "genres": [
+        "Role-playing (RPG)"
+      ],
+      "developers": [
+        "Experience"
+      ],
+      "publishers": [
+        "Experience"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12iwp.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12iwm.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12iwn.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12iwo.jpg"
+      ],
       "hypes": 0,
       "isMajor": false
     }
