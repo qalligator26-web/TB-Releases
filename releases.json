@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-26T07:58:23.323709+00:00",
-  "count": 201,
+  "updatedAt": "2026-12-27T07:58:51.609560+00:00",
+  "count": 202,
   "releases": [
     {
       "id": 348199,
@@ -353,40 +353,6 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scv89v.jpg"
       ],
       "hypes": 5,
-      "isMajor": false
-    },
-    {
-      "id": 145755,
-      "title": "Pocket Wheels",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS5",
-        "PS4"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9j4h.jpg",
-      "summary": "Pocket Wheels isn't just a racing game, it's an objective-based 3D platformer. Take a seat in various toy cars with special abilities and explore a house full of themed rooms filled with collectibles, objectives and race tracks!",
-      "genres": [
-        "Platform",
-        "Puzzle",
-        "Racing",
-        "Adventure",
-        "Indie",
-        "Arcade"
-      ],
-      "developers": [
-        "Florian Wolf"
-      ],
-      "publishers": [
-        "Deck13 Interactive"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc992e.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc992f.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc992g.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc992h.jpg"
-      ],
-      "hypes": 4,
       "isMajor": false
     },
     {
@@ -1307,13 +1273,17 @@
         "Adventure",
         "Indie"
       ],
-      "developers": [],
-      "publishers": [],
+      "developers": [
+        "SerendipiaGames"
+      ],
+      "publishers": [
+        "SerendipiaGames"
+      ],
       "screenshots": [
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxacv.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxacw.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxacx.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxacy.jpg"
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxacz.jpg"
       ],
       "hypes": 0,
       "isMajor": false
@@ -2975,7 +2945,7 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14vzi.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14vzj.jpg"
       ],
-      "hypes": 115,
+      "hypes": 116,
       "isMajor": true
     },
     {
@@ -4706,7 +4676,7 @@
         "Nippon Ichi Software"
       ],
       "screenshots": [],
-      "hypes": 0,
+      "hypes": 1,
       "isMajor": false
     },
     {
@@ -5697,6 +5667,50 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12iwn.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12iwo.jpg"
       ],
+      "hypes": 0,
+      "isMajor": false
+    },
+    {
+      "id": 428955,
+      "title": "Atelier Karia: The Night Kingdom & the Guide of Memories - Amiami Limited Edition",
+      "releaseDate": "2027-02-25",
+      "releaseTimestamp": 1803513600,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/codcbk.jpg",
+      "summary": "",
+      "genres": [
+        "Role-playing (RPG)"
+      ],
+      "developers": [],
+      "publishers": [
+        "Koei Tecmo"
+      ],
+      "screenshots": [],
+      "hypes": 0,
+      "isMajor": false
+    },
+    {
+      "id": 428957,
+      "title": "Atelier Karia: The Night Kingdom & the Guide of Memories - 7net Limited 4-Pieces A6 Acrylic Plate Set",
+      "releaseDate": "2027-02-25",
+      "releaseTimestamp": 1803513600,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/codcbr.jpg",
+      "summary": "",
+      "genres": [
+        "Role-playing (RPG)"
+      ],
+      "developers": [
+        "Gust"
+      ],
+      "publishers": [
+        "Koei Tecmo"
+      ],
+      "screenshots": [],
       "hypes": 0,
       "isMajor": false
     }
