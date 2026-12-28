@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T07:58:51.609560+00:00",
+  "updatedAt": "2026-12-28T09:03:41.368197+00:00",
   "count": 202,
   "releases": [
     {
@@ -1260,35 +1260,6 @@
       "isMajor": false
     },
     {
-      "id": 347849,
-      "title": "Teios' Journey",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9y1o.jpg",
-      "summary": "Embark on a thrilling adventure through a vibrant world teeming with challenges and mysteries. Traverse diverse landscapes, solve intricate puzzles, and engage in epic battles as you unravel the secrets hidden within the land.",
-      "genres": [
-        "Adventure",
-        "Indie"
-      ],
-      "developers": [
-        "SerendipiaGames"
-      ],
-      "publishers": [
-        "SerendipiaGames"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxacv.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxacw.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxacx.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxacz.jpg"
-      ],
-      "hypes": 0,
-      "isMajor": false
-    },
-    {
       "id": 361286,
       "title": "Bloodseed: The Last Helsing",
       "releaseDate": "2026-12-31",
@@ -1877,14 +1848,14 @@
         "Arcade"
       ],
       "developers": [
-        "\"Oriplay\" S.R.L."
+        "Oriplay"
       ],
       "publishers": [
-        "\"Oriplay\" S.R.L."
+        "Oriplay"
       ],
       "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11mau.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11mav.jpg"
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11mav.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11mau.jpg"
       ],
       "hypes": 0,
       "isMajor": false
@@ -2916,7 +2887,7 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13ujp.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13uju.jpg"
       ],
-      "hypes": 137,
+      "hypes": 138,
       "isMajor": true
     },
     {
@@ -2945,7 +2916,7 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14vzi.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14vzj.jpg"
       ],
-      "hypes": 116,
+      "hypes": 117,
       "isMajor": true
     },
     {
@@ -3992,7 +3963,7 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc154uv.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc154uw.jpg"
       ],
-      "hypes": 78,
+      "hypes": 79,
       "isMajor": true
     },
     {
@@ -5020,7 +4991,7 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scsoew.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scsoev.jpg"
       ],
-      "hypes": 466,
+      "hypes": 469,
       "isMajor": true
     },
     {
@@ -5709,6 +5680,29 @@
       ],
       "publishers": [
         "Koei Tecmo"
+      ],
+      "screenshots": [],
+      "hypes": 0,
+      "isMajor": false
+    },
+    {
+      "id": 430961,
+      "title": "D.C.5: Da Capo 5 Future Link - Complete Limited Edition",
+      "releaseDate": "2027-02-25",
+      "releaseTimestamp": 1803513600,
+      "platforms": [
+        "PS4"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/codfdy.jpg",
+      "summary": "",
+      "genres": [
+        "Visual Novel"
+      ],
+      "developers": [
+        "Circus"
+      ],
+      "publishers": [
+        "Entergram"
       ],
       "screenshots": [],
       "hypes": 0,
