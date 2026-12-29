@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T09:03:41.368197+00:00",
+  "updatedAt": "2026-12-29T08:57:24.915932+00:00",
   "count": 202,
   "releases": [
     {
@@ -413,23 +413,6 @@
       "isMajor": false
     },
     {
-      "id": 381243,
-      "title": "Where Winds Meet: The Imperial Palace",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob0h3.jpg",
-      "summary": "",
-      "genres": [],
-      "developers": [],
-      "publishers": [],
-      "screenshots": [],
-      "hypes": 4,
-      "isMajor": false
-    },
-    {
       "id": 403822,
       "title": "Deadzone Rogue 2",
       "releaseDate": "2026-12-31",
@@ -515,6 +498,23 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10fj2.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10fj5.jpg"
       ],
+      "hypes": 3,
+      "isMajor": false
+    },
+    {
+      "id": 381243,
+      "title": "Where Winds Meet: The Imperial Palace",
+      "releaseDate": "2026-12-31",
+      "releaseTimestamp": 1798675200,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob0h3.jpg",
+      "summary": "",
+      "genres": [],
+      "developers": [],
+      "publishers": [],
+      "screenshots": [],
       "hypes": 3,
       "isMajor": false
     },
@@ -2622,6 +2622,38 @@
       "isMajor": false
     },
     {
+      "id": 310154,
+      "title": "The End of History",
+      "releaseDate": "2027-01-11",
+      "releaseTimestamp": 1799625600,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob04c.jpg",
+      "summary": "\"The End of History\" is a sandbox-style strategy RPG set in a medieval-inspired world.\n\nAs the protagonist, you leave your foster parent's home one day and embark on a journey as an unknown wanderer.\n\nIn a world where the motives of numerous NPCs intertwine, and cooperation and betrayal collide,\n\nyou become a part of this world and can live freely as you choose.",
+      "genres": [
+        "Role-playing (RPG)",
+        "Simulator",
+        "Strategy",
+        "Indie"
+      ],
+      "developers": [
+        "Tatamibeya"
+      ],
+      "publishers": [
+        "WorldMap",
+        "WhisperGames"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10snn.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10sno.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10snd.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10sne.jpg"
+      ],
+      "hypes": 0,
+      "isMajor": false
+    },
+    {
       "id": 391149,
       "title": "Meat Grinder",
       "releaseDate": "2027-01-12",
@@ -2887,7 +2919,7 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13ujp.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13uju.jpg"
       ],
-      "hypes": 138,
+      "hypes": 139,
       "isMajor": true
     },
     {
@@ -4542,7 +4574,7 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13qqi.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13qqk.jpg"
       ],
-      "hypes": 11,
+      "hypes": 12,
       "isMajor": true
     },
     {
@@ -4885,7 +4917,7 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10tdi.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10tde.jpg"
       ],
-      "hypes": 182,
+      "hypes": 183,
       "isMajor": true
     },
     {
@@ -5680,29 +5712,6 @@
       ],
       "publishers": [
         "Koei Tecmo"
-      ],
-      "screenshots": [],
-      "hypes": 0,
-      "isMajor": false
-    },
-    {
-      "id": 430961,
-      "title": "D.C.5: Da Capo 5 Future Link - Complete Limited Edition",
-      "releaseDate": "2027-02-25",
-      "releaseTimestamp": 1803513600,
-      "platforms": [
-        "PS4"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/codfdy.jpg",
-      "summary": "",
-      "genres": [
-        "Visual Novel"
-      ],
-      "developers": [
-        "Circus"
-      ],
-      "publishers": [
-        "Entergram"
       ],
       "screenshots": [],
       "hypes": 0,
