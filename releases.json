@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T08:57:24.915932+00:00",
+  "updatedAt": "2026-12-30T08:50:02.970898+00:00",
   "count": 202,
   "releases": [
     {
@@ -890,37 +890,6 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scux0p.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scux0q.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scux0r.jpg"
-      ],
-      "hypes": 1,
-      "isMajor": false
-    },
-    {
-      "id": 355839,
-      "title": "Tamer Town",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa540.jpg",
-      "summary": "Collect Mokitons in this city management game, where tamers and their monsters unite in battle, evolve and bond together in their unique town. Design neighborhoods, unlock stories and grow a feel-good world where every connection matters.",
-      "genres": [
-        "Role-playing (RPG)",
-        "Simulator",
-        "Strategy",
-        "Indie"
-      ],
-      "developers": [
-        "Crazy Goat Games"
-      ],
-      "publishers": [
-        "Crazy Goat Games"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scy0xf.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scy0xi.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scy0xj.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scy0xg.jpg"
       ],
       "hypes": 1,
       "isMajor": false
@@ -2574,6 +2543,31 @@
       "isMajor": false
     },
     {
+      "id": 434480,
+      "title": "Arknights: Endfield - Update 2.0: The Pallid's End",
+      "releaseDate": "2027-01-07",
+      "releaseTimestamp": 1799280000,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe3fq.jpg",
+      "summary": "Version 2.0 of Arknights: Endfield, The Pallid's End, includes:\n- New Operators: Warfarin, Namtch\n- Free Operator: Choose one of five 6★ Basic Headhunting Operators\n- Free Weapon: Choose one 6★ weapon from the anniversary selector\n- New Weapons: Sanguine Meridian, Shocking Arc, Candle Light, Radiant Light\n- New Region: Gypsosia\n- New Areas: Pilgrim's Canyon, Compound of Pillars, The Silent Acropolis, Rhodes Island\n- New Story Content: Golden Branch Hanna and Warfarin's story event, Till the End of Days\n- New Gameplay Modes: Deck Defense, Shattered Protocol\n- New Systems: Habsite Development, Navway Revival, Originium Arc traversal\n- New Events and Rewards: Anniversary login rewards, free Perlica outfit, Protocol Pass: Far Frontiers",
+      "genres": [
+        "Role-playing (RPG)",
+        "Strategy",
+        "Adventure"
+      ],
+      "developers": [
+        "Hypergryph"
+      ],
+      "publishers": [
+        "Gryphline"
+      ],
+      "screenshots": [],
+      "hypes": 0,
+      "isMajor": false
+    },
+    {
       "id": 434486,
       "title": "Marvel Rivals: Season 12 - The Emperor Returns",
       "releaseDate": "2027-01-08",
@@ -2919,7 +2913,7 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13ujp.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13uju.jpg"
       ],
-      "hypes": 139,
+      "hypes": 140,
       "isMajor": true
     },
     {
@@ -2948,7 +2942,7 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14vzi.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14vzj.jpg"
       ],
-      "hypes": 117,
+      "hypes": 119,
       "isMajor": true
     },
     {
@@ -3622,6 +3616,37 @@
       "isMajor": false
     },
     {
+      "id": 389101,
+      "title": "Sports Card Shop Simulator",
+      "releaseDate": "2027-01-25",
+      "releaseTimestamp": 1800835200,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobhjb.jpg",
+      "summary": "Rip open packs and flip cards for profit while building the sports card shop of your dreams. Hunt for holos, parallels,autos, and numbered cards to satisfy your collection obsession. Design your own card and experience the ultimate high as you pull yourself out of a pack!",
+      "genres": [
+        "Simulator",
+        "Sport",
+        "Indie"
+      ],
+      "developers": [
+        "OverPowered Team"
+      ],
+      "publishers": [
+        "Ultimate Games S.A.",
+        "PlayWay S.A."
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11ol7.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11olb.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11ol9.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11ola.jpg"
+      ],
+      "hypes": 0,
+      "isMajor": false
+    },
+    {
       "id": 404720,
       "title": "Street Fighter 6: Year 4 - Tifa",
       "releaseDate": "2027-01-26",
@@ -3995,7 +4020,7 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc154uv.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc154uw.jpg"
       ],
-      "hypes": 79,
+      "hypes": 80,
       "isMajor": true
     },
     {
@@ -4026,38 +4051,6 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc82yg.jpg"
       ],
       "hypes": 76,
-      "isMajor": true
-    },
-    {
-      "id": 344655,
-      "title": "Warhammer 40,000: Dark Heresy",
-      "releaseDate": "2027-01-28",
-      "releaseTimestamp": 1801094400,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa03o.jpg",
-      "summary": "Become an acolyte of the Inquisition in this grim dark, party-based, story-driven cRPG. Lead investigations, uncover grand conspiracies, master tactical combat, and wage a secret war against heresy. Make tough choices as a conduit of the God-Emperor’s will.",
-      "genres": [
-        "Role-playing (RPG)",
-        "Strategy",
-        "Turn-based strategy (TBS)",
-        "Tactical",
-        "Adventure"
-      ],
-      "developers": [
-        "Owlcat Games"
-      ],
-      "publishers": [
-        "Owlcat Games"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13cm8.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13cm9.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13cma.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13cmb.jpg"
-      ],
-      "hypes": 31,
       "isMajor": true
     },
     {
@@ -5023,7 +5016,7 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scsoew.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scsoev.jpg"
       ],
-      "hypes": 469,
+      "hypes": 470,
       "isMajor": true
     },
     {
