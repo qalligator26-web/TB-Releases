@@ -1,2407 +1,7 @@
 {
-  "updatedAt": "2026-12-30T08:50:02.970898+00:00",
-  "count": 202,
+  "updatedAt": "2026-12-31T08:48:39.157676+00:00",
+  "count": 197,
   "releases": [
-    {
-      "id": 348199,
-      "title": "Mudang: Two Hearts",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9xzl.jpg",
-      "summary": "MUDANG: Two Hearts is a narrative-driven, third-person action adventure that blends tactical stealth, visceral combat, and cinematic storytelling set on a politically volatile Korean peninsula.",
-      "genres": [
-        "Shooter",
-        "Adventure"
-      ],
-      "developers": [
-        "EVR Studio"
-      ],
-      "publishers": [
-        "EVR Studio"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxccn.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxccp.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxccl.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxccm.jpg"
-      ],
-      "hypes": 60,
-      "isMajor": true
-    },
-    {
-      "id": 224511,
-      "title": "Thick as Thieves",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc2gk.jpg",
-      "summary": "Enter the shadows in this introduction to Thick as Thieves. In the shadow-draped streets of Kilcairn, fortune favours the bold. As a member of the Thieves' Guild, you'll undertake daring heists to claim precious heirlooms and uncover arcane secrets hidden within this alternate-history 1910s Scottish city, where magic and early technology have begun to collide.\n\nWhether working alone or playing online co-op, only the most cunning will seize their fortune in Thick as Thieves!",
-      "genres": [
-        "Simulator",
-        "Indie"
-      ],
-      "developers": [
-        "OtherSide Entertainment"
-      ],
-      "publishers": [
-        "Megabit Publishing"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13boq.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13bor.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13bos.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13bot.jpg"
-      ],
-      "hypes": 27,
-      "isMajor": true
-    },
-    {
-      "id": 252870,
-      "title": "Breathedge 2",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coct26.jpg",
-      "summary": "Sent on a reckless mission, you find yourself in outer space filled with numerous dangers and things to explore. Build, craft, manage your crew, look after the chicken, and defeat the evil space corporation in this new breathtaking survival game.",
-      "genres": [
-        "Role-playing (RPG)",
-        "Simulator"
-      ],
-      "developers": [
-        "RedRuins Softworks"
-      ],
-      "publishers": [
-        "HypeTrain Digital"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scmwph.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scmwpi.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scmwpj.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scmwpk.jpg"
-      ],
-      "hypes": 15,
-      "isMajor": true
-    },
-    {
-      "id": 234662,
-      "title": "Opus: Prism Peak",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co631y.jpg",
-      "summary": "Opus: Prism Peak is a narrative adventure where your choices lead to divergent endings. Play as a photographer lost in an ethereal realm, and unveil its mysteries with your camera to find a way home.",
-      "genres": [
-        "Adventure",
-        "Indie"
-      ],
-      "developers": [
-        "SIGONO INC."
-      ],
-      "publishers": [
-        "Shueisha Games"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sckvpj.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sckvpk.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sckvpl.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sckvpm.jpg"
-      ],
-      "hypes": 14,
-      "isMajor": true
-    },
-    {
-      "id": 368311,
-      "title": "Arkheron",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod9ru.jpg",
-      "summary": "Arkheron is a fast-paced, team-based PvP game where items grant powerful abilities to master. Combine them to outplay rival teams with skill and creativity as you fight your way up the Tower. Every run challenges you to adapt, survive, and master new combinations.",
-      "genres": [
-        "Fighting",
-        "Role-playing (RPG)",
-        "Tactical"
-      ],
-      "developers": [
-        "Bonfire Studios"
-      ],
-      "publishers": [
-        "Bonfire Studios",
-        "DRIMAGE"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc175x4.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc175x2.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc175x8.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc175x6.jpg"
-      ],
-      "hypes": 13,
-      "isMajor": true
-    },
-    {
-      "id": 285768,
-      "title": "Lost Hellden",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod4is.jpg",
-      "summary": "Lost Hellden is a unique 3D hand-painted J-RPG from Artisan Studios, enhanced by dynamic lighting and weather effects. Follow Cyphel and his allies as a mature story unfolds. Customize your characters as you see fit and dive into a battle system that mixes action and strategy.",
-      "genres": [
-        "Role-playing (RPG)",
-        "Adventure",
-        "Indie"
-      ],
-      "developers": [
-        "Artisan Studios"
-      ],
-      "publishers": [
-        "Kwalee"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scqgqh.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scqgqi.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scqgqc.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scqgqd.jpg"
-      ],
-      "hypes": 11,
-      "isMajor": true
-    },
-    {
-      "id": 319454,
-      "title": "Bylina",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8xed.jpg",
-      "summary": "Embark on an epic journey to the Far Far Kingdom and challenge Koschei the Deathless to save your immortal soul and become a true hero in Bylina, an Action RPG rooted in Slavic folklore and myths. Take on the role of Falconet, a young bogatyr born without hero's powers, shunned and underestimated by almost everyone. Conquer numerous ordeals, overcome insurmountable odds, and become a legendary hero whose tales will be told for ages to come.",
-      "genres": [
-        "Role-playing (RPG)",
-        "Adventure",
-        "Indie"
-      ],
-      "developers": [
-        "Far Far Games"
-      ],
-      "publishers": [
-        "Fulqrum Publishing"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scu5df.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scu5dg.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scu5dh.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scu5di.jpg"
-      ],
-      "hypes": 10,
-      "isMajor": true
-    },
-    {
-      "id": 336868,
-      "title": "Norse: Oath of Blood",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9y71.jpg",
-      "summary": "Norse is a turn-based tactics and combat game for PC and console. Set against the rich backdrop of the Viking Age, join Gunnar, a young warrior, on a relentless quest for revenge across the rugged landscapes of Norway.\n\nBuild a thriving settlement, govern your community, forge alliances, grow strong, and win the favour of the gods. For this is a time when legends are forged in the fires of conflict, and only the brave are remembered.\n\nWritten by prize-winning and Sunday Times bestselling author Giles Kristian, Norse is set in a fully realised historical world, driven by a compelling narrative and brimming with memorable characters.",
-      "genres": [
-        "Role-playing (RPG)",
-        "Strategy",
-        "Turn-based strategy (TBS)",
-        "Tactical"
-      ],
-      "developers": [
-        "Arctic Hazard"
-      ],
-      "publishers": [
-        "Tripwire Interactive"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scw1ci.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scw1cl.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scw1cj.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scw1cn.jpg"
-      ],
-      "hypes": 8,
-      "isMajor": false
-    },
-    {
-      "id": 335295,
-      "title": "Town of Zoz",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9izt.jpg",
-      "summary": "Fight with flavor! As Ito, a young shaman chef adventurer, you'll hunt critters, gather magical ingredients and rebuild bonds by cooking for the townspeople. A shaman chef always aims to lend a helping hand, but the more Ito gets involved, the more he'll learn about the town and its ancient secrets.",
-      "genres": [
-        "Role-playing (RPG)",
-        "Adventure"
-      ],
-      "developers": [
-        "Studio Pixanoh"
-      ],
-      "publishers": [
-        "Balor Games"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scvq4g.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scvq4i.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scvq49.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scvq4e.jpg"
-      ],
-      "hypes": 7,
-      "isMajor": false
-    },
-    {
-      "id": 250163,
-      "title": "Lost Skies",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9ory.jpg",
-      "summary": "Chart a course in a breathtaking, but fractured world. Explore ancient ruins, master advanced technology, and craft your very own skyship to brave nature’s fury and colossal threats in Lost Skies. Team up with friends or go it alone in this awe-inspiring cooperative survival adventure.",
-      "genres": [
-        "Adventure"
-      ],
-      "developers": [
-        "Bossa Studios"
-      ],
-      "publishers": [
-        "Balor Games"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scmlkp.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scmlko.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scmlkr.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scz8zs.jpg"
-      ],
-      "hypes": 6,
-      "isMajor": false
-    },
-    {
-      "id": 231484,
-      "title": "LumenTale: Memories of Trey",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobx9r.jpg",
-      "summary": "LumenTale: Memories of Trey is a Monster Collector RPG set in the wonderful land of Talea. Trey, who has mysteriously lost his memories, decides to set on a journey after a particular event. His only guiding light will be a mysterious desire... but will that be true?",
-      "genres": [
-        "Role-playing (RPG)",
-        "Adventure",
-        "Indie"
-      ],
-      "developers": [
-        "Beehive Studios"
-      ],
-      "publishers": [
-        "Team17"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sckjc2.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sckjc3.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sckjc4.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sckjc5.jpg"
-      ],
-      "hypes": 6,
-      "isMajor": false
-    },
-    {
-      "id": 317993,
-      "title": "Spook-A-Boo",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9cm5.jpg",
-      "summary": "Spook-A-Boo is a ghost-hunting couch co-op game for up to four players. Team up with friends and family to locate and capture sneaky ghosts hiding in plain sight.",
-      "genres": [
-        "Indie"
-      ],
-      "developers": [
-        "Wala Interactive"
-      ],
-      "publishers": [
-        "Soft Source"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scv89u.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scv89w.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scv89t.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scv89v.jpg"
-      ],
-      "hypes": 5,
-      "isMajor": false
-    },
-    {
-      "id": 161379,
-      "title": "Out and About",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaam7.jpg",
-      "summary": "You've come to help your Granny after a terrible storm destroyed her cottage and wreaked havoc in her idyllic coastal town. Can you find a way of restoring her home and uniting the townsfolk? Connect with nature by foraging, gardening, and cooking, then try out your new skills in the real world!",
-      "genres": [
-        "Role-playing (RPG)",
-        "Simulator",
-        "Indie"
-      ],
-      "developers": [
-        "Yaldi Games"
-      ],
-      "publishers": [
-        "Yaldi Games"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scc3pr.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scc3py.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scc3p1.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scc3p6.jpg"
-      ],
-      "hypes": 4,
-      "isMajor": false
-    },
-    {
-      "id": 375096,
-      "title": "Dumb Ways to Party",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS4",
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaqqm.jpg",
-      "summary": "The worlds dumbest party game is here! Play as your favorite Bean, and go head-to-head with up to three other players to become the Dumbest of the Dumb. Will you use skill, sabotage or sheer dumb luck to win?",
-      "genres": [],
-      "developers": [
-        "PlaySide"
-      ],
-      "publishers": [
-        "PlaySide"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc101j2.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc101j3.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc101j4.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc101j5.jpg"
-      ],
-      "hypes": 4,
-      "isMajor": false
-    },
-    {
-      "id": 403822,
-      "title": "Deadzone Rogue 2",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc7mj.jpg",
-      "summary": "Fight as Talon 13-10 in this FPS roguelite adventure set on a fallen Earth. Combine weapons, augments, and elements to forge devastating builds, and blast through Monarch’s endless machines. Grow stronger each run, solo or with friends.",
-      "genres": [
-        "Shooter"
-      ],
-      "developers": [
-        "Prophecy Games"
-      ],
-      "publishers": [
-        "Prophecy Games"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13mv2.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13mv3.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13mv4.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13mv5.jpg"
-      ],
-      "hypes": 4,
-      "isMajor": false
-    },
-    {
-      "id": 157093,
-      "title": "Tic-Tac: Twelve O’Clock",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS4",
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocr7k.jpg",
-      "summary": "Tic-Tac: Twelve O’Clock is a survival horror game. Monitor corridors and rooms through surveillance cameras to counter vengeful ghosts. Keep the lights on, the generator charged, and fuses replaced… and don’t get caught!",
-      "genres": [
-        "Simulator",
-        "Strategy",
-        "Adventure",
-        "Indie"
-      ],
-      "developers": [
-        "ARMAG"
-      ],
-      "publishers": [
-        "Two Cakes Studio"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scbgnv.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scbgo4.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scbgo0.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scbgnx.jpg"
-      ],
-      "hypes": 3,
-      "isMajor": false
-    },
-    {
-      "id": 378215,
-      "title": "Brightfall",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coav86.jpg",
-      "summary": "Lived through the Plague, did you? Now try surviving till morning on an island erased from the maps. Gather, build, and fight to keep your light alive in Brightfall - a co-op open world survival-craft roguelite where the darkness wants to swallow you whole.",
-      "genres": [
-        "Adventure",
-        "Indie"
-      ],
-      "developers": [
-        "Dark Point Games"
-      ],
-      "publishers": [
-        "Dark Point Games"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10fj4.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10fj1.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10fj2.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10fj5.jpg"
-      ],
-      "hypes": 3,
-      "isMajor": false
-    },
-    {
-      "id": 381243,
-      "title": "Where Winds Meet: The Imperial Palace",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob0h3.jpg",
-      "summary": "",
-      "genres": [],
-      "developers": [],
-      "publishers": [],
-      "screenshots": [],
-      "hypes": 3,
-      "isMajor": false
-    },
-    {
-      "id": 366620,
-      "title": "Cutout Village",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coafus.jpg",
-      "summary": "Cutout Village is a narrative, cozy, city-builder game in which you will have to build villages using simple and unique mechanics: cutting, folding and gluing. Restore the family home, revive your village and create spaces filled with fruit trees and histories to live!",
-      "genres": [
-        "Simulator",
-        "Indie"
-      ],
-      "developers": [
-        "DevilishGames"
-      ],
-      "publishers": [
-        "DevilishGames"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scz2mm.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scz2mn.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scz2mp.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scz2mq.jpg"
-      ],
-      "hypes": 3,
-      "isMajor": false
-    },
-    {
-      "id": 342305,
-      "title": "Dodo Duckie",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocob2.jpg",
-      "summary": "Aliens abducted your chicken friends! Play as Dodo, a brave but slightly clueless duck on a mission to bring them home. The twist? Swap between 2D and 3D perspectives INSTANTLY to solve platforming puzzles and explore a cozy, charming world full of surprises",
-      "genres": [
-        "Puzzle",
-        "Adventure",
-        "Indie"
-      ],
-      "developers": [
-        "BornMonkie"
-      ],
-      "publishers": [
-        "BornMonkie"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14o3h.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14o3i.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14o3j.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14o3k.jpg"
-      ],
-      "hypes": 3,
-      "isMajor": false
-    },
-    {
-      "id": 346482,
-      "title": "Hubert",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocu2t.jpg",
-      "summary": "Step into the paws of a loyal shepherd dog in this atmospheric third-person adventure. Track scents, herd sheep, and navigate the rugged northern wilderness. Face rough weather, natural predators and not so obedient sheeps.",
-      "genres": [
-        "Adventure",
-        "Indie"
-      ],
-      "developers": [
-        "Brocap Studio"
-      ],
-      "publishers": [
-        "Brocap Studio"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scx3g0.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scx3h8.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scx3gc.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scx3gk.jpg"
-      ],
-      "hypes": 3,
-      "isMajor": false
-    },
-    {
-      "id": 317112,
-      "title": "Dragon's Brew",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/codx70.jpg",
-      "summary": "Dragon's Brew is a board game cafe simulator! Serve customers while fulfilling takeaway orders and delivery requests and build up your reputation in the vibrant seaside town of Pebblebrook. Source and grow your own ingredients, craft a variety of seasonal recipes, and expand your board game collection. Discover and unlock 100+ board games, each with its own effects and bonuses. Pair them with specific menu items to trigger unique effects and create powerful synergies that enhance your cafe’s operations and profits.",
-      "genres": [
-        "Role-playing (RPG)",
-        "Simulator",
-        "Indie",
-        "Card & Board Game"
-      ],
-      "developers": [
-        "Radic Creative"
-      ],
-      "publishers": [
-        "Radic Creative"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scty4m.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scty4n.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scty4p.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scty4q.jpg"
-      ],
-      "hypes": 2,
-      "isMajor": false
-    },
-    {
-      "id": 388878,
-      "title": "AlterMage",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobgxw.jpg",
-      "summary": "AlterMage is a first person metroidvania that combines spell-slinging action with a cerebral exploration experience. As an aspiring mage seeking to learn sorcery, you find yourself upon the shores of a forbidden island fortress. Take up your staff and set out on a journey that will challenge your mind, body, and spirit as you uncover the truth behind the citadel's origin.",
-      "genres": [
-        "Role-playing (RPG)",
-        "Adventure",
-        "Indie"
-      ],
-      "developers": [
-        "AlterTech"
-      ],
-      "publishers": [],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12whx.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12whv.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12wht.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12whu.jpg"
-      ],
-      "hypes": 2,
-      "isMajor": false
-    },
-    {
-      "id": 170662,
-      "title": "Sondro Gomez: A Sunova Story",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5m3d.jpg",
-      "summary": "\"Sondro Gomez: A Sunova Story\" is an action-adventure platformer following the story of a failing musician named Sondro, who must seek and recover the wish-granting Mystic Orbs to repay his debt to the mysterious Masked Man. Can he find them before the many rogues of Sunova beat him to the punch?",
-      "genres": [
-        "Platform",
-        "Adventure"
-      ],
-      "developers": [
-        "Cellar Chateaux",
-        "Headcannon"
-      ],
-      "publishers": [
-        "Headcannon"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scdi66.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scdi6b.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scdi67.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scdi6c.jpg"
-      ],
-      "hypes": 2,
-      "isMajor": false
-    },
-    {
-      "id": 217815,
-      "title": "Call of Duty: Warzone",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS4"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa8id.jpg",
-      "summary": "Call of Duty: Warzone is a free-to-play combat game with multiple modes and new gameplay updates. It includes Fortune’s Keep, Endgame (limited time), Battle Royale, Black Ops Royale, and Resurgence, each offering different match types and objectives.",
-      "genres": [
-        "Shooter",
-        "Tactical"
-      ],
-      "developers": [
-        "Infinity Ward",
-        "Raven Software"
-      ],
-      "publishers": [
-        "Activision"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scjt9r.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scjt9t.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scixkr.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scixkh.jpg"
-      ],
-      "hypes": 2,
-      "isMajor": false
-    },
-    {
-      "id": 375516,
-      "title": "Ungodly",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coasjj.jpg",
-      "summary": "UnGodly is a dark fantasy RPG where visceral real-time combat meets collectible hero strategy. Build your roster, chain elemental powers through seamless team swapping, and forge bonds that unlock devastating synergies in a world on the edge of ruin.",
-      "genres": [
-        "Role-playing (RPG)",
-        "Adventure"
-      ],
-      "developers": [
-        "Azra Games"
-      ],
-      "publishers": [
-        "Azra Games"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1069i.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1069j.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1069k.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1069l.jpg"
-      ],
-      "hypes": 2,
-      "isMajor": false
-    },
-    {
-      "id": 362087,
-      "title": "Couch Planes",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cock4b.jpg",
-      "summary": "Couch Planes is a fast-paced airborne party game where the craftiest pilot wins. Dodge missiles, grab power-ups, and race through hazard-filled maps in various game modes in chaotic local or online matches. Easy to learn, wild to master, always a blast.",
-      "genres": [
-        "Racing"
-      ],
-      "developers": [],
-      "publishers": [],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scyn4e.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scyn4f.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scyn4g.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scyn4l.jpg"
-      ],
-      "hypes": 1,
-      "isMajor": false
-    },
-    {
-      "id": 370700,
-      "title": "House Flipper 2: Pets",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaky1.jpg",
-      "summary": "House Flipper 2 is getting rowdy! With dozens of pets to choose from, you can now adopt your new best friend. Let them accompany you during the pet-centered jobs or relax by petting them with your friends in the Co-op!",
-      "genres": [
-        "Simulator",
-        "Indie"
-      ],
-      "developers": [
-        "Frozen District"
-      ],
-      "publishers": [
-        "Frozen District"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sczfhg.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sczfhh.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sczfhi.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sczfhj.jpg"
-      ],
-      "hypes": 1,
-      "isMajor": false
-    },
-    {
-      "id": 309667,
-      "title": "NBA the Run",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc9am.jpg",
-      "summary": "Take your favorite NBA stars to iconic streetball courts around the world, in this fast-paced, online 3v3 basketball game. Stack wins, earn cred and become the GOAT of THE RUN. Who's Got Next?",
-      "genres": [
-        "Sport"
-      ],
-      "developers": [
-        "Play by Play Studios"
-      ],
-      "publishers": [
-        "Play by Play Studios"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sct5lj.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sct8sb.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sct8sc.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sct8se.jpg"
-      ],
-      "hypes": 1,
-      "isMajor": false
-    },
-    {
-      "id": 294025,
-      "title": "The Tale of Mara & Moa",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS5",
-        "PS4"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coartq.jpg",
-      "summary": "Mara and Moa have made a terrible mistake and now they need to find the Spirits of the Forest to save their village. Explore a world full of secrets with dynamic and fast-paced combat, alternating between the two characters and channeling the powers of the Sun and the Moon.",
-      "genres": [
-        "Adventure"
-      ],
-      "developers": [
-        "Cabana Game Studio"
-      ],
-      "publishers": [
-        "QUByte Interactive"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scril4.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scril5.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scril6.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scril7.jpg"
-      ],
-      "hypes": 1,
-      "isMajor": false
-    },
-    {
-      "id": 276768,
-      "title": "R-Type Tactics I & II Cosmos: Limited Edition",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS4",
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7dfu.jpg",
-      "summary": "Includes R-Type Tactics I・II Cosmos: Deluxe Edition, 2-Disc Soundtrack, Conceptual Art Card Set (Set of 6), R-9A Arrowhead Acrylic Stand, B-1D Bydo System Alpha Acrylic Stand, Collector's Box",
-      "genres": [
-        "Turn-based strategy (TBS)",
-        "Tactical"
-      ],
-      "developers": [
-        "Granzella"
-      ],
-      "publishers": [
-        "NIS America"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scux0o.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scux0p.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scux0q.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scux0r.jpg"
-      ],
-      "hypes": 1,
-      "isMajor": false
-    },
-    {
-      "id": 286671,
-      "title": "Mannequin Mayhem: Physics Ragdoll Shooter",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob1ch.jpg",
-      "summary": "Get ready for a wild ride in \"Mannequin Mayhem,\" the craziest shooter this year! Say goodbye to zombies and aliens; it's time to blast creepy mannequins. Survive endless waves, customize your arsenal, and embrace the chaos. Let's laugh and blast our way through the weirdest enemies ever!",
-      "genres": [
-        "Simulator",
-        "Indie",
-        "Arcade"
-      ],
-      "developers": [],
-      "publishers": [],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scr6v7.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scr6v8.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scr6v9.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scr6vh.jpg"
-      ],
-      "hypes": 1,
-      "isMajor": false
-    },
-    {
-      "id": 307089,
-      "title": "Relic Abyss",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS4",
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coal79.jpg",
-      "summary": "Experience a unique hand-crafted Bullet Heaven Roguelite RPG set in a Fantasy x Sci-fi world filled with might, magic, and lost technology! A mysterious tale centered around a world-devouring Abyss awaits...",
-      "genres": [
-        "Role-playing (RPG)",
-        "Indie"
-      ],
-      "developers": [
-        "Reverse Loop"
-      ],
-      "publishers": [
-        "Mameshiba Games"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sczg7x.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sczg81.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sczg7y.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sczg80.jpg"
-      ],
-      "hypes": 1,
-      "isMajor": false
-    },
-    {
-      "id": 380792,
-      "title": "Seina: a Tale Of Spirits",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocn62.jpg",
-      "summary": "Seina: A Tale of Spirits is a cozy fantasy adventure about Mika, a young girl searching for her lost cat, Seina. Her journey leads her into a peaceful, hand-painted world filled with cute animal spirits, ancient shrines, and quiet magic.",
-      "genres": [
-        "Adventure",
-        "Indie"
-      ],
-      "developers": [],
-      "publishers": [],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10qqb.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10qqc.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10qqd.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10v60.jpg"
-      ],
-      "hypes": 1,
-      "isMajor": false
-    },
-    {
-      "id": 398995,
-      "title": "Overserved: Food Fighters!",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS5",
-        "PS4"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocr9m.jpg",
-      "summary": "Overserved: Food Fighters is a fast-paced multiplayer party brawler for 1–8 players. Pick an adorable critter, dash through chaotic arenas, and hurl food-themed projectiles at your rivals in frantic matches with full cross-play across every platform.",
-      "genres": [
-        "Puzzle",
-        "Sport",
-        "Strategy",
-        "Indie",
-        "Arcade"
-      ],
-      "developers": [
-        "FULLSET"
-      ],
-      "publishers": [
-        "FULLSET"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc130ri.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc130rk.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc130rl.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc130rj.jpg"
-      ],
-      "hypes": 1,
-      "isMajor": false
-    },
-    {
-      "id": 211497,
-      "title": "Dice Gambit",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS4",
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaaen.jpg",
-      "summary": "A turn based tactics game where you roll and allocate dice to control your characters in combat. Completely customize your characters build with a huge array of powers that allow for boundless combinations. All set in a Neo-renaissance metropolis, filled with aristocratic families vying for power.",
-      "genres": [
-        "Role-playing (RPG)",
-        "Strategy",
-        "Turn-based strategy (TBS)",
-        "Tactical",
-        "Indie"
-      ],
-      "developers": [
-        "Chromatic Ink"
-      ],
-      "publishers": [
-        "Spelkollektivet",
-        "WhisperGames"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scydoy.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scydov.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scydp1.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scydp2.jpg"
-      ],
-      "hypes": 1,
-      "isMajor": false
-    },
-    {
-      "id": 389435,
-      "title": "Stunt Paradise 2",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS5",
-        "PS4"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobkfc.jpg",
-      "summary": "Stunt Paradise 2 - more speed, more explosions, more madness! Jump over ramps, dodge lasers, buzzsaws, and rockets while performing insane stunts. With new traps, improved graphics, and pure arcade chaos - get ready for the ultimate stunt challenge!",
-      "genres": [
-        "Racing",
-        "Sport",
-        "Indie"
-      ],
-      "developers": [
-        "Brinemedia"
-      ],
-      "publishers": [
-        "Brinemedia"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc124o7.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc124o8.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc124o9.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc124oa.jpg"
-      ],
-      "hypes": 1,
-      "isMajor": false
-    },
-    {
-      "id": 391071,
-      "title": "Captain Speedfin",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS4",
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobkng.jpg",
-      "summary": "Ahoy, matey! The clock is ticking for Captain Speedfin. Trapped with an hourglass that never stops, this pirate has only one choice: run. Your mission is simple but brutal: navigate 60 intense platforming levels to reclaim your chests before the last grain of sand falls. There are no special powers here—just pure skill. Every jump, slide, and dash is a test of your reflexes. In this world, the slightest mistake is fatal.",
-      "genres": [
-        "Platform",
-        "Adventure",
-        "Indie"
-      ],
-      "developers": [
-        "Gossiam Games"
-      ],
-      "publishers": [
-        "Gossiam Games"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1252p.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1252q.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1252r.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1252s.jpg"
-      ],
-      "hypes": 1,
-      "isMajor": false
-    },
-    {
-      "id": 281275,
-      "title": "Buckshot Roulette",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS5",
-        "PS4"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co85h5.jpg",
-      "summary": "Buckshot Roulette is an indie tabletop horror game that reimagines Russian roulette using a pump-action shotgun instead of a revolver. The player faces off against a computer-controlled opponent called \"The Dealer\" across three rounds, with consumable items introduced in later rounds that add strategic depth. The game features a single-player campaign and a multiplayer mode for up to four players.",
-      "genres": [
-        "Simulator",
-        "Strategy",
-        "Indie"
-      ],
-      "developers": [
-        "Mike Klubnika"
-      ],
-      "publishers": [
-        "Critical Reflex"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scq0im.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scq0in.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scq0io.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scq0ip.jpg"
-      ],
-      "hypes": 1,
-      "isMajor": false
-    },
-    {
-      "id": 407727,
-      "title": "Frankenstein: Awakening of Horror",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocaq0.jpg",
-      "summary": "Frankenstein: Awakening of Horror is an upcoming third-person survival horror game set in a frozen gothic landscape. Players navigate cursed streets, morgues, and Dr. Frankenstein’s laboratory while surviving both brutal creatures and the horrors of his experiments.",
-      "genres": [
-        "Adventure",
-        "Indie"
-      ],
-      "developers": [
-        "Witenovastudio"
-      ],
-      "publishers": [
-        "Witenovastudio"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16cda.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16cd9.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16cd8.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16cd6.jpg"
-      ],
-      "hypes": 1,
-      "isMajor": false
-    },
-    {
-      "id": 389223,
-      "title": "Reloadian",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobhro.jpg",
-      "summary": "Reloadian is an action roguelike built around fast-paced combat. Combine legendary weapons and restore order to a chaotic universe—solo or with friends.",
-      "genres": [
-        "Platform",
-        "Hack and slash/Beat 'em up",
-        "Indie"
-      ],
-      "developers": [
-        "BucketPlay"
-      ],
-      "publishers": [
-        "BucketPlay"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11p88.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11p89.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11p8b.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11p8c.jpg"
-      ],
-      "hypes": 1,
-      "isMajor": false
-    },
-    {
-      "id": 328227,
-      "title": "Aegis Force: The Scorian War",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS4",
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9a56.jpg",
-      "summary": "Aegis Force is a single player, story-driven, strategy RPG (SRPG) that has an engaging grid-based tactical combat system. It is designed in a breathtaking 2.5d pixel art style. Players can recruit for and customize their party, using gameplay that includes full world and town exploration.",
-      "genres": [
-        "Role-playing (RPG)",
-        "Strategy",
-        "Turn-based strategy (TBS)",
-        "Tactical",
-        "Adventure",
-        "Indie"
-      ],
-      "developers": [
-        "Deseret Games Studio"
-      ],
-      "publishers": [
-        "Deseret Games Studio"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scv2oh.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scv2oi.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scv2oj.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scv2ok.jpg"
-      ],
-      "hypes": 0,
-      "isMajor": false
-    },
-    {
-      "id": 361286,
-      "title": "Bloodseed: The Last Helsing",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coafu2.jpg",
-      "summary": "Bloodseed is a game that combines two very distinct but terribly addictive genres; card combat and survival.",
-      "genres": [
-        "Adventure"
-      ],
-      "developers": [],
-      "publishers": [],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scykjp.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scykjq.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scykjr.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scykjs.jpg"
-      ],
-      "hypes": 0,
-      "isMajor": false
-    },
-    {
-      "id": 366712,
-      "title": "Project DeepWeb: Eternal Nightmare",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocq1r.jpg",
-      "summary": "Project DeepWeb: Eternal Nightmare is a desktop-like adventure game about exploration of the Deep Internet, a sequel to Project DeepWeb. Inspired by Internet lore and real netstalking experience, it tells a story of a person who got stuck in the wrong place at the wrong time.\n\nThe Show’s over. Time to wake up.",
-      "genres": [
-        "Point-and-click",
-        "Puzzle",
-        "Simulator",
-        "Adventure",
-        "Indie"
-      ],
-      "developers": [
-        "NightCat Studios"
-      ],
-      "publishers": [
-        "NightCat Studios"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13mwm.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13mwn.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13mwo.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13mwp.jpg"
-      ],
-      "hypes": 0,
-      "isMajor": false
-    },
-    {
-      "id": 369017,
-      "title": "Delivery Issues",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS5",
-        "PS4"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaion.jpg",
-      "summary": "Delivery Issues is a side-scrolling package-throwing time-attack action-platformer that tests your package delivery skills against a zany world of characters and events that just happen to make an easy job... difficult.",
-      "genres": [
-        "Platform",
-        "Indie"
-      ],
-      "developers": [
-        "Whim Independent Studios"
-      ],
-      "publishers": [
-        "Whim Independent Studios"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scz9di.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scz9dg.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scz9dh.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scz9dm.jpg"
-      ],
-      "hypes": 0,
-      "isMajor": false
-    },
-    {
-      "id": 157905,
-      "title": "Endlight",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS4",
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3p69.jpg",
-      "summary": "Break through and outlast shifting, twisting, chaos. Fly through surreal landscapes desperately trying to get hoops. Dodging is impossible, so start smashing.",
-      "genres": [
-        "Shooter",
-        "Indie",
-        "Arcade"
-      ],
-      "developers": [
-        "Bigpants"
-      ],
-      "publishers": [
-        "Bigpants",
-        "Eastasiasoft"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scblr9.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scblre.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scblrj.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scblrl.jpg"
-      ],
-      "hypes": 0,
-      "isMajor": false
-    },
-    {
-      "id": 211088,
-      "title": "Baradroid: A Gay Visual Novel",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS4",
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co59jo.jpg",
-      "summary": "A choice-driven, high-tech, gay visual novel with elements of dating-sim! Choose your baradroid, Live with him, and... Can you teach a robot the meaning of human love?",
-      "genres": [
-        "Adventure",
-        "Visual Novel"
-      ],
-      "developers": [
-        "Male Doll"
-      ],
-      "publishers": [
-        "Eastasiasoft",
-        "Male Doll"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sci150.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sci152.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sci154.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sci153.jpg"
-      ],
-      "hypes": 0,
-      "isMajor": false
-    },
-    {
-      "id": 317158,
-      "title": "The Tag-along Obsession",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS4",
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8u2i.jpg",
-      "summary": "The Tag-along Obsession is adapted from the movie \"The Tag-along\", based on the Urban Legend. It is a first-person horror puzzle adventure game, Players will play Hui-Ting and go into the situation to understand a series of supernatural phenomenon, and immerse themselves in the story, looking for the answers to everything.",
-      "genres": [
-        "Puzzle",
-        "Role-playing (RPG)",
-        "Adventure"
-      ],
-      "developers": [
-        "LuLuDu Tech"
-      ],
-      "publishers": [
-        "Eastasiasoft",
-        "LuLuDu Tech"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sctyec.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sctyed.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sctyee.jpg"
-      ],
-      "hypes": 0,
-      "isMajor": false
-    },
-    {
-      "id": 293622,
-      "title": "Doll Defenders",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS5",
-        "PS4"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coajat.jpg",
-      "summary": "You were teleported to Male Doll's multiverse with one goal: to save the heroes of our games. However, you may fall in love with them along the way and get the happy final ending you deserve. Are you looking to save the world, or the love of one hot man that’s everything you ever wanted? Don't lie!",
-      "genres": [
-        "Shooter",
-        "Role-playing (RPG)",
-        "Strategy",
-        "Adventure"
-      ],
-      "developers": [
-        "Male Doll"
-      ],
-      "publishers": [
-        "Male Doll"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scrgw4.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scrgw8.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scrgwb.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scrgwe.jpg"
-      ],
-      "hypes": 0,
-      "isMajor": false
-    },
-    {
-      "id": 208563,
-      "title": "Magnetic Bonds",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS4",
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5j2q.jpg",
-      "summary": "Magnetic Bonds is a fusion of the visual novel and turn-based RPG genres inspired by shonen manga where players explore a vast galaxy, befriending characters and building relationships as they progress through the story and take down enemies and bosses.",
-      "genres": [
-        "Adventure",
-        "Indie"
-      ],
-      "developers": [
-        "magbo games"
-      ],
-      "publishers": [
-        "magbo games",
-        "Eastasiasoft"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/schudr.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/schudt.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/schudu.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/schudw.jpg"
-      ],
-      "hypes": 0,
-      "isMajor": false
-    },
-    {
-      "id": 373617,
-      "title": "Metro Rivals: New York",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaos8.jpg",
-      "summary": "Reputation is paramount; strategy is key, and all-out speed can make or break everything. Welcome to Metro Rivals—a genre-defying subway simcade game where you battle Track Titans in solo play or clash with friends in fierce PvP.",
-      "genres": [
-        "Simulator"
-      ],
-      "developers": [
-        "Dovetail Games"
-      ],
-      "publishers": [
-        "Dovetail Games"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sczthm.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sczthn.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scztho.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sczthp.jpg"
-      ],
-      "hypes": 0,
-      "isMajor": false
-    },
-    {
-      "id": 128474,
-      "title": "Folklore Hunter",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobfaq.jpg",
-      "summary": "You are a hunter world reknowned for slaying supernatural beasts. Your next contract is to hunt down a wendigo plaguing a section of woods in north america. Gather resources, set traps, prepare your equipment, use your hunters instincts and take down the beast, before it hunts you.",
-      "genres": [
-        "Shooter",
-        "Indie"
-      ],
-      "developers": [
-        "Liquid Donkey Games"
-      ],
-      "publishers": [
-        "Liquid Donkey Games"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc7wf3.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc7wf2.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc7wf0.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc7wf1.jpg"
-      ],
-      "hypes": 0,
-      "isMajor": false
-    },
-    {
-      "id": 375597,
-      "title": "Slam City with Scottie Pippen: Respect Edition",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS4",
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coarny.jpg",
-      "summary": "",
-      "genres": [],
-      "developers": [
-        "Screaming Villains"
-      ],
-      "publishers": [
-        "Limited Run Games"
-      ],
-      "screenshots": [],
-      "hypes": 0,
-      "isMajor": false
-    },
-    {
-      "id": 307430,
-      "title": "Residiuum: Tales of Coral",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS4",
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8gb1.jpg",
-      "summary": "Explore a universe rich in personality and full of mysteries.\n\nAfter the sun went mad and exploded, all that was left of the world was the Auric Earth. A region divided between the Elite with their suited men and their experiments and technologies with the multi-purpose gas Sig, and the less fortunate who must deal with gangs of criminals of various kinds and a hostile environment full of toxic and poisonous substances.",
-      "genres": [
-        "Platform",
-        "Hack and slash/Beat 'em up",
-        "Indie"
-      ],
-      "developers": [
-        "Iron Studios"
-      ],
-      "publishers": [
-        "Iron Studios",
-        "QUByte Interactive"
-      ],
-      "screenshots": [],
-      "hypes": 0,
-      "isMajor": false
-    },
-    {
-      "id": 337730,
-      "title": "Frog Legs",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS4",
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9u07.jpg",
-      "summary": "A short, single-player horror action game starring Carl, the suburban house frog. Will you be able to conquer arcade challenges, solve puzzles, and Ribbit and Tear your way back to the life you once knew?",
-      "genres": [
-        "Shooter",
-        "Indie",
-        "Arcade"
-      ],
-      "developers": [
-        "Elliott Dahle"
-      ],
-      "publishers": [
-        "Elliott Dahle",
-        "QUByte Interactive"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scw1ka.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scw1kc.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scw1jj.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scw1jo.jpg"
-      ],
-      "hypes": 0,
-      "isMajor": false
-    },
-    {
-      "id": 249962,
-      "title": "R-Type Tactics I & II Cosmos: Deluxe Edition",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS4",
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7dfs.jpg",
-      "summary": "Includes R-Type Tactics I・II Cosmos: Standard Edition, Digital Soundtrack and a Poster",
-      "genres": [
-        "Turn-based strategy (TBS)",
-        "Tactical"
-      ],
-      "developers": [
-        "Granzella"
-      ],
-      "publishers": [
-        "NIS America"
-      ],
-      "screenshots": [],
-      "hypes": 0,
-      "isMajor": false
-    },
-    {
-      "id": 346587,
-      "title": "Ultima Chess VR",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9w89.jpg",
-      "summary": "Ultima Chess VR – chess as you've never seen before! Battle on the chessboard in virtual reality, where every piece comes to life and engages in a fantasy duel!",
-      "genres": [
-        "Simulator",
-        "Sport",
-        "Strategy",
-        "Indie"
-      ],
-      "developers": [],
-      "publishers": [],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scx4a0.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scx4a2.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scx4a6.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scx4a9.jpg"
-      ],
-      "hypes": 0,
-      "isMajor": false
-    },
-    {
-      "id": 380130,
-      "title": "Cheerleader vs Zombies",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS4"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaxob.jpg",
-      "summary": "",
-      "genres": [
-        "Adventure"
-      ],
-      "developers": [],
-      "publishers": [],
-      "screenshots": [],
-      "hypes": 0,
-      "isMajor": false
-    },
-    {
-      "id": 329884,
-      "title": "Dragon Realms",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9ca0.jpg",
-      "summary": "Be the dragon! Customise, upgrade, and dominate a vast fantasy world. Destroy castles, battle foes, gather treasure, and rule Dragon Realms!",
-      "genres": [
-        "Role-playing (RPG)",
-        "Simulator",
-        "Adventure"
-      ],
-      "developers": [
-        "Revolt Games"
-      ],
-      "publishers": [
-        "Revolt Games"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scv7l7.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scv7l8.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scv7la.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scv7lb.jpg"
-      ],
-      "hypes": 0,
-      "isMajor": false
-    },
-    {
-      "id": 123890,
-      "title": "Lost Viking: Kingdom of Women",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS4"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7kvc.jpg",
-      "summary": "While traveling to the East the Vikings fall into a trap. Ragnald is saved by the accompanying wolf and must find his loved ones. The Viking and his companion are forced not only to survive, but properly manage time, space and energy to achieve the goal.",
-      "genres": [
-        "Role-playing (RPG)",
-        "Strategy",
-        "Adventure",
-        "Indie"
-      ],
-      "developers": [
-        "Forestlight Games"
-      ],
-      "publishers": [
-        "Gaming Factory"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc7byv.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc7byx.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc7byz.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc7bz0.jpg"
-      ],
-      "hypes": 0,
-      "isMajor": false
-    },
-    {
-      "id": 384809,
-      "title": "Mechborn",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob921.jpg",
-      "summary": "Protect Earth and her colonies in a roguelike deckbuilder inspired by ’90s mech anime and Greek mythology. In MECHBORN - YOUR MECH IS YOUR DECK - Unlock mech parts and pilots, craft custom decks and unleash devastating combos as you fight to repel the Kaiju incursions!",
-      "genres": [
-        "Role-playing (RPG)",
-        "Strategy",
-        "Turn-based strategy (TBS)",
-        "Indie",
-        "Card & Board Game"
-      ],
-      "developers": [
-        "Turtle Juice"
-      ],
-      "publishers": [
-        "Curve Games"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc117rt.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc117ru.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc117rv.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc117rw.jpg"
-      ],
-      "hypes": 0,
-      "isMajor": false
-    },
-    {
-      "id": 387593,
-      "title": "Out of Sight: Stage Fright",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobdqw.jpg",
-      "summary": "Uncover the story of a tormented Unseen, a spirit child who reaches out to Sophie for help with their final performance. Together with Teddy, they reveal new perspectives, a chilling history, and a need to overcome their greatest fears.",
-      "genres": [
-        "Puzzle",
-        "Adventure",
-        "Indie"
-      ],
-      "developers": [
-        "The Gang"
-      ],
-      "publishers": [
-        "The Gang"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11j10.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11j11.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11j12.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11j13.jpg"
-      ],
-      "hypes": 0,
-      "isMajor": false
-    },
-    {
-      "id": 388523,
-      "title": "Escape Tsunami: Take Brainrots!",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobfyx.jpg",
-      "summary": "Dive into a chaotic arena where brainrots are scattered everywhere, just waiting to be taken and brought back to safety.",
-      "genres": [
-        "Arcade"
-      ],
-      "developers": [
-        "Oriplay"
-      ],
-      "publishers": [
-        "Oriplay"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11mav.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11mau.jpg"
-      ],
-      "hypes": 0,
-      "isMajor": false
-    },
-    {
-      "id": 191808,
-      "title": "Castle of Alchemists",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9nij.jpg",
-      "summary": "In Castle of Alchemists, a tower defense/top-down action hybrid game with amazing pixel art graphics, play as the Bellator, alchemically enhanced defender, to fight against invaders from other worlds. Delve into the castle, set your traps, equip powerful weapons and gears, and reclaim the castle piece by piece.",
-      "genres": [
-        "Real Time Strategy (RTS)",
-        "Role-playing (RPG)",
-        "Strategy",
-        "Turn-based strategy (TBS)",
-        "Hack and slash/Beat 'em up",
-        "Indie",
-        "Arcade"
-      ],
-      "developers": [
-        "Team Machiavelli"
-      ],
-      "publishers": [
-        "Team Machiavelli"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scw8cm.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scw8cn.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scw8cc.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scw8cd.jpg"
-      ],
-      "hypes": 0,
-      "isMajor": false
-    },
-    {
-      "id": 371210,
-      "title": "FIFA Heroes",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/codiv9.jpg",
-      "summary": "FIFA Heroes game will bring together FIFA's official mascots and recognizable fictional characters alongside football's biggest icons. This is arcade football reimagined with matches that are quick, explosive and full of surprises. Players will be able to master superpowers such as teleport dribble, flaming power shot, or magnetic tackle to turn matches upside down. Build your squad, master their skills, and dominate the competition in a brand-new way to play the world's favourite sport. Solace partnered with leading NYC game studio Enver to publish and develop FIFA Heroes. Founded in 2021 and based in New York City, Enver is a media-first gaming company creating culture-shaping worlds.",
-      "genres": [
-        "Sport",
-        "Arcade"
-      ],
-      "developers": [
-        "Enver Studio"
-      ],
-      "publishers": [
-        "Enver Studio"
-      ],
-      "screenshots": [],
-      "hypes": 0,
-      "isMajor": false
-    },
-    {
-      "id": 259021,
-      "title": "LightSup!",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8b7c.jpg",
-      "summary": "LightSup! is a couch-action co-op game for 1-4 players with rogue-lite elements where you play as adventurers encounter ferocious monsters crawling from the Eclipse Dungeons. Prepare your weapons and protect the Altar of Light at any cost, or the world will be doomed into darkness forever.",
-      "genres": [
-        "Role-playing (RPG)",
-        "Adventure",
-        "Indie"
-      ],
-      "developers": [],
-      "publishers": [
-        "Red Dunes Games"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scnmwd.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scnmwe.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scnmwf.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scnmwg.jpg"
-      ],
-      "hypes": 0,
-      "isMajor": false
-    },
-    {
-      "id": 399910,
-      "title": "Treasures of the Goblin King",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS4",
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobzuh.jpg",
-      "summary": "",
-      "genres": [
-        "Adventure"
-      ],
-      "developers": [
-        "JohnPeppermint"
-      ],
-      "publishers": [
-        "y-zo studio",
-        "Brainium Games",
-        "JohnPeppermint"
-      ],
-      "screenshots": [],
-      "hypes": 0,
-      "isMajor": false
-    },
-    {
-      "id": 404343,
-      "title": "Dominus Gladiatus",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc666.jpg",
-      "summary": "Dominus Gladiatus is a brutal gladiator management simulator where you recruit, train and equip gladiators and make life or death decisions throughout a deadly tournament against rival Domini.",
-      "genres": [
-        "Simulator",
-        "Strategy"
-      ],
-      "developers": [
-        "Brain Seal"
-      ],
-      "publishers": [
-        "PlayWay S.A.",
-        "Brain Seal"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16572.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16573.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16574.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16575.jpg"
-      ],
-      "hypes": 0,
-      "isMajor": false
-    },
-    {
-      "id": 362279,
-      "title": "Farmageddon",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coabgf.jpg",
-      "summary": "In this Action Roguelike, defend your farm from waves of enemies attacking with live vegetables. Dodge, catch, and use their own projectiles against them to survive. Uncover the conspiracy driving their revenge—a secret they don't even know themselves.",
-      "genres": [
-        "Strategy",
-        "Indie"
-      ],
-      "developers": [
-        "Indie Level Studio"
-      ],
-      "publishers": [
-        "Indie Level Studio"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scynrx.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scynsh.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scynsi.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scynry.jpg"
-      ],
-      "hypes": 0,
-      "isMajor": false
-    },
-    {
-      "id": 404729,
-      "title": "Garage Mechanic Simulator 2026",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS4"
-      ],
-      "coverUrl": null,
-      "summary": "Build your own car empire in Garage Mechanics 2026",
-      "genres": [
-        "Simulator"
-      ],
-      "developers": [],
-      "publishers": [],
-      "screenshots": [],
-      "hypes": 0,
-      "isMajor": false
-    },
-    {
-      "id": 406179,
-      "title": "The Obsessive Shadow: Chapter 2",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc8gc.jpg",
-      "summary": "Something sinister stirs on Old Diamond Drive. 16 year old Justin, armed only with a flashlight and camcorder, takes a dare to spend the night. As shadows close in, he realizes escape isn't possible, and he's not alone. Witness the horrors of the past as you explore the ruins of what once thrived...",
-      "genres": [
-        "Strategy",
-        "Indie"
-      ],
-      "developers": [],
-      "publishers": [],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13t9o.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13t9p.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13t9q.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13t9r.jpg"
-      ],
-      "hypes": 0,
-      "isMajor": false
-    },
-    {
-      "id": 333838,
-      "title": "Cookie Cutter: Overkill Edition",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc985.jpg",
-      "summary": "Cookie Cutter is a gorgeous hand-drawn techno-pop-punk post-kawaii Metroidvania. Play as the heroine Cherry on a quest for revenge as you run, jump, explore, and fight your way through a beautifully blood-soaked world.\n\nOverkill Edition features All new voice work! Brand new attacks and cut scenes, updated map features and tons of gameplay tweaks!",
-      "genres": [
-        "Fighting",
-        "Platform",
-        "Role-playing (RPG)",
-        "Adventure",
-        "Indie"
-      ],
-      "developers": [
-        "Subcult Joint"
-      ],
-      "publishers": [
-        "Subcult Joint"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scvtgh.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scvtgi.jpg"
-      ],
-      "hypes": 0,
-      "isMajor": false
-    },
-    {
-      "id": 356995,
-      "title": "Road Truckers: New Beginning",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa65z.jpg",
-      "summary": "Live a trucker’s life in the first trucking sim RPG. Explore villages, cities and wilderness in a fully customizable truck. Get on-foot to eat, sleep, and help people along the way. Your goal: to bring back prosperity in your region. Drive, grow, and inspire!\n\nExperience trucking on a new level: by driving and interacting with the world around you. Make your truck unique by customizing it mechanically and visually, inside and outside. Meet people and decide how to approach them. Enjoy the beautiful scenery in different weather conditions. But most of all, see the change you’re making by supporting the economy.",
-      "genres": [
-        "Role-playing (RPG)",
-        "Simulator",
-        "Indie"
-      ],
-      "developers": [
-        "Road Studio S.A."
-      ],
-      "publishers": [
-        "Movie Games"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scy4ph.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scy4pi.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scy4pj.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scy4pk.jpg"
-      ],
-      "hypes": 0,
-      "isMajor": false
-    },
-    {
-      "id": 401830,
-      "title": "Forza Horizon 6: Treasure Map",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc2lm.jpg",
-      "summary": "Need some help finding all of the Bonus Boards, Barn Finds, Regional Mascots, Treasure Chests and Treasure Cars hidden around Japan?\n\nGet the Forza Horizon 6 Treasure Map today to reveal the exact location of these collectables in the main game and Expansions, once they become available.",
-      "genres": [
-        "Racing",
-        "Simulator",
-        "Sport"
-      ],
-      "developers": [
-        "Playground Games"
-      ],
-      "publishers": [
-        "Xbox Game Studios"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13d9n.jpg"
-      ],
-      "hypes": 0,
-      "isMajor": false
-    },
-    {
-      "id": 384989,
-      "title": "Oh Demon! Fix my TV",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob9wq.jpg",
-      "summary": "In this horror, comedy, and puzzle game, you will play as a demon summoned by an old woman to fix her television, sending you on an adventure beyond all reason.",
-      "genres": [
-        "Puzzle",
-        "Adventure",
-        "Indie"
-      ],
-      "developers": [],
-      "publishers": [],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc118ht.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc118hu.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc118hv.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc118hw.jpg"
-      ],
-      "hypes": 0,
-      "isMajor": false
-    },
-    {
-      "id": 203925,
-      "title": "Unpetrified: Echoes of Nature",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9puh.jpg",
-      "summary": "Be a stone Golem and try to save Nature with the help of an adorable Fox! Reconnect ancient sources of energy in environmental puzzles. Discover secrets from a lost civilization and save animals on an emotional quest in a cozy, colorful world.",
-      "genres": [
-        "Puzzle",
-        "Adventure",
-        "Indie"
-      ],
-      "developers": [
-        "Dreamhunt Studio"
-      ],
-      "publishers": [
-        "Mindscape"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc108fg.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc108fi.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc108fj.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc108fl.jpg"
-      ],
-      "hypes": 0,
-      "isMajor": false
-    },
-    {
-      "id": 411170,
-      "title": "Star Trek: Voyager - Across the Unknown: DLC 4",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": null,
-      "summary": "",
-      "genres": [],
-      "developers": [],
-      "publishers": [],
-      "screenshots": [],
-      "hypes": 0,
-      "isMajor": false
-    },
-    {
-      "id": 266293,
-      "title": "Egypt Frontiers",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co72ji.jpg",
-      "summary": "In the game Egypt Frontiers, players explore ancient Egypt, constructing authentic pyramid and making strategic decisions. The game offers the opportunity to learn about real history or create their own vision of civilization in both strategy and first-person modes.",
-      "genres": [
-        "Simulator",
-        "Strategy",
-        "Adventure",
-        "Indie"
-      ],
-      "developers": [
-        "FreeMind"
-      ],
-      "publishers": [
-        "PlayWay"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scohvi.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scohv2.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scohv4.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scohv6.jpg"
-      ],
-      "hypes": 0,
-      "isMajor": false
-    },
-    {
-      "id": 276631,
-      "title": "Monowave",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocz2l.jpg",
-      "summary": "MONOWAVE is a puzzle-adventure platformer built around four emotions: happiness, sorrow, anger, and anxiety. Players use each emotion's abilities and pass emotions to other spirits through song to solve puzzles and explore the world. The game supports solo play and two-player local co-op, with one player controlling Mono and the other controlling Prism.",
-      "genres": [
-        "Platform",
-        "Puzzle",
-        "Adventure",
-        "Indie"
-      ],
-      "developers": [
-        "Studio BBB Inc."
-      ],
-      "publishers": [
-        "Phoenixx Inc.",
-        "Studio BBB Inc."
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scpie0.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scpie6.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scpieb.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scpieh.jpg"
-      ],
-      "hypes": 0,
-      "isMajor": false
-    },
-    {
-      "id": 415305,
-      "title": "What Goes Up",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocryr.jpg",
-      "summary": "A chaotic co-op physics-building game where you stack, balance and jury rig gigantic junk towers to ridiculous heights for collection using the power of grav guns and friendship before the clock runs out",
-      "genres": [
-        "Puzzle"
-      ],
-      "developers": [],
-      "publishers": [
-        "Team17"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14z9z.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14z9n.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14z9o.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14z9p.jpg"
-      ],
-      "hypes": 0,
-      "isMajor": false
-    },
-    {
-      "id": 417307,
-      "title": "Blue Bite",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocvoc.jpg",
-      "summary": "Your \"fingertips\" will save the world! \"BLUE BITE\" is a fully voiced 3D romance action adventure set in a world inhabited only by women. Six heroines are threatened by the mysterious disease \"bluebite\", and the only cure is... your \"massage\"! Explore the 3D world and save the girls!",
-      "genres": [
-        "Adventure"
-      ],
-      "developers": [
-        "ULTRANOVA Entertainment"
-      ],
-      "publishers": [
-        "ULTRANOVA Entertainment"
-      ],
-      "screenshots": [],
-      "hypes": 0,
-      "isMajor": false
-    },
-    {
-      "id": 418054,
-      "title": "Hozy Hideaways",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS5"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocwo0.jpg",
-      "summary": "A free DLC for all Hozy players, invites you to explore three new levels - each with its own unique atmosphere and personality. Meet the characters who call these spaces home, discover the little details that make each place unique, and take your time turning them into something special.",
-      "genres": [
-        "Simulator",
-        "Indie"
-      ],
-      "developers": [
-        "Come On Studio"
-      ],
-      "publishers": [
-        "tinyBuild"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc157nb.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc157nc.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc157nd.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc157ne.jpg"
-      ],
-      "hypes": 0,
-      "isMajor": false
-    },
-    {
-      "id": 419355,
-      "title": "80's Disco Brawl",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS4"
-      ],
-      "coverUrl": null,
-      "summary": "80's Disco Brawl is a rhythm-based beat ’em up that throws you into the spotlight of the wildest dance floor in history, where every fight is a rhythm, every hit a beat, and every move a performance. Step into a world where combat and music collide, and your timing becomes your greatest weapon.",
-      "genres": [
-        "Music",
-        "Hack and slash/Beat 'em up",
-        "Arcade"
-      ],
-      "developers": [
-        "Witenovastudio"
-      ],
-      "publishers": [
-        "Witenovastudio"
-      ],
-      "screenshots": [],
-      "hypes": 0,
-      "isMajor": false
-    },
-    {
-      "id": 422257,
-      "title": "Kingdom Two Crowns: Pharaoh Lands",
-      "releaseDate": "2026-12-31",
-      "releaseTimestamp": 1798675200,
-      "platforms": [
-        "PS4"
-      ],
-      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod325.jpg",
-      "summary": "Pharaoh Lands is a DLC for the side-scrolling micro strategy game, Kingdom Two Crowns. Adventure within the Valley of Kings and discover the domain of powerful gods in an ancient Egypt-inspired setting as you uncover the source of the chaos throughout the land.",
-      "genres": [
-        "Simulator",
-        "Strategy",
-        "Adventure",
-        "Indie"
-      ],
-      "developers": [
-        "Coatsink Software",
-        "Noio"
-      ],
-      "publishers": [
-        "Raw Fury"
-      ],
-      "screenshots": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15mjd.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15mja.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15mjb.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15mj9.jpg"
-      ],
-      "hypes": 0,
-      "isMajor": false
-    },
     {
       "id": 347825,
       "title": "Heidi's Legacy: Mountains Calling",
@@ -2455,6 +55,37 @@
         "RS34"
       ],
       "screenshots": [],
+      "hypes": 0,
+      "isMajor": false
+    },
+    {
+      "id": 329586,
+      "title": "Gravity Storm: First Mission",
+      "releaseDate": "2027-01-06",
+      "releaseTimestamp": 1799193600,
+      "platforms": [
+        "PS5",
+        "PS4"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocr4o.jpg",
+      "summary": "Break the laws of physics, dash and shoot your way through levels full of hazards and machines gone rogue. In this retro game, you control Project Gravity Storm an advance machine able to control gravity itself; however, the mother computer will not make things easy for you.",
+      "genres": [
+        "Platform"
+      ],
+      "developers": [
+        "Jampley Games",
+        "Jampley Games"
+      ],
+      "publishers": [
+        "Jampley Games",
+        "Eastasiasoft"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1701r.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1701t.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1701q.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1701s.jpg"
+      ],
       "hypes": 0,
       "isMajor": false
     },
@@ -2564,6 +195,36 @@
         "Gryphline"
       ],
       "screenshots": [],
+      "hypes": 0,
+      "isMajor": false
+    },
+    {
+      "id": 199405,
+      "title": "Is Simon There?",
+      "releaseDate": "2027-01-07",
+      "releaseTimestamp": 1799280000,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5hff.jpg",
+      "summary": "Is Simon There? is a short horror experience with an approximate completion time of 40min. Is Simon There? also includes a single checkpoint at the mid-point of the game for those of you who want to explore alternate ending options.",
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "developers": [
+        "Stanislaw Truchowski"
+      ],
+      "publishers": [
+        "TurnVex",
+        "Ultimate Games S.A."
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scgt2z.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scgt30.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scgt2y.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scgt31.jpg"
+      ],
       "hypes": 0,
       "isMajor": false
     },
@@ -2733,6 +394,38 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16n0c.jpg"
       ],
       "hypes": 1,
+      "isMajor": false
+    },
+    {
+      "id": 439810,
+      "title": "Zenless Zone Zero: Update 3.5 - In Our Times",
+      "releaseDate": "2027-01-13",
+      "releaseTimestamp": 1799798400,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe3mj.jpg",
+      "summary": "With Roscaelifer’s anniversary arriving alongside Gilded Carrot Day, the Celestial Nexus will open its arms to New Eridu even more now that the crisis has passed, and the long-retired diva Cersea—Cecilia—will join the roster as an S-Rank Agent. The new version also brings Ridu Times reporter Hugie Hermond on board, a series of Gilded Carrot Day events, and a brand-new free outfit voting event. The prize pool for the Polychromes splitting event will grow to 6.6 billion Polychromes for Proxies to compete for and share in.",
+      "genres": [
+        "Role-playing (RPG)",
+        "Hack and slash/Beat 'em up",
+        "Adventure"
+      ],
+      "developers": [
+        "miHoYo"
+      ],
+      "publishers": [
+        "miHoYo",
+        "HoYoverse",
+        "Cognosphere"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc17ung.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc17und.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc17unf.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc17une.jpg"
+      ],
+      "hypes": 0,
       "isMajor": false
     },
     {
@@ -2913,7 +606,7 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13ujp.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13uju.jpg"
       ],
-      "hypes": 140,
+      "hypes": 139,
       "isMajor": true
     },
     {
@@ -4020,7 +1713,7 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc154uv.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc154uw.jpg"
       ],
-      "hypes": 80,
+      "hypes": 79,
       "isMajor": true
     },
     {
@@ -4910,7 +2603,7 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10tdi.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10tde.jpg"
       ],
-      "hypes": 183,
+      "hypes": 184,
       "isMajor": true
     },
     {
@@ -5385,6 +3078,38 @@
       "isMajor": false
     },
     {
+      "id": 344655,
+      "title": "Warhammer 40,000: Dark Heresy",
+      "releaseDate": "2027-02-25",
+      "releaseTimestamp": 1803513600,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa03o.jpg",
+      "summary": "Become an acolyte of the Inquisition in this grim dark, party-based, story-driven cRPG. Lead investigations, uncover grand conspiracies, master tactical combat, and wage a secret war against heresy. Make tough choices as a conduit of the God-Emperor’s will.",
+      "genres": [
+        "Role-playing (RPG)",
+        "Strategy",
+        "Turn-based strategy (TBS)",
+        "Tactical",
+        "Adventure"
+      ],
+      "developers": [
+        "Owlcat Games"
+      ],
+      "publishers": [
+        "Owlcat Games"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13cm8.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13cm9.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13cma.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13cmb.jpg"
+      ],
+      "hypes": 31,
+      "isMajor": true
+    },
+    {
       "id": 405457,
       "title": "Atelier Karia: The Night Kingdom & the Guide of Memories",
       "releaseDate": "2027-02-25",
@@ -5411,6 +3136,38 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13qrn.jpg"
       ],
       "hypes": 7,
+      "isMajor": false
+    },
+    {
+      "id": 82370,
+      "title": "The Liar Princess and the Blind Prince",
+      "releaseDate": "2027-02-25",
+      "releaseTimestamp": 1803513600,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co27b3.jpg",
+      "summary": "The Liar Princess and the Blind Prince follows the tale of two lonely hearts brought together through a mutal misunderstanding. In it, you control the wolf, disguised as a princess, who guides the blind prince through a perilous forest in search of the witch capable of restoring his sight. The forest is home to a number of hostile creatures intent on ending your journey prematurely, as well as hazardous traps that put the prince in danger.",
+      "genres": [
+        "Platform",
+        "Puzzle",
+        "Adventure",
+        "Indie"
+      ],
+      "developers": [
+        "Nippon Ichi Software"
+      ],
+      "publishers": [
+        "NIS America",
+        "Nippon Ichi Software"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scgxxt.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scgxxr.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scgxxs.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scgxxp.jpg"
+      ],
+      "hypes": 1,
       "isMajor": false
     },
     {
@@ -5707,6 +3464,2071 @@
         "Koei Tecmo"
       ],
       "screenshots": [],
+      "hypes": 0,
+      "isMajor": false
+    },
+    {
+      "id": 430961,
+      "title": "D.C.5: Da Capo 5 Future Link - Complete Limited Edition",
+      "releaseDate": "2027-02-25",
+      "releaseTimestamp": 1803513600,
+      "platforms": [
+        "PS4"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/codfdy.jpg",
+      "summary": "",
+      "genres": [
+        "Visual Novel"
+      ],
+      "developers": [
+        "Circus"
+      ],
+      "publishers": [
+        "Entergram"
+      ],
+      "screenshots": [],
+      "hypes": 0,
+      "isMajor": false
+    },
+    {
+      "id": 417312,
+      "title": "Aria Blue I: Natsuoto",
+      "releaseDate": "2027-02-25",
+      "releaseTimestamp": 1803513600,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocvi1.jpg",
+      "summary": "Aria Blue I: Natsuoto is a coming-of-age fantasy visual novel that depicts the summer of nine boys and girls. The game will be released in multiple installments, with each installment focusing on one protagonist and two heroines, together weaving a single story that unfolds over the same period of time.",
+      "genres": [
+        "Adventure",
+        "Visual Novel"
+      ],
+      "developers": [],
+      "publishers": [
+        "Entergram"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16clz.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16cm2.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16cm3.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16cm0.jpg"
+      ],
+      "hypes": 0,
+      "isMajor": false
+    },
+    {
+      "id": 419921,
+      "title": "Aria Blue I: Natsuoto - Famitsu DX Pack",
+      "releaseDate": "2027-02-25",
+      "releaseTimestamp": 1803513600,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coczhy.jpg",
+      "summary": "Contains a B2 tapestry, acrylic panel, tin badge set and a glass",
+      "genres": [
+        "Visual Novel"
+      ],
+      "developers": [],
+      "publishers": [
+        "Entergram"
+      ],
+      "screenshots": [],
+      "hypes": 0,
+      "isMajor": false
+    },
+    {
+      "id": 419922,
+      "title": "Aria Blue I: Natsuoto - WonderGOO Original Limited Set",
+      "releaseDate": "2027-02-25",
+      "releaseTimestamp": 1803513600,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coczhz.jpg",
+      "summary": "Contains two B2 posters and an extra-large tapestry.",
+      "genres": [
+        "Visual Novel"
+      ],
+      "developers": [],
+      "publishers": [
+        "Entergram"
+      ],
+      "screenshots": [],
+      "hypes": 0,
+      "isMajor": false
+    },
+    {
+      "id": 373609,
+      "title": "The Detectorist Guild",
+      "releaseDate": "2027-02-25",
+      "releaseTimestamp": 1803513600,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc7hg.jpg",
+      "summary": "Explore a quintessential British village collecting artefacts and studying local history. Solve a dark mystery that draws in you and your family. Complete quests for villagers who have a habit of losing their treasured possessions. Donate, trade and sell your ‘finds’ to build impressive collections.",
+      "genres": [
+        "Role-playing (RPG)",
+        "Adventure",
+        "Indie"
+      ],
+      "developers": [
+        "Full Stop Studios"
+      ],
+      "publishers": [
+        "PQube"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scztg7.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scztg1.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scztfx.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scztfy.jpg"
+      ],
+      "hypes": 0,
+      "isMajor": false
+    },
+    {
+      "id": 279627,
+      "title": "No Rest for the Wicked",
+      "releaseDate": "2027-03-01",
+      "releaseTimestamp": 1803859200,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7h9r.jpg",
+      "summary": "From Moon Studios, the award-winning developers of Ori and the Blind Forest and Ori and the Will of the Wisps comes No Rest for the Wicked, a visceral, precision Action RPG set to reinvent the genre.",
+      "genres": [
+        "Role-playing (RPG)",
+        "Adventure"
+      ],
+      "developers": [
+        "Moon Studios"
+      ],
+      "publishers": [
+        "Moon Studios"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scpv0z.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scpv10.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scpv11.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scpv12.jpg"
+      ],
+      "hypes": 27,
+      "isMajor": true
+    },
+    {
+      "id": 370723,
+      "title": "Join Us",
+      "releaseDate": "2027-03-01",
+      "releaseTimestamp": 1803859200,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coakyl.jpg",
+      "summary": "Lead a cult and prepare for the end of the world in Join Us, the upcoming co-op, open-world survival experience. Ride bears, build up your perfect base, and prepare for the apocalypse.",
+      "genres": [
+        "Simulator",
+        "Adventure"
+      ],
+      "developers": [
+        "Wolf Haus Games"
+      ],
+      "publishers": [
+        "Wolf Haus Games"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15ao0.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15ao1.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sczfjb.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sczfjc.jpg"
+      ],
+      "hypes": 17,
+      "isMajor": true
+    },
+    {
+      "id": 415120,
+      "title": "Dumpster Gang",
+      "releaseDate": "2027-03-01",
+      "releaseTimestamp": 1803859200,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocrop.jpg",
+      "summary": "Play as a gang of mischievous raccoons in this chaotic co-op sandbox for 1-4 players. Complete ridiculous missions, steal everything you can carry, and outsmart a relentless Exterminator determined to throw your gang behind bars.",
+      "genres": [
+        "Simulator",
+        "Indie"
+      ],
+      "developers": [
+        "Coyote House Games"
+      ],
+      "publishers": [
+        "Curve Games"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14wcr.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14wcs.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14wct.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14wcu.jpg"
+      ],
+      "hypes": 4,
+      "isMajor": false
+    },
+    {
+      "id": 360602,
+      "title": "Kiipluu",
+      "releaseDate": "2027-03-01",
+      "releaseTimestamp": 1803859200,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobg92.jpg",
+      "summary": "Kiipluu is a hardcore stealth adventure set in a brutal Neolithic world.\n\nEvery encounter is a tense survival puzzle. Study patrol routes, use tall grass, shadows, sound, and terrain to stay hidden. Set traps, strike from ambush, or slip past unseen. Being discovered can quickly become fatal.\n\nWhen stealth fails, combat is fast, brutal, and unforgiving. Weapons are primitive. Injuries matter. There are no easy victories.\n\nAlong the way, Kiipluu is haunted by dreamlike spirit journeys and visions of his father, a legendary hunter whose shadow looms over every choice. Your decisions shape who survives, who is lost, and what kind of person Kiipluu becomes.\n\nThis is a story of fear, survival, and growing up in a world that wants you dead.",
+      "genres": [
+        "Adventure"
+      ],
+      "developers": [
+        "Nieko Games",
+        "Nieko"
+      ],
+      "publishers": [
+        "Nieko"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11mem.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11mek.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11mel.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11mep.jpg"
+      ],
+      "hypes": 2,
+      "isMajor": false
+    },
+    {
+      "id": 203595,
+      "title": "Meg's Monster",
+      "releaseDate": "2027-03-01",
+      "releaseTimestamp": 1803859200,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co68kf.jpg",
+      "summary": "Take control of the Underworld’s grumpiest ghoul to help a lost little girl find her way home in this creepy-cute indie adventure. Just be warned: if she cries, the whole world dies.",
+      "genres": [
+        "Role-playing (RPG)",
+        "Strategy",
+        "Adventure",
+        "Indie"
+      ],
+      "developers": [
+        "Odencat"
+      ],
+      "publishers": [
+        "Odencat"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc130z2.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/schaqg.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/schaqh.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/schaqi.jpg"
+      ],
+      "hypes": 0,
+      "isMajor": false
+    },
+    {
+      "id": 409654,
+      "title": "Memory of Memorie: A Chill Story",
+      "releaseDate": "2027-03-01",
+      "releaseTimestamp": 1803859200,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coclhw.jpg",
+      "summary": "The more you focus, the more the story unfolds.\nA chill work adventure with a girl from another world.\nFocus time no longer spent alone, for you.",
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "developers": [
+        "BeXide",
+        "BeXide"
+      ],
+      "publishers": [
+        "BeXide"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc148fs.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc148ft.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc148fu.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc148fv.jpg"
+      ],
+      "hypes": 0,
+      "isMajor": false
+    },
+    {
+      "id": 437459,
+      "title": "Deep Sweep",
+      "releaseDate": "2027-03-01",
+      "releaseTimestamp": 1803859200,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe36e.jpg",
+      "summary": "Deep Sweep is a first-person ocean cleanup simulator for one to eight players. Working alone or in online co-op, players collect more than four million pieces of debris across six seas, sell recovered materials and build recycling facilities. They can lay pipes to transport waste back to base and deploy robots to automate collection as the reefs recover.",
+      "genres": [
+        "Simulator",
+        "Adventure",
+        "Indie"
+      ],
+      "developers": [
+        "Zentium Studio"
+      ],
+      "publishers": [
+        "Zentium Studio",
+        "CUDIT Games"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc17ka5.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc17kac.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc17ka7.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc17ka9.jpg"
+      ],
+      "hypes": 0,
+      "isMajor": false
+    },
+    {
+      "id": 196906,
+      "title": "Matcho",
+      "releaseDate": "2027-03-03",
+      "releaseTimestamp": 1804032000,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobmq6.jpg",
+      "summary": "Matcho is a narrative first-person action adventure. Tag targets, build chains, and execute combos with an innovative real-time Match-3 combat. Join Max as he fights through an alien invasion, uncovers the truth behind his illness, and races to find a cure before Earth falls under alien control.",
+      "genres": [
+        "Shooter",
+        "Puzzle",
+        "Adventure",
+        "Indie"
+      ],
+      "developers": [
+        "FiolaSoft Studio"
+      ],
+      "publishers": [
+        "FiolaSoft Studio"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scgjtb.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scgjty.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scgju1.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sckb3q.jpg"
+      ],
+      "hypes": 2,
+      "isMajor": false
+    },
+    {
+      "id": 405070,
+      "title": "Wo Long 2: Wings of Ember",
+      "releaseDate": "2027-03-04",
+      "releaseTimestamp": 1804118400,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocjkb.jpg",
+      "summary": "Born from war's flames, a Phoenix ascends. In this dark fantasy Three Kingdoms action RPG from Team NINJA, players use offensive and defensive Chinese martial arts to fight back against mighty demons on the battlefields of the Three Kingdoms.",
+      "genres": [
+        "Role-playing (RPG)",
+        "Adventure"
+      ],
+      "developers": [
+        "Team NINJA"
+      ],
+      "publishers": [
+        "Koei Tecmo"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13ppk.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13ppl.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13ppm.jpg"
+      ],
+      "hypes": 32,
+      "isMajor": true
+    },
+    {
+      "id": 404741,
+      "title": "Trine 6: Together in Time",
+      "releaseDate": "2027-03-04",
+      "releaseTimestamp": 1804118400,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc6o3.jpg",
+      "summary": "Trine 6: Together in Time is a co-op puzzle platformer for 1-4 players. Wit, timing, and teamwork collide as you solve perplexing puzzles, engage cunning creatures, and traverse perilous paths in the next adventure through Trines iconic fantasy world.",
+      "genres": [
+        "Platform",
+        "Puzzle",
+        "Adventure",
+        "Indie"
+      ],
+      "developers": [
+        "Frozenbyte"
+      ],
+      "publishers": [
+        "Cooldown Games"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13nvv.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13nvp.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13nvq.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13nvr.jpg"
+      ],
+      "hypes": 16,
+      "isMajor": true
+    },
+    {
+      "id": 414957,
+      "title": "Acornia: Mirror Worlds",
+      "releaseDate": "2027-03-04",
+      "releaseTimestamp": 1804118400,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocrhe.jpg",
+      "summary": "Acornia: Mirror Worlds is a bake-and-brawl management adventure game! Run your shop in one dimension, fight angry spirits in the other. Your special skill? Stuffing your bottomless cheek pouches with treats - to plate up or shoot up enemies!",
+      "genres": [
+        "Simulator",
+        "Adventure"
+      ],
+      "developers": [
+        "Splashteam"
+      ],
+      "publishers": [
+        "The Arcade Crew"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14vkr.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14vkm.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14vkn.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14vko.jpg"
+      ],
+      "hypes": 9,
+      "isMajor": false
+    },
+    {
+      "id": 417174,
+      "title": "Eternal Anima",
+      "releaseDate": "2027-03-04",
+      "releaseTimestamp": 1804118400,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/codzon.jpg",
+      "summary": "Embark on an adventure across eras in this love letter to JRPGs. Journey between the past and present to uncover the truth behind a lost history. Control your fate in turn-based combat by using Future Sight to foresee enemy actions and strategically rewrite the future.",
+      "genres": [
+        "Role-playing (RPG)"
+      ],
+      "developers": [
+        "Marvelous"
+      ],
+      "publishers": [
+        "Marvelous"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc154gi.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc154gh.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc154gj.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc154gk.jpg"
+      ],
+      "hypes": 7,
+      "isMajor": false
+    },
+    {
+      "id": 404378,
+      "title": "Cassette Beasts 2002",
+      "releaseDate": "2027-03-04",
+      "releaseTimestamp": 1804118400,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc77y.jpg",
+      "summary": "Jump back into the world of beasts in Cassette Beasts 2002, coming to Xbox Series S | X, PlayStation 5, Nintendo Switch 2, and PC! A follow-up to the critically-acclaimed creature collector, Cassette Beasts, this new journey will have players fuse with over 240 beasts - any two beasts can be combined into over 50,000 combinations, all fully animated!",
+      "genres": [
+        "Role-playing (RPG)",
+        "Turn-based strategy (TBS)",
+        "Adventure",
+        "Indie"
+      ],
+      "developers": [
+        "Bytten Studio"
+      ],
+      "publishers": [
+        "Raw Fury"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13phx.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13pi0.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13phy.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13phz.jpg"
+      ],
+      "hypes": 4,
+      "isMajor": false
+    },
+    {
+      "id": 417196,
+      "title": "Eternal Anima: Limited Edition",
+      "releaseDate": "2027-03-04",
+      "releaseTimestamp": 1804118400,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocv9n.jpg",
+      "summary": "Includes a copy of the game, a two-disc soundtrack, nine character art cards with a display stand, and an art book.",
+      "genres": [
+        "Role-playing (RPG)"
+      ],
+      "developers": [
+        "Marvelous"
+      ],
+      "publishers": [
+        "Marvelous"
+      ],
+      "screenshots": [],
+      "hypes": 0,
+      "isMajor": false
+    },
+    {
+      "id": 404690,
+      "title": "Gundam Rogue Orbit",
+      "releaseDate": "2027-03-05",
+      "releaseTimestamp": 1804204800,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc6ls.jpg",
+      "summary": "Become the pilot you were born to be. Change humanity’s fate in GUNDAM ROGUE ORBIT, a high-mobility action game that delivers a bold new take on Gundam, blending a fast-paced cinematic story with intense, hard-hitting combat in an all-new universe.",
+      "genres": [
+        "Shooter",
+        "Adventure"
+      ],
+      "developers": [
+        "Bandai Namco Studios"
+      ],
+      "publishers": [
+        "Bandai Namco Entertainment"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13nr7.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13nr8.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13nrc.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13nr9.jpg"
+      ],
+      "hypes": 30,
+      "isMajor": true
+    },
+    {
+      "id": 403990,
+      "title": "Clutch",
+      "releaseDate": "2027-03-08",
+      "releaseTimestamp": 1804464000,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocrqa.jpg",
+      "summary": "Clutch is a cinematic, open-world, action-driving game from the team at Maverick Games - lead by former Forza Horizon Creative Director, Mike Brown, and other senior leads on the franchise.",
+      "genres": [
+        "Racing"
+      ],
+      "developers": [
+        "Maverick Games"
+      ],
+      "publishers": [
+        "Focus Entertainment"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13ky4.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13ky2.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13ky3.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13lf5.jpg"
+      ],
+      "hypes": 49,
+      "isMajor": true
+    },
+    {
+      "id": 251059,
+      "title": "Grave Seasons",
+      "releaseDate": "2027-03-09",
+      "releaseTimestamp": 1804550400,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobtwq.jpg",
+      "summary": "Grave Seasons is a supernatural murder-mystery farming simulator. Play as the new farmer in Ashenridge as you harvest crops, fish and mine, meet and romance townsfolk, build up the community... and maybe stop the murders.",
+      "genres": [
+        "Role-playing (RPG)",
+        "Simulator",
+        "Indie"
+      ],
+      "developers": [
+        "Perfect Garbage"
+      ],
+      "publishers": [
+        "Blumhouse Games"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scso24.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scso25.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scso27.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scso28.jpg"
+      ],
+      "hypes": 53,
+      "isMajor": true
+    },
+    {
+      "id": 230366,
+      "title": "Into the Dead: Our Darkest Days",
+      "releaseDate": "2027-03-10",
+      "releaseTimestamp": 1804636800,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7wq3.jpg",
+      "summary": "Texas, 1980. Walton City has fallen to a zombie outbreak. Lead a band of desperate survivors from refuge to refuge by scavenging, crafting, and fighting in a relentless struggle for survival. Plan wisely, stick together, and — above all — keep moving if you want to make it out alive.",
+      "genres": [
+        "Simulator",
+        "Strategy",
+        "Indie"
+      ],
+      "developers": [
+        "PikPok"
+      ],
+      "publishers": [
+        "PikPok",
+        "Boltray Games"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scsx74.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scsx72.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scsx7a.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scsx7b.jpg"
+      ],
+      "hypes": 27,
+      "isMajor": true
+    },
+    {
+      "id": 360552,
+      "title": "Ghost Haunting",
+      "releaseDate": "2027-03-10",
+      "releaseTimestamp": 1804636800,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa9iu.jpg",
+      "summary": "GHOST HAUNTING is a humorous 2D point-and-click adventure in wonderfully low resolution. A loving tribute to the graphic adventures of the 90s - with the best of then and the comfort of today. Grinsemuskelkater guaranteed (no liability for permanent damage)!",
+      "genres": [
+        "Point-and-click",
+        "Adventure",
+        "Indie"
+      ],
+      "developers": [
+        "Three Headed Monkey Studios"
+      ],
+      "publishers": [
+        "Daedalic Entertainment"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scyjeo.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scyjep.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scyjeq.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scyjer.jpg"
+      ],
+      "hypes": 2,
+      "isMajor": false
+    },
+    {
+      "id": 361840,
+      "title": "Road Kings",
+      "releaseDate": "2027-03-11",
+      "releaseTimestamp": 1804723200,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaaxo.jpg",
+      "summary": "Drive a 40-ton semi hauling cargo across the coastal plains of the American South, managing multiple jobs, trailers, and routes. Grow reputation from rookie to veteran owner-operator, dodging disasters and rivals to become the hero of the open road.",
+      "genres": [
+        "Simulator",
+        "Adventure"
+      ],
+      "developers": [
+        "Saber Interactive"
+      ],
+      "publishers": [
+        "Focus Entertainment"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scymaz.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scymb0.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scymav.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scymaw.jpg"
+      ],
+      "hypes": 22,
+      "isMajor": true
+    },
+    {
+      "id": 401496,
+      "title": "The Talos Principle III",
+      "releaseDate": "2027-03-11",
+      "releaseTimestamp": 1804723200,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod347.jpg",
+      "summary": "The Talos Principle 3 is the last chapter of the thought-provoking first-person puzzle series, taking you on a cosmic journey across more than a dozen worlds and testing your mind with all-new challenges.",
+      "genres": [
+        "Puzzle",
+        "Adventure"
+      ],
+      "developers": [
+        "Croteam"
+      ],
+      "publishers": [
+        "Devolver Digital"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13ayt.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13ayo.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13ayp.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13ayq.jpg"
+      ],
+      "hypes": 14,
+      "isMajor": true
+    },
+    {
+      "id": 318887,
+      "title": "My Arms Are Longer Now",
+      "releaseDate": "2027-03-11",
+      "releaseTimestamp": 1804723200,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9u0b.jpg",
+      "summary": "You are a yucky long-armed thief. Snake through levels, retract like a vacuum cord, or put on a sock to seduce a lonely guard - whatever it takes to pull off the perfect heist!",
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "developers": [
+        "Toot Games"
+      ],
+      "publishers": [
+        "Jackbox Games"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scu680.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scu681.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scu682.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scu683.jpg"
+      ],
+      "hypes": 6,
+      "isMajor": false
+    },
+    {
+      "id": 405470,
+      "title": "Nobunaga's Ambition: Hishou",
+      "releaseDate": "2027-03-12",
+      "releaseTimestamp": 1804809600,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc7ol.jpg",
+      "summary": "",
+      "genres": [
+        "Real Time Strategy (RTS)"
+      ],
+      "developers": [
+        "Koei Tecmo Games",
+        "Kou Shibusawa"
+      ],
+      "publishers": [
+        "Koei Tecmo Games"
+      ],
+      "screenshots": [],
+      "hypes": 0,
+      "isMajor": false
+    },
+    {
+      "id": 417180,
+      "title": "The Apothecary Diaries: The False Imperial Brother",
+      "releaseDate": "2027-03-18",
+      "releaseTimestamp": 1805328000,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocv97.jpg",
+      "summary": "Investigate mysteries, craft medicine, and uncover the truth in this brand-new story from The Apothecary Diaries. Explore the rear palace and capital to gather evidence and question witnesses, then assemble what you've learned into theories and deductions to solve thrilling mysteries in this sprawling adventure game.",
+      "genres": [
+        "Puzzle",
+        "Adventure"
+      ],
+      "developers": [
+        "Gust"
+      ],
+      "publishers": [
+        "Koei Tecmo"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc155w7.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc155w3.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc155w1.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc155w4.jpg"
+      ],
+      "hypes": 4,
+      "isMajor": false
+    },
+    {
+      "id": 414910,
+      "title": "Earth Defense Force 6.2: Invaders from Another World",
+      "releaseDate": "2027-03-18",
+      "releaseTimestamp": 1805328000,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocxsl.jpg",
+      "summary": "Earth Defense Force 6.2: Invaders from Another World is the latest entry in the Earth Defense Force series, and a significant update of Earth Defense Force 6, which has captivated over one million players worldwide.\n\nThe series' signature appeal—the overwhelming sense of despair and the exhilarating feeling of defeating gigantic and countless enemies—will be elevated to the next level through PS5-specific advancements.",
+      "genres": [
+        "Shooter"
+      ],
+      "developers": [
+        "Sandlot"
+      ],
+      "publishers": [
+        "D3 Publisher"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14vav.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14var.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14vas.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14vat.jpg"
+      ],
+      "hypes": 1,
+      "isMajor": false
+    },
+    {
+      "id": 364273,
+      "title": "Xplorite",
+      "releaseDate": "2027-03-18",
+      "releaseTimestamp": 1805328000,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc6jz.jpg",
+      "summary": "Xplorite is a hand-drawn 2d action-exploration metroidvania full of enemies and secrets. Get in Sy's shoes and explore the depths of planet Nargal in look for the missing research team. Travel through different biomes full of enemies and hazards and try to uncover what is happening on the planet.",
+      "genres": [
+        "Platform",
+        "Adventure",
+        "Indie"
+      ],
+      "developers": [
+        "Indie Two Games"
+      ],
+      "publishers": [
+        "Purple Play"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scyuoy.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scyup2.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scyup5.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scyupf.jpg"
+      ],
+      "hypes": 1,
+      "isMajor": false
+    },
+    {
+      "id": 422615,
+      "title": "Senjin Aleste",
+      "releaseDate": "2027-03-18",
+      "releaseTimestamp": 1805328000,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod3n8.jpg",
+      "summary": "A console port of the Senjin Aleste arcade game, which also includes the new mode \"Senjin Aleste BLADE\".",
+      "genres": [
+        "Shooter"
+      ],
+      "developers": [
+        "M2"
+      ],
+      "publishers": [
+        "M2"
+      ],
+      "screenshots": [],
+      "hypes": 0,
+      "isMajor": false
+    },
+    {
+      "id": 431241,
+      "title": "Makeruna! Makendou 1&2",
+      "releaseDate": "2027-03-18",
+      "releaseTimestamp": 1805328000,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/codfv1.jpg",
+      "summary": "A bundle of both Kendo Rage and Makeruna! Makendo 2 for the Super Famicom, releasing on modern consoles and PC for the first time!",
+      "genres": [
+        "Fighting",
+        "Hack and slash/Beat 'em up"
+      ],
+      "developers": [],
+      "publishers": [
+        "Edia"
+      ],
+      "screenshots": [],
+      "hypes": 0,
+      "isMajor": false
+    },
+    {
+      "id": 377264,
+      "title": "Wandering Sword",
+      "releaseDate": "2027-03-18",
+      "releaseTimestamp": 1805328000,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coau0x.jpg",
+      "summary": "The hit pixel-art RPG set in the world of Chinese martial arts is finally coming to PlayStation!\nPlay as a young swordsman gravely injured after being caught in a violent conflict.\nHaving narrowly escaped death, you set out on a journey to master the martial arts and fulfill your destiny as a true hero in a vast wuxia world.\nIncludes Original DLC\nAll DLC released on other platforms is included:\n“Immortal Trails Across the Blue Sea”\n“Mount Pack: The Supreme Steed”",
+      "genres": [
+        "Role-playing (RPG)"
+      ],
+      "developers": [
+        "The Swordman Studio"
+      ],
+      "publishers": [
+        "Clouded Leopard Entertainment Inc."
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12ixz.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12ixv.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12ixx.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12ixy.jpg"
+      ],
+      "hypes": 0,
+      "isMajor": false
+    },
+    {
+      "id": 438047,
+      "title": "Resident Evil Requiem: Anniversary Kit",
+      "releaseDate": "2027-03-18",
+      "releaseTimestamp": 1805328000,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe1ct.jpg",
+      "summary": "The Anniversary Kit is a special set that includes the additional story content \"Echoes of Spencer\" as well as numerous commemorative contents celebrating the series' 30th anniversary.\n\nAnniversary Kit Contents:\n\n- Additional Story: Echoes of Spencer\n- 3 Animated Shorts from Resident Evil Fragments: Eps 0, 1, 2\n\"Symphony of Legacy\" Special Selection\n- Grace's Costume: BABYMETAL\n- Leon's Costume: Dante",
+      "genres": [],
+      "developers": [
+        "Capcom"
+      ],
+      "publishers": [
+        "Capcom"
+      ],
+      "screenshots": [],
+      "hypes": 0,
+      "isMajor": false
+    },
+    {
+      "id": 438048,
+      "title": "Resident Evil Requiem: Anniversary Edition",
+      "releaseDate": "2027-03-18",
+      "releaseTimestamp": 1805328000,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe1cu.jpg",
+      "summary": "The Anniversary Edition is a product that includes the Resident Evil Requiem base game, the Anniversary Kit, and the Deluxe Kit. The Anniversary Kit features additional story content and 30th anniversary content. The Deluxe Kit contains additional content featuring special costumes, weapon skins, and more.\n\nAnniversary Edition Contents:\n\n- Additional Story: Echoes of Spencer\n- 3 Animated Shorts from Resident Evil Fragments: Eps 0, 1, 2\n- \"Symphony of Legacy\" Special Selection\n- Grace's Costume: BABYMETAL\n- Leon's Costume: Dante\n- Deluxe Kit Content",
+      "genres": [],
+      "developers": [
+        "Capcom"
+      ],
+      "publishers": [
+        "Capcom"
+      ],
+      "screenshots": [],
+      "hypes": 0,
+      "isMajor": false
+    },
+    {
+      "id": 434476,
+      "title": "Resident Evil Requiem: Echoes of Spencer",
+      "releaseDate": "2027-03-19",
+      "releaseTimestamp": 1805414400,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe1cz.jpg",
+      "summary": "Echoes of Spencer follows the mission of the young Hound Wolf Squad member Canine. Facing nearly insurmountable odds, each step is a fight for his life as the stage is set for the events leading up to Resident Evil Requiem.",
+      "genres": [
+        "Adventure"
+      ],
+      "developers": [
+        "Capcom Development Division 1"
+      ],
+      "publishers": [
+        "Capcom"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc17ni5.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc17ni6.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc17ni8.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc17ni7.jpg"
+      ],
+      "hypes": 22,
+      "isMajor": true
+    },
+    {
+      "id": 404712,
+      "title": "Mr. Records",
+      "releaseDate": "2027-03-25",
+      "releaseTimestamp": 1805932800,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc6mf.jpg",
+      "summary": "​Meet George, an old dreamer with an extraordinary gift that lets him transcend through music. After a lifetime of standing still, he breaks free from routine and opens the store he always wished for. ​",
+      "genres": [
+        "Platform",
+        "Adventure",
+        "Indie",
+        "Arcade"
+      ],
+      "developers": [
+        "Glee-Cheese Studio"
+      ],
+      "publishers": [
+        "Wired Productions",
+        "Gamersky Games"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13nru.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13nrv.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13nrw.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13nrx.jpg"
+      ],
+      "hypes": 12,
+      "isMajor": true
+    },
+    {
+      "id": 370130,
+      "title": "Gungrave G.O.R.E: Blood Heat",
+      "releaseDate": "2027-03-25",
+      "releaseTimestamp": 1805932800,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaohu.jpg",
+      "summary": "Gungrave G.O.R.E: Blood Heat is a third-person action game that reworks Gungrave G.O.R.E with updated visuals, revised combat systems, and redesigned encounters. Players control Grave, a resurrected gunslinger who battles hordes of enemies using a combination of gunplay, close-range attacks, and combo-driven combat. The game emphasizes fast-paced action, large-scale battles, and the series' signature \"bullet ballet\" style.",
+      "genres": [
+        "Fighting",
+        "Shooter",
+        "Adventure"
+      ],
+      "developers": [
+        "Iggymob"
+      ],
+      "publishers": [
+        "Iggymob"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sczgqq.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sczgqv.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sczgq9.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sczgqc.jpg"
+      ],
+      "hypes": 9,
+      "isMajor": false
+    },
+    {
+      "id": 332314,
+      "title": "Baptiste",
+      "releaseDate": "2027-03-25",
+      "releaseTimestamp": 1805932800,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9fi5.jpg",
+      "summary": "Submerge yourself in a first-hand experience that will make you feel each chill as if it were real. The line between the game and reality blurs further with each step you take.\n\nExplore a mansion where horror awaits in every shadow. The masterful dubbing and sound track will drag you to the depths of a nightmare. Darkness will become your most feared enemy, putting your bravery to the test in each corner.\n\nPlay as Tom, a young man still suffering from the tragedy. After the loss of his father, he accompanies his mother Sara on what ought to be a new beginning. However, the ghosts of the past threaten to consume him. Can you keep control against the siege of his inner demons?\n\nDisentangle the gruesome secrets that impregnate each floorboard and each crack on the walls. Each discovery will reveal a story of pain and horror that beggars belief.\n\nSubmerge yourself into a world where beauty and terror coexist in a macabre dance. The visual design will transport you to a kingdom where the grotesque is fascinating.\n\nEach objective, each note and each whisper contribute towards weaving the plot. Your perseverance in the face of fear will be rewarded with chilling revelations that will keep you on edge until the very end.",
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "developers": [
+        "Digital Dreams",
+        "Firenut Games"
+      ],
+      "publishers": [
+        "Firenut Games"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scvghu.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scvghs.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scvghr.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scvght.jpg"
+      ],
+      "hypes": 4,
+      "isMajor": false
+    },
+    {
+      "id": 387070,
+      "title": "Super Battle Golf",
+      "releaseDate": "2027-03-25",
+      "releaseTimestamp": 1805932800,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobcv5.jpg",
+      "summary": "An online 1-8 player golf game where everyone plays at the same time. Swing, shoot, sabotage, and finish first by any means necessary in a free-for-all rush to the hole.",
+      "genres": [
+        "Sport",
+        "Adventure",
+        "Indie"
+      ],
+      "developers": [
+        "Brimstone"
+      ],
+      "publishers": [
+        "Oro Interactive"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11gw3.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11gw4.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11gw5.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11gw1.jpg"
+      ],
+      "hypes": 0,
+      "isMajor": false
+    },
+    {
+      "id": 429424,
+      "title": "KoiHaji: Loser to Lover",
+      "releaseDate": "2027-03-25",
+      "releaseTimestamp": 1805932800,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxii.jpg",
+      "summary": "Iori is a loner who wants something about his life to change, but can't quite take that first step on his own. Lucky for him, he happens across an angel of love and happiness who's willing to give him that push by assigning him angelic missions in exchange for food and shelter. Will this introvert's introvert be able to make friends? And will those friends ever become something more?",
+      "genres": [
+        "Role-playing (RPG)",
+        "Indie",
+        "Visual Novel"
+      ],
+      "developers": [
+        "ASa Project"
+      ],
+      "publishers": [
+        "AirVelocity",
+        "NekoNyan",
+        "Kagura Games"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16w0l.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16w0i.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16w0k.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16w0m.jpg"
+      ],
+      "hypes": 0,
+      "isMajor": false
+    },
+    {
+      "id": 422359,
+      "title": "Girls und Panzer: All-Star Tank Carnival",
+      "releaseDate": "2027-03-25",
+      "releaseTimestamp": 1805932800,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/code25.jpg",
+      "summary": "A fully-featured tank action game where you pilot tanks in combat! The fast-paced action that fans loved in Girls und Panzer: Dream Tank Match returns for this game. Whether it’s close-quarters combat while drifting, angling your armor, or targeting tank treads to immobilize them, players will be able to enjoy authentic, Girls und Panzer-esque tank combat.\n\nThe graphics and presentation have also been improved. The reactions of the tank commanders peeking out of their tanks, along with their lively dialogue, add to the excitement of each match.",
+      "genres": [
+        "Shooter",
+        "Sport"
+      ],
+      "developers": [],
+      "publishers": [
+        "D3 Publisher"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15n4m.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15n4j.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15n4k.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15n4l.jpg"
+      ],
+      "hypes": 0,
+      "isMajor": false
+    },
+    {
+      "id": 408386,
+      "title": "Sentimental Graffiti Re",
+      "releaseDate": "2027-03-25",
+      "releaseTimestamp": 1805932800,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocbwh.jpg",
+      "summary": "",
+      "genres": [
+        "Visual Novel"
+      ],
+      "developers": [
+        "Entergram"
+      ],
+      "publishers": [
+        "Entergram"
+      ],
+      "screenshots": [],
+      "hypes": 0,
+      "isMajor": false
+    },
+    {
+      "id": 431533,
+      "title": "Sentimental Graffiti Re: Famitsu DX Pack",
+      "releaseDate": "2027-03-25",
+      "releaseTimestamp": 1805932800,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/codgj4.jpg",
+      "summary": "",
+      "genres": [
+        "Visual Novel"
+      ],
+      "developers": [
+        "Entergram"
+      ],
+      "publishers": [
+        "Entergram"
+      ],
+      "screenshots": [],
+      "hypes": 0,
+      "isMajor": false
+    },
+    {
+      "id": 431534,
+      "title": "Sentimental Graffiti Re: WonderGOO Original Limited Set",
+      "releaseDate": "2027-03-25",
+      "releaseTimestamp": 1805932800,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": null,
+      "summary": "",
+      "genres": [
+        "Visual Novel"
+      ],
+      "developers": [
+        "Entergram"
+      ],
+      "publishers": [
+        "Entergram"
+      ],
+      "screenshots": [],
+      "hypes": 0,
+      "isMajor": false
+    },
+    {
+      "id": 431535,
+      "title": "Sentimental Graffiti Re: Melonbooks Limited Edition",
+      "releaseDate": "2027-03-25",
+      "releaseTimestamp": 1805932800,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/codgj7.jpg",
+      "summary": "",
+      "genres": [
+        "Visual Novel"
+      ],
+      "developers": [
+        "Entergram"
+      ],
+      "publishers": [
+        "Entergram"
+      ],
+      "screenshots": [],
+      "hypes": 0,
+      "isMajor": false
+    },
+    {
+      "id": 431536,
+      "title": "Sentimental Graffiti Re: Animate Limited Set",
+      "releaseDate": "2027-03-25",
+      "releaseTimestamp": 1805932800,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/codgj8.jpg",
+      "summary": "",
+      "genres": [
+        "Visual Novel"
+      ],
+      "developers": [
+        "Entergram"
+      ],
+      "publishers": [
+        "Entergram"
+      ],
+      "screenshots": [],
+      "hypes": 0,
+      "isMajor": false
+    },
+    {
+      "id": 433759,
+      "title": "Winning Post Dreams",
+      "releaseDate": "2027-03-25",
+      "releaseTimestamp": 1805932800,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/codw8g.jpg",
+      "summary": "Winning Post Dreams is an authentic horse racing simulation game in which players take on the role of an owner-breeder (horse owner and producer) and experience the drama of horses and people in the horse racing world.",
+      "genres": [
+        "Racing",
+        "Simulator",
+        "Sport"
+      ],
+      "developers": [
+        "Koei Tecmo Games"
+      ],
+      "publishers": [
+        "Koei Tecmo Games"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc175oj.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc175oh.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc175oi.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc175on.jpg"
+      ],
+      "hypes": 0,
+      "isMajor": false
+    },
+    {
+      "id": 279051,
+      "title": "Inzoi",
+      "releaseDate": "2027-03-31",
+      "releaseTimestamp": 1806451200,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8pfe.jpg",
+      "summary": "InZOI is a life simulation game in which the player takes on the role of an intern at a virtual reality company, managing a neighborhood of simulated characters called \"Zoi.\" Gameplay takes place across open world environments including a dense metropolis inspired by Seoul and a coastal city inspired by Santa Monica. Players direct their characters through careers, relationships, education, and daily needs, while also customizing homes and editing the broader city environment. The game features AI-driven character behaviors, generative AI tools for creating patterns and objects, mod support, and a community content-sharing platform called Canvas.",
+      "genres": [
+        "Simulator",
+        "Adventure"
+      ],
+      "developers": [
+        "Krafton"
+      ],
+      "publishers": [
+        "Krafton"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scpsk0.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scpsjz.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scpsjy.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scpsk1.jpg"
+      ],
+      "hypes": 311,
+      "isMajor": true
+    },
+    {
+      "id": 347645,
+      "title": "Out of Words",
+      "releaseDate": "2027-03-31",
+      "releaseTimestamp": 1806451200,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9xhn.jpg",
+      "summary": "Find your lost voices in a co-op platformer adventure. Together with a friend, via online cross-platform or couch co-op, explore the wild, colorful realm of Vokabulantis as Kurt and Karla in a story about the first time they held hands — where everything you see is crafted by hand.",
+      "genres": [
+        "Platform",
+        "Adventure"
+      ],
+      "developers": [
+        "Kong Orange"
+      ],
+      "publishers": [
+        "Epic Games Publishing"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc104gd.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc104ge.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc104gg.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc104gh.jpg"
+      ],
+      "hypes": 82,
+      "isMajor": true
+    },
+    {
+      "id": 388249,
+      "title": "Nekome: Nazi Hunter",
+      "releaseDate": "2027-03-31",
+      "releaseTimestamp": 1806451200,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxdy.jpg",
+      "summary": "Nekome: Nazi Hunter is a single-player, third-person action combat game where you step into the role of Vano Nastasu, a young Romani man consumed by grief after the brutal murder of his family by Nazi soldiers. The game follows Vano’s transformation from hunted to hunter as he embarks on a violent personal odyssey of revenge across war-torn Europe.\n\nNekome: Nazi Hunter approaches the Second World War from the personal perspective of Vano as he exacts revenge for the sadistic murders. You’ll scout enemy routes, plan your assault, and strike with precision in a mix of stealth and brutal up-close combat.\n\nThe game is inspired by grindhouse cinema and features visceral combat with grounded finishing moves, coming together in a symphony of violence where every encounter carries lasting consequences.",
+      "genres": [
+        "Adventure"
+      ],
+      "developers": [
+        "ProbablyMonsters"
+      ],
+      "publishers": [
+        "ProbablyMonsters"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11lf8.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11lf9.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11lfa.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11lfb.jpg"
+      ],
+      "hypes": 23,
+      "isMajor": true
+    },
+    {
+      "id": 394680,
+      "title": "SlashZero",
+      "releaseDate": "2027-03-31",
+      "releaseTimestamp": 1806451200,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coctl9.jpg",
+      "summary": "SlashZero is a 3D roguelike action platformer. As a Timehacker, your job is to travel across timelines and explore a cyberpunk world, use combat skills and strategies to piece together the truth, and take down the Lord of the Void! Is what you see the truth?",
+      "genres": [
+        "Role-playing (RPG)",
+        "Indie"
+      ],
+      "developers": [
+        "Streetlamp Studio"
+      ],
+      "publishers": [
+        "Skystone Games"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12kmn.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12kmo.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12kmp.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12kmq.jpg"
+      ],
+      "hypes": 19,
+      "isMajor": true
+    },
+    {
+      "id": 235901,
+      "title": "Becrowned",
+      "releaseDate": "2027-03-31",
+      "releaseTimestamp": 1806451200,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8b6o.jpg",
+      "summary": "Surreal survival horror in a world standing between reality and dreams. Unravel all the mysteries of the dark world, escape from your own fears, and explore the terrifying world where fire no longer burns.",
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "developers": [
+        "13th Street Studio"
+      ],
+      "publishers": [
+        "Top Hat Studios"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scrrd4.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scrrd3.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scrrd5.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scrrd0.jpg"
+      ],
+      "hypes": 15,
+      "isMajor": true
+    },
+    {
+      "id": 313588,
+      "title": "Barkour",
+      "releaseDate": "2027-03-31",
+      "releaseTimestamp": 1806451200,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coakr2.jpg",
+      "summary": "Step into the paws of a brave, four-legged special agent! In BARKOUR, you work for a secret organization where all agents are exceptionally skilled animals brought together by one goal: to save the world from the forces of evil (and mischievous cats)!",
+      "genres": [
+        "Platform",
+        "Adventure",
+        "Indie"
+      ],
+      "developers": [
+        "Varsav Game Studios"
+      ],
+      "publishers": [
+        "Varsav Game Studios"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sctopm.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sctopi.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sctopj.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sctopl.jpg"
+      ],
+      "hypes": 7,
+      "isMajor": false
+    },
+    {
+      "id": 395388,
+      "title": "Car Mechanic Simulator 2027",
+      "releaseDate": "2027-03-31",
+      "releaseTimestamp": 1806451200,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod73e.jpg",
+      "summary": "Build, repair, and grow your automotive empire — now also in co-op mode! Run a workshop together, fix cars, and expand your collection. Hundreds of configurations, thousands of parts, and full customization await!",
+      "genres": [
+        "Racing",
+        "Simulator"
+      ],
+      "developers": [
+        "Red Dot Games"
+      ],
+      "publishers": [
+        "PlayWay"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12r7j.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12r7i.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12r7l.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12r85.jpg"
+      ],
+      "hypes": 4,
+      "isMajor": false
+    },
+    {
+      "id": 404436,
+      "title": "Moonlight Pale",
+      "releaseDate": "2027-03-31",
+      "releaseTimestamp": 1806451200,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc6bt.jpg",
+      "summary": "Juliette follows the ghost of her dead cat into a nightmare where she has to fight and solve puzzles through eerily familiar corridors as she tries to survive and help the rest of the girls trapped inside. Discover the sins buried under St. Birgitta's Female Seminary.",
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "developers": [],
+      "publishers": [
+        "LightWitch"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13msj.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13msk.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13msl.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13msm.jpg"
+      ],
+      "hypes": 3,
+      "isMajor": false
+    },
+    {
+      "id": 409009,
+      "title": "Remothered: Tormented Fathers Remastered",
+      "releaseDate": "2027-03-31",
+      "releaseTimestamp": 1806451200,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coccrg.jpg",
+      "summary": "The first chapter of the modern old school survival horror saga, rebuilt in Unreal Engine 5. Same ruthless tension, sharper everything.",
+      "genres": [
+        "Puzzle",
+        "Adventure"
+      ],
+      "developers": [
+        "Stormind Games"
+      ],
+      "publishers": [
+        "Stormind Games",
+        "Soft Source"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1465u.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1465r.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1465s.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1465v.jpg"
+      ],
+      "hypes": 2,
+      "isMajor": false
+    },
+    {
+      "id": 397816,
+      "title": "Brotato: Primal Dread",
+      "releaseDate": "2027-03-31",
+      "releaseTimestamp": 1806451200,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobwhx.jpg",
+      "summary": "Brotato is a top-down arena shooter roguelite where you play a potato wielding up to 6 weapons at a time to fight off hordes of aliens. Choose from a variety of traits and items to create unique builds and survive until help arrives.",
+      "genres": [
+        "Role-playing (RPG)",
+        "Indie"
+      ],
+      "developers": [
+        "Blobfish",
+        "Evil Empire"
+      ],
+      "publishers": [
+        "Blobfish"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12w0e.jpg"
+      ],
+      "hypes": 2,
+      "isMajor": false
+    },
+    {
+      "id": 379511,
+      "title": "A Game About Breaking A Cube",
+      "releaseDate": "2027-03-31",
+      "releaseTimestamp": 1806451200,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc9ah.jpg",
+      "summary": "Take a role of a factory worker opressed by an evil corporation. Break stranger and stranger cubes in pursuit of ore and truth. Upgrade your tools, explore the underground facilty and learn the secret of NullCorp. Later, relax at home with the cold can of drinkable meat.",
+      "genres": [
+        "Simulator",
+        "Adventure",
+        "Indie"
+      ],
+      "developers": [
+        "Imago Games"
+      ],
+      "publishers": [
+        "Gamersky Games",
+        "Feardemic"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10krk.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10krq.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10krn.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10kro.jpg"
+      ],
+      "hypes": 2,
+      "isMajor": false
+    },
+    {
+      "id": 389218,
+      "title": "Tekken 8: Yujiro Hanma",
+      "releaseDate": "2027-03-31",
+      "releaseTimestamp": 1806451200,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": null,
+      "summary": "",
+      "genres": [],
+      "developers": [
+        "Bandai Namco Studios"
+      ],
+      "publishers": [
+        "Bandai Namco Entertainment"
+      ],
+      "screenshots": [],
+      "hypes": 1,
+      "isMajor": false
+    },
+    {
+      "id": 409008,
+      "title": "Remothered: Broken Porcelain Remastered",
+      "releaseDate": "2027-03-31",
+      "releaseTimestamp": 1806451200,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coccre.jpg",
+      "summary": "The second chapter of the iconic modern old school survival horror saga. Remastered in Unreal Engine 5 to deliver a dramatically improved experience, while keeping every mechanic, every scare, and every secret exactly as they were.",
+      "genres": [
+        "Puzzle",
+        "Adventure"
+      ],
+      "developers": [
+        "Stormind Games"
+      ],
+      "publishers": [
+        "Stormind Games",
+        "Soft Source"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1465l.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1465q.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1465o.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1465n.jpg"
+      ],
+      "hypes": 1,
+      "isMajor": false
+    },
+    {
+      "id": 375218,
+      "title": "Five More Minutes",
+      "releaseDate": "2027-03-31",
+      "releaseTimestamp": 1806451200,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod0s5.jpg",
+      "summary": "Build your deck and strategize to defeat foes as you traverse videogame worlds. Choose between 3 unique starting genres, and combine them to create unstoppable combos! Five more minutes is a love letter to growing up with the emotional support of our best friend: videogames.",
+      "genres": [
+        "Strategy",
+        "Card & Board Game"
+      ],
+      "developers": [
+        "PurpleTurtle"
+      ],
+      "publishers": [
+        "ZUGALU ENTERTAINMENT"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10212.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1020z.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10213.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10214.jpg"
+      ],
+      "hypes": 1,
+      "isMajor": false
+    },
+    {
+      "id": 389219,
+      "title": "Tekken 8: Subsea Lockdown",
+      "releaseDate": "2027-03-31",
+      "releaseTimestamp": 1806451200,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": null,
+      "summary": "",
+      "genres": [],
+      "developers": [
+        "Bandai Namco Studios"
+      ],
+      "publishers": [
+        "Bandai Namco Entertainment"
+      ],
+      "screenshots": [],
+      "hypes": 0,
+      "isMajor": false
+    },
+    {
+      "id": 397684,
+      "title": "SnowRunner: Season 20",
+      "releaseDate": "2027-03-31",
+      "releaseTimestamp": 1806451200,
+      "platforms": [
+        "PS5",
+        "PS4"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobxhu.jpg",
+      "summary": "Season 20 of Snowrunner. Included in the Year 5 Pass. Requires the base game SnowRunner to run.",
+      "genres": [
+        "Racing",
+        "Simulator",
+        "Adventure",
+        "Arcade"
+      ],
+      "developers": [
+        "Saber Interactive"
+      ],
+      "publishers": [
+        "Focus Entertainment"
+      ],
+      "screenshots": [],
+      "hypes": 0,
+      "isMajor": false
+    },
+    {
+      "id": 395673,
+      "title": "Reanimal: The Expanded World - Chapter 3",
+      "releaseDate": "2027-03-31",
+      "releaseTimestamp": 1806451200,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": null,
+      "summary": "",
+      "genres": [
+        "Puzzle",
+        "Adventure"
+      ],
+      "developers": [
+        "Tarsier Studios"
+      ],
+      "publishers": [
+        "THQ Nordic"
+      ],
+      "screenshots": [],
+      "hypes": 0,
+      "isMajor": false
+    },
+    {
+      "id": 399074,
+      "title": "Fear Tall Grass",
+      "releaseDate": "2027-03-31",
+      "releaseTimestamp": 1806451200,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobylo.jpg",
+      "summary": "Dark creature-collecting roguelite where humanity enslaves their old gods. Command evolving monsters on the board of Humanity’s final crusade.",
+      "genres": [
+        "Role-playing (RPG)",
+        "Strategy",
+        "Adventure",
+        "Indie"
+      ],
+      "developers": [
+        "Forgotten Bastions"
+      ],
+      "publishers": [
+        "Entalto Publishing"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13156.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13157.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13158.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13153.jpg"
+      ],
+      "hypes": 0,
+      "isMajor": false
+    },
+    {
+      "id": 412542,
+      "title": "I Want to Play the Villain!",
+      "releaseDate": "2027-03-31",
+      "releaseTimestamp": 1806451200,
+      "platforms": [
+        "PS5",
+        "PS4"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocmw3.jpg",
+      "summary": "I Want to Play the Villain! is a theatre-themed logic puzzle game. To create the perfect show, you must match actors to their roles. But every actor has their own ambitions, fears, and wishes. Rearrange the cast, change the story, and use your logic to make everyone happy!",
+      "genres": [
+        "Puzzle",
+        "Adventure",
+        "Indie"
+      ],
+      "developers": [
+        "Triomatica Games"
+      ],
+      "publishers": [
+        "Triomatica Games"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14l5d.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14l5e.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14l5f.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14l5g.jpg"
+      ],
+      "hypes": 0,
+      "isMajor": false
+    },
+    {
+      "id": 402895,
+      "title": "Ariadne's Tale",
+      "releaseDate": "2027-03-31",
+      "releaseTimestamp": 1806451200,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod07p.jpg",
+      "summary": "Ariadne's Tale is a 3D first-person puzzle adventure. Play as Ariadne, use a magical thread, navigate ancient traps and unravel the secrets of the Labyrinth to rescue Theseus. Myth, cunning and biting humor around every corner.",
+      "genres": [
+        "Puzzle",
+        "Adventure",
+        "Indie"
+      ],
+      "developers": [
+        "JanduSoft"
+      ],
+      "publishers": [
+        "JanduSoft"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15fyk.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15fyl.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15fyn.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15fyo.jpg"
+      ],
+      "hypes": 0,
+      "isMajor": false
+    },
+    {
+      "id": 420538,
+      "title": "Cards after Midnight",
+      "releaseDate": "2027-03-31",
+      "releaseTimestamp": 1806451200,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod1tb.jpg",
+      "summary": "A dark roguelike card adventure where a deadly curse controls the clock. Become a savage werewolf at midnight and a weapon-wielding survivor by day while escaping the villagers hunting you down.",
+      "genres": [
+        "Strategy",
+        "Turn-based strategy (TBS)",
+        "Adventure",
+        "Indie",
+        "Card & Board Game"
+      ],
+      "developers": [
+        "Boomfire Games"
+      ],
+      "publishers": [
+        "JanduSoft S.L."
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15g2l.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15g2e.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15g2f.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15g2g.jpg"
+      ],
+      "hypes": 0,
+      "isMajor": false
+    },
+    {
+      "id": 422262,
+      "title": "Dave the Diver: Subnautica 2",
+      "releaseDate": "2027-03-31",
+      "releaseTimestamp": 1806451200,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod32h.jpg",
+      "summary": "Dave the Diver dives into the mysterious world of Subnautica 2 in an all-new crossover adventure. New waters, strange creatures, and unexpected discoveries await beyond the portal.",
+      "genres": [
+        "Role-playing (RPG)",
+        "Simulator",
+        "Adventure"
+      ],
+      "developers": [
+        "MINTROCKET"
+      ],
+      "publishers": [
+        "MINTROCKET"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15mks.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15mkt.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15mkr.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15mkv.jpg"
+      ],
+      "hypes": 0,
+      "isMajor": false
+    },
+    {
+      "id": 424506,
+      "title": "Spectral Divide",
+      "releaseDate": "2027-03-31",
+      "releaseTimestamp": 1806451200,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod6hp.jpg",
+      "summary": "Enter haunted locations alone or with friends, gather evidence, and identify the entity before it hunts you. Uncover memory fragments to piece together its past, discover its motive, and choose how to resolve the haunting.",
+      "genres": [
+        "Simulator",
+        "Adventure",
+        "Indie"
+      ],
+      "developers": [
+        "Loot Pixel Games"
+      ],
+      "publishers": [
+        "Loot Pixel Games"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15yjj.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15yjk.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15yji.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15yjh.jpg"
+      ],
+      "hypes": 0,
+      "isMajor": false
+    },
+    {
+      "id": 412140,
+      "title": "Banana Airways",
+      "releaseDate": "2027-03-31",
+      "releaseTimestamp": 1806451200,
+      "platforms": [
+        "PS4"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod5lf.jpg",
+      "summary": "Chaotic online co-op for up to 6 players with proximity voice chat. You're the crew of the worst low-cost airline in the sky: one flies the plane, another fixes the engine out on the wing, another serves coffee while the cockpit is on fire. The passengers are cannibal chickens, some turn radioactive, and a baby might end up flying the plane.",
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "developers": [
+        "Eggscape Entertainment"
+      ],
+      "publishers": [
+        "Eggscape Entertainment"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14j8w.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14j8y.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14j91.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14j8z.jpg"
+      ],
+      "hypes": 0,
+      "isMajor": false
+    },
+    {
+      "id": 439047,
+      "title": "Nightmare Tapes: Nuntius",
+      "releaseDate": "2027-03-31",
+      "releaseTimestamp": 1806451200,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe2lv.jpg",
+      "summary": "Siberia, 1983. Caged, tested, filmed. Tonight, the sedative fails. A telekinetic entity, captured and experimented on. You control it the day it escapes. This time, you're the monster. Send soldiers flying like bullets and tear them to pieces. Fixed cameras, VHS noise, demake modes. Available in VR.",
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "developers": [
+        "Turey Studios"
+      ],
+      "publishers": [
+        "Turey Studios"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc17rpd.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc17rpe.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc17rpf.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc17rpg.jpg"
+      ],
       "hypes": 0,
       "isMajor": false
     }
