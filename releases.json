@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01T09:02:08.001150+00:00",
-  "count": 197,
+  "updatedAt": "2027-01-02T08:40:57.531393+00:00",
+  "count": 200,
   "releases": [
     {
       "id": 329586,
@@ -550,7 +550,7 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13ujp.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13uju.jpg"
       ],
-      "hypes": 141,
+      "hypes": 143,
       "isMajor": true
     },
     {
@@ -579,7 +579,7 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14vzi.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14vzj.jpg"
       ],
-      "hypes": 119,
+      "hypes": 120,
       "isMajor": true
     },
     {
@@ -1199,6 +1199,37 @@
       ],
       "screenshots": [
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scecx9.jpg"
+      ],
+      "hypes": 0,
+      "isMajor": false
+    },
+    {
+      "id": 309940,
+      "title": "Echoes of Dread",
+      "releaseDate": "2027-01-21",
+      "releaseTimestamp": 1800489600,
+      "platforms": [
+        "PS4"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe4c2.jpg",
+      "summary": "Echoes Of Dread is a first-person psychological horror game. Explore the mansion, solve puzzles, and uncover the secrets hidden within. Prepare for unexpected encounters with terrifying entities. The game features an intense atmosphere, non-linear storytelling, and unique moments of horror.",
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "developers": [
+        "Reaper GS",
+        "KazakovStudios"
+      ],
+      "publishers": [
+        "Stamina Zero",
+        "KazakovStudios"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sct790.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sct793.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sct795.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sct78v.jpg"
       ],
       "hypes": 0,
       "isMajor": false
@@ -2141,7 +2172,7 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12ytw.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12ytx.jpg"
       ],
-      "hypes": 138,
+      "hypes": 139,
       "isMajor": true
     },
     {
@@ -2399,7 +2430,7 @@
       "screenshots": [
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13b7x.jpg"
       ],
-      "hypes": 2,
+      "hypes": 3,
       "isMajor": false
     },
     {
@@ -2571,7 +2602,7 @@
         "Fangamer"
       ],
       "screenshots": [],
-      "hypes": 0,
+      "hypes": 1,
       "isMajor": false
     },
     {
@@ -2653,7 +2684,7 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scsoew.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scsoev.jpg"
       ],
-      "hypes": 471,
+      "hypes": 474,
       "isMajor": true
     },
     {
@@ -2965,7 +2996,7 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scyjx9.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scyjxa.jpg"
       ],
-      "hypes": 13,
+      "hypes": 12,
       "isMajor": true
     },
     {
@@ -2994,7 +3025,7 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc132by.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc132bz.jpg"
       ],
-      "hypes": 5,
+      "hypes": 6,
       "isMajor": false
     },
     {
@@ -5533,6 +5564,63 @@
       ],
       "hypes": 0,
       "isMajor": false
+    },
+    {
+      "id": 405090,
+      "title": "Spyro: A Realm Beyond",
+      "releaseDate": "2027-04-02",
+      "releaseTimestamp": 1806624000,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxdc.jpg",
+      "summary": "Take flight in a brand-new journey through a strange and wondrous realm. When Spyro finds himself stranded, his journey to discover a way home is interrupted by the arrival of a vicious invading force known as the Scavs.",
+      "genres": [
+        "Platform",
+        "Adventure"
+      ],
+      "developers": [
+        "Toys for Bob"
+      ],
+      "publishers": [
+        "Activision"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13pdl.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13pdi.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13pdj.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13pdk.jpg"
+      ],
+      "hypes": 55,
+      "isMajor": true
+    },
+    {
+      "id": 378230,
+      "title": "Erosion",
+      "releaseDate": "2027-04-02",
+      "releaseTimestamp": 1806624000,
+      "platforms": [
+        "PS5"
+      ],
+      "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coav92.jpg",
+      "summary": "Your daughter's been kidnapped. Every death costs you a decade. Explore a roguelike open world where your actions reshape the timeline. Join a cult, steal a ride, gamble Cheddar. Collect 100+ weapons and abilities, demolish destructible voxel dungeons. Can you save her before time steals her away?",
+      "genres": [
+        "Adventure"
+      ],
+      "developers": [
+        "PlotTwist Studios"
+      ],
+      "publishers": [
+        "Lyrical Games"
+      ],
+      "screenshots": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10fme.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10fmg.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10fmi.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10fmf.jpg"
+      ],
+      "hypes": 17,
+      "isMajor": true
     }
   ]
 }
